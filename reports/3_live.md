@@ -4,18 +4,18 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 
 | client | action | posts | inside the 80% range | typical miss |
 |---|---|---:|---:|---:|
-| ALL | bookmarks | 96 | 71% | 2.75× |
-| ALL | likes | 96 | 80% | 2.32× |
-| ALL | quotes | 96 | 84% | 1.36× |
-| ALL | replies | 96 | 80% | 1.98× |
-| ALL | reposts | 96 | 80% | 2.07× |
-| ALL | views | 96 | 77% | 2.90× |
-| ALL | xscore | 96 | 80% | 2.25× |
+| ALL | bookmarks | 97 | 70% | 2.80× |
+| ALL | likes | 97 | 79% | 2.35× |
+| ALL | quotes | 97 | 85% | 1.36× |
+| ALL | replies | 97 | 80% | 1.98× |
+| ALL | reposts | 97 | 79% | 2.10× |
+| ALL | views | 97 | 76% | 2.94× |
+| ALL | xscore | 97 | 79% | 2.27× |
 | itsalexvacca | bookmarks | 22 | 59% | 4.17× |
 | itsalexvacca | likes | 22 | 68% | 3.67× |
 | itsalexvacca | quotes | 22 | 82% | 1.65× |
 | itsalexvacca | replies | 22 | 82% | 2.05× |
-| itsalexvacca | reposts | 22 | 68% | 2.81× |
+| itsalexvacca | reposts | 22 | 68% | 2.82× |
 | itsalexvacca | views | 22 | 73% | 4.61× |
 | itsalexvacca | xscore | 22 | 73% | 3.02× |
 | kenny_gtm | bookmarks | 26 | 73% | 2.69× |
@@ -25,13 +25,13 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | kenny_gtm | reposts | 26 | 88% | 1.96× |
 | kenny_gtm | views | 26 | 88% | 2.68× |
 | kenny_gtm | xscore | 26 | 85% | 2.02× |
-| michlieben | bookmarks | 21 | 76% | 2.36× |
-| michlieben | likes | 21 | 81% | 2.24× |
-| michlieben | quotes | 21 | 81% | 1.35× |
-| michlieben | replies | 21 | 67% | 2.15× |
-| michlieben | reposts | 21 | 76% | 2.09× |
-| michlieben | views | 21 | 81% | 2.12× |
-| michlieben | xscore | 21 | 86% | 1.96× |
+| michlieben | bookmarks | 22 | 73% | 2.56× |
+| michlieben | likes | 22 | 77% | 2.41× |
+| michlieben | quotes | 22 | 82% | 1.33× |
+| michlieben | replies | 22 | 68% | 2.14× |
+| michlieben | reposts | 22 | 73% | 2.23× |
+| michlieben | views | 22 | 77% | 2.28× |
+| michlieben | xscore | 22 | 82% | 2.09× |
 | nikolak47 | bookmarks | 2 | 100% | 1.70× |
 | nikolak47 | likes | 2 | 100% | 1.32× |
 | nikolak47 | quotes | 2 | 100% | 1.81× |

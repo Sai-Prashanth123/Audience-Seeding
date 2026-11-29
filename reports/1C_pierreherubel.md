@@ -32,7 +32,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | thread | 6 | 1.65× | 60% | 2,404 | 17.1 | 14% |
 | article | 9 | 1.64× | 71% | 6,735 | 5.6 | 42% |
-| long-form post | 6 | 1.18× | 50% | 1,831 | 21.5 | 21% |
+| long-form post | 6 | 1.18× | 50% | 1,832 | 21.5 | 21% |
 | quote post | 13 | 0.59× | 45% | 2,226 | 16.1 | 70% |
 | short + media ⚠ few posts | 3 | 0.53× | 33% | 254 | 11.2 | — |
 
@@ -40,11 +40,11 @@
 
 | hook | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| contrarian ⚠ few posts | 1 | 3.08× | 100% | 7,713 | 7.7 | — |
+| contrarian ⚠ few posts | 1 | 3.08× | 100% | 7,714 | 7.7 | — |
 | how-to / list ⚠ few posts | 3 | 1.84× | 50% | 4,417 | 4.2 | 29% |
 | statement | 19 | 1.45× | 56% | 2,782 | 13.8 | 43% |
 | number / result | 11 | 1.41× | 60% | 1,609 | 17.8 | 14% |
-| story ⚠ few posts | 1 | 0.79× | 0% | 2,053 | 10.8 | — |
+| story ⚠ few posts | 1 | 0.79× | 0% | 2,054 | 10.8 | — |
 | giveaway / comment-to-get ⚠ few posts | 2 | 0.32× | 0% | 395 | 14.8 | — |
 
 ## Topic cluster
@@ -58,8 +58,8 @@
 
 | length | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 281-1,000 ⚠ few posts | 2 | 2.13× | 100% | 6,136 | 11.8 | 0% |
-| <100 chars | 13 | 1.44× | 55% | 4,035 | 7.6 | 42% |
+| 281-1,000 ⚠ few posts | 2 | 2.13× | 100% | 6,137 | 11.8 | 0% |
+| <100 chars | 13 | 1.44× | 55% | 4,036 | 7.6 | 42% |
 | 100-280 | 7 | 1.25× | 57% | 3,362 | 16.5 | 29% |
 | 1,000+ | 15 | 0.72× | 42% | 1,609 | 21.9 | 33% |
 
@@ -67,7 +67,7 @@
 
 | hour_block | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 12-17 UTC | 26 | 1.64× | 67% | 3,698 | 10.9 | 38% |
+| 12-17 UTC | 26 | 1.64× | 67% | 3,699 | 10.8 | 38% |
 | 18-23 UTC | 9 | 0.59× | 33% | 415 | 31.0 | 18% |
 | 06-11 UTC ⚠ few posts | 2 | 0.28× | 0% | 255 | 28.8 | — |
 
@@ -76,9 +76,9 @@
 | weekday | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | Sat ⚠ few posts | 2 | 2.31× | 50% | 1,518 | 31.0 | 70% |
-| Thu | 8 | 1.44× | 57% | 2,190 | 16.7 | 12% |
-| Wed | 8 | 1.25× | 57% | 2,588 | 12.5 | 20% |
-| Tue | 7 | 1.16× | 50% | 4,035 | 9.3 | — |
+| Thu | 8 | 1.44× | 57% | 2,192 | 16.7 | 12% |
+| Wed | 8 | 1.25× | 57% | 2,589 | 12.5 | 20% |
+| Tue | 7 | 1.16× | 50% | 4,036 | 9.3 | — |
 | Fri | 5 | 1.09× | 50% | 637 | 16.5 | — |
 | Mon | 7 | 1.08× | 50% | 7,100 | 7.6 | 40% |
 

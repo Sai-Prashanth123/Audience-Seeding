@@ -1,5 +1,5 @@
 {
  "use_recency_weights": false,
- "spearman_plain": 0.20524969207748867,
- "spearman_recency": 0.19904019462063463
+ "spearman_plain": 0.2065091114751618,
+ "spearman_recency": 0.20202629413397435
 }

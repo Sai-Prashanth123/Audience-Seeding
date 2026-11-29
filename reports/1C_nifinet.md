@@ -8,7 +8,7 @@
 
 - Median views per post: **376**
 - Median X-weighted score per 1k views: **8.0**
-- Average niche share of engagers (posts with ≥3 captured): **15%**
+- Average niche share of engagers (posts with ≥3 captured): **16%**
 
 ## Best posts (vs own baseline)
 
@@ -31,7 +31,7 @@
 | format | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | article | 34 | 4.84× | 94% | 10,062 | 5.3 | 24% |
-| thread | 19 | 2.13× | 72% | 497 | 24.3 | 16% |
+| thread | 19 | 2.13× | 72% | 497 | 24.3 | 20% |
 | short + media | 33 | 1.07× | 50% | 95 | 21.1 | 9% |
 | long-form post | 51 | 1.00× | 48% | 769 | 12.6 | 13% |
 | short text | 31 | 0.66× | 33% | 52 | 7.8 | — |
@@ -47,7 +47,7 @@
 | question | 6 | 1.00× | 0% | 88 | 21.3 | — |
 | statement | 212 | 1.00× | 48% | 397 | 7.4 | 18% |
 | story | 14 | 0.91× | 46% | 520 | 8.2 | 0% |
-| number / result | 32 | 0.89× | 43% | 180 | 12.9 | 12% |
+| number / result | 32 | 0.89× | 43% | 180 | 12.9 | 25% |
 | contrarian | 9 | 0.52× | 0% | 199 | 11.8 | — |
 
 ## Topic cluster
@@ -55,13 +55,13 @@
 | topic | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | outbound / signal based / based | 21 | 3.96× | 86% | 7,673 | 4.0 | 31% |
-| claude / claude code / code | 32 | 2.15× | 62% | 888 | 7.4 | 15% |
+| claude / claude code / code | 32 | 2.15× | 62% | 888 | 7.4 | 18% |
 | signals / email / leads | 58 | 1.24× | 56% | 1,592 | 10.1 | 11% |
 | ai / agents / agencies | 57 | 0.91× | 45% | 200 | 10.0 | 0% |
 | email / cold email / cold | 14 | 0.74× | 42% | 714 | 17.1 | 0% |
 | said / cook / build | 43 | 0.50× | 33% | 130 | 7.5 | 1% |
 | laptop / great / gift | 50 | 0.38× | 19% | 122 | 8.5 | 25% |
-| german / line wrong / inside days | 14 | 0.12× | 0% | 121 | 3.0 | — |
+| german / line wrong / listed | 14 | 0.12× | 0% | 121 | 3.0 | — |
 
 ## Length
 
@@ -70,7 +70,7 @@
 | 281-1,000 | 44 | 1.70× | 63% | 726 | 11.3 | 0% |
 | <100 chars | 115 | 1.00× | 44% | 239 | 5.3 | 21% |
 | 1,000+ | 60 | 0.99× | 49% | 1,410 | 10.4 | 19% |
-| 100-280 | 70 | 0.50× | 33% | 174 | 8.1 | 12% |
+| 100-280 | 70 | 0.50× | 33% | 174 | 8.1 | 17% |
 
 ## Posting time
 
@@ -89,7 +89,7 @@
 | Wed | 46 | 1.30× | 55% | 425 | 11.6 | 20% |
 | Mon | 41 | 1.20× | 54% | 2,141 | 7.2 | 21% |
 | Thu | 43 | 0.95× | 37% | 642 | 8.5 | 0% |
-| Fri | 40 | 0.78× | 44% | 241 | 14.9 | 13% |
+| Fri | 40 | 0.78× | 44% | 241 | 14.9 | 17% |
 | Sun | 33 | 0.61× | 46% | 183 | 6.4 | 12% |
 | Sat | 38 | 0.31× | 19% | 127 | 7.5 | — |
 
@@ -97,7 +97,7 @@
 
 | day_slot | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 2nd | 63 | 1.10× | 51% | 215 | 8.0 | 13% |
+| 2nd | 63 | 1.10× | 51% | 215 | 8.0 | 16% |
 | 1st post of day | 188 | 0.96× | 46% | 668 | 7.8 | 16% |
 | 3rd+ | 38 | 0.50× | 35% | 132 | 10.4 | — |
 

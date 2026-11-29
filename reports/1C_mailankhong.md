@@ -8,7 +8,7 @@
 
 - Median views per post: **165**
 - Median X-weighted score per 1k views: **15.6**
-- Average niche share of engagers (posts with ≥3 captured): **11%**
+- Average niche share of engagers (posts with ≥3 captured): **22%**
 
 ## Best posts (vs own baseline)
 
@@ -35,7 +35,7 @@
 | long-form post | 32 | 0.98× | 45% | 478 | 19.2 | — |
 | short + media ⚠ few posts | 3 | 0.33× | 0% | 143 | 24.8 | — |
 | short text ⚠ few posts | 3 | 0.26× | 33% | 64 | 33.2 | 0% |
-| quote post | 33 | 0.21× | 19% | 74 | 10.0 | 17% |
+| quote post | 33 | 0.21× | 19% | 74 | 10.0 | 33% |
 
 ## Opening line (hook)
 
@@ -45,7 +45,7 @@
 | giveaway / comment-to-get ⚠ few posts | 4 | 1.11× | 50% | 376 | 18.8 | 0% |
 | story | 6 | 0.92× | 50% | 478 | 18.8 | — |
 | number / result | 20 | 0.80× | 33% | 329 | 18.5 | — |
-| statement | 48 | 0.40× | 33% | 136 | 14.2 | 17% |
+| statement | 48 | 0.40× | 33% | 136 | 14.2 | 33% |
 | how-to / list ⚠ few posts | 3 | 0.00× | 0% | 30 | 0.0 | — |
 
 ## Topic cluster
@@ -56,7 +56,7 @@
 | linkedin / post / reach | 32 | 0.82× | 37% | 325 | 15.8 | 0% |
 | ai / ai content / build ai | 21 | 0.81× | 38% | 505 | 15.6 | — |
 | product / growth / company | 17 | 0.31× | 18% | 110 | 14.3 | — |
-| founder / posting / reader | 7 | 0.00× | 29% | 30 | 0.0 | 33% |
+| founder / posting / reader | 7 | 0.00× | 29% | 30 | 0.0 | 67% |
 
 ## Length
 
@@ -65,7 +65,7 @@
 | <100 chars | 11 | 1.09× | 50% | 449 | 10.9 | — |
 | 1,000+ | 31 | 0.99× | 46% | 611 | 16.2 | 0% |
 | 281-1,000 | 14 | 0.81× | 31% | 160 | 17.4 | — |
-| 100-280 | 27 | 0.26× | 19% | 44 | 15.6 | 17% |
+| 100-280 | 27 | 0.26× | 19% | 44 | 15.6 | 33% |
 
 ## Posting time
 
@@ -74,7 +74,7 @@
 | 00-05 UTC ⚠ few posts | 1 | 1.38× | 100% | 2,797 | 5.3 | — |
 | 12-17 UTC | 54 | 0.77× | 39% | 368 | 14.9 | — |
 | 18-23 UTC | 9 | 0.74× | 33% | 213 | 10.4 | 0% |
-| 06-11 UTC | 19 | 0.21× | 21% | 65 | 18.6 | 17% |
+| 06-11 UTC | 19 | 0.21× | 21% | 65 | 18.6 | 33% |
 
 ## Weekday
 
@@ -84,7 +84,7 @@
 | Fri | 14 | 0.70× | 15% | 329 | 9.0 | — |
 | Wed | 16 | 0.67× | 27% | 158 | 23.2 | — |
 | Thu | 17 | 0.52× | 44% | 114 | 18.6 | — |
-| Mon | 19 | 0.32× | 28% | 143 | 14.3 | 33% |
+| Mon | 19 | 0.32× | 28% | 143 | 14.3 | 67% |
 | Sun ⚠ few posts | 1 | 0.21× | 0% | 213 | 10.0 | — |
 
 ## Same-day position
@@ -93,7 +93,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 1st post of day | 61 | 0.71× | 36% | 283 | 14.3 | 0% |
 | 2nd | 15 | 0.50× | 33% | 111 | 16.1 | — |
-| 3rd+ | 7 | 0.21× | 29% | 128 | 18.6 | 33% |
+| 3rd+ | 7 | 0.21× | 29% | 128 | 18.6 | 67% |
 
 X's published ranker shows a 2nd post by the same author to a viewer in the same session at ×0.625 and a 3rd at ×0.4375, so later same-day posts are expected to do worse.
 
