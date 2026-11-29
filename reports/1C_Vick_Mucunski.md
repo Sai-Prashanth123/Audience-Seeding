@@ -16,7 +16,7 @@
 - **21.9×** · 1,146 views · long-form post, statement · [One of the first things I built at @heyreach_io was a system to flag clients who are quietly on their way out, while there is still time to ](https://x.com/Vick_Mucunski/status/2066566458533085469)
 - **10.6×** · 1,147 views · article, statement · [How to Get Clients Asking for an Upgrade You Never Pitched](https://x.com/Vick_Mucunski/status/2067276267414802637)
 - **4.1×** · 2,985 views · quote post, number / result · [Back in February, 9 of every 100 dollars we earned at @heyreach_io were walking out the door, and part of every new signup went to replacing](https://x.com/Vick_Mucunski/status/2103225122522022108)
-- **3.7×** · 1,255 views · long-form post, statement · [@loopsterGTM is live today, and it changes my answer to the question clients ask me almost every week.  “Apollo or ZoomInfo?”  My old answer](https://x.com/Vick_Mucunski/status/2115435673209454606)
+- **3.7×** · 1,256 views · long-form post, statement · [@loopsterGTM is live today, and it changes my answer to the question clients ask me almost every week.  “Apollo or ZoomInfo?”  My old answer](https://x.com/Vick_Mucunski/status/2115435673209454606)
 
 ## Weakest posts (vs own baseline)
 
@@ -65,7 +65,7 @@
 
 | length | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| <100 chars | 17 | 1.61× | 62% | 1,976 | 11.8 | — |
+| <100 chars | 17 | 1.61× | 62% | 1,977 | 11.8 | — |
 | 281-1,000 | 19 | 1.12× | 67% | 528 | 23.6 | — |
 | 1,000+ | 66 | 1.03× | 52% | 521 | 20.9 | 8% |
 | 100-280 ⚠ few posts | 3 | — | — | 23 | 78.7 | — |
@@ -106,5 +106,5 @@ Totals for October 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 48 | 48 | ✓ |
 | likes | 247 | 247 | ✓ |
-| views | 35,506 | 35,506 | ✓ |
+| views | 35,509 | 35,509 | ✓ |
 

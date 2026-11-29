@@ -15,7 +15,7 @@
 - **309.8×** · 56,627 views · long-form post, giveaway / comment-to-get · [We built 12 Claude Skill files that run our entire GTM operation inside Clay (and I'm giving it all away)  Prompts give you generic output. ](https://x.com/itsalexvacca/status/2032102154685874178)
 - **264.7×** · 207,162 views · long-form post, giveaway / comment-to-get · [We built 12 Claude Code skills that run our entire paid media ops across Google, Meta, and LinkedIn at ColdIQ (and we're giving the whole pa](https://x.com/itsalexvacca/status/2054909238586323442)
 - **59.2×** · 27,346 views · long-form post, giveaway / comment-to-get · [Giving away the exact Custom Skills Folder we use inside Claude Code to write our cold email sequences at ColdIQ.  Trained on the same email](https://x.com/itsalexvacca/status/2044421372764647844)
-- **50.6×** · 440,461 views · short + media, how-to / list · [Y Combinator on how to get your first 100 customers ](https://x.com/itsalexvacca/status/2125696384003371454)
+- **50.7×** · 442,084 views · short + media, how-to / list · [Y Combinator on how to get your first 100 customers ](https://x.com/itsalexvacca/status/2125696384003371454)
 - **50.5×** · 269,678 views · article, statement · [Outbound Alone Won't Cut It in 2026. Here's the New GTM Playbook.](https://x.com/itsalexvacca/status/2032124171560583250)
 
 ## Weakest posts (vs own baseline)
@@ -33,7 +33,7 @@
 | long-form post | 92 | 1.21× | 56% | 2,644 | 19.5 | 20% |
 | article | 148 | 1.16× | 56% | 9,770 | 5.8 | 31% |
 | quote post | 197 | 1.01× | 50% | 5,564 | 6.9 | 25% |
-| thread | 9 | 0.89× | 50% | 2,287 | 21.2 | 38% |
+| thread | 9 | 0.89× | 50% | 2,296 | 21.2 | 38% |
 | short + media | 9 | 0.74× | 22% | 6,351 | 8.6 | 18% |
 | short text | 5 | 0.67× | 40% | 1,006 | 7.3 | 0% |
 
@@ -41,7 +41,7 @@
 
 | hook | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| giveaway / comment-to-get | 37 | 8.58× | 89% | 11,608 | 43.0 | 16% |
+| giveaway / comment-to-get | 37 | 8.58× | 89% | 11,631 | 43.0 | 16% |
 | contrarian | 20 | 1.53× | 70% | 4,710 | 9.2 | 38% |
 | story | 9 | 1.33× | 56% | 6,883 | 11.0 | 31% |
 | how-to / list | 34 | 1.21× | 59% | 5,334 | 9.1 | 17% |
@@ -55,7 +55,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | gtm / build gtm / gtm motion | 57 | 1.45× | 65% | 9,285 | 8.2 | 21% |
 | software / services / services software | 67 | 1.41× | 69% | 9,904 | 6.5 | 16% |
-| account / clay / accounts | 80 | 1.25× | 62% | 2,944 | 17.9 | 29% |
+| account / clay / accounts | 80 | 1.25× | 62% | 2,945 | 17.9 | 29% |
 | claude / claude code / code | 38 | 1.19× | 55% | 12,886 | 5.0 | 17% |
 | cold / email / cold email | 65 | 0.85× | 44% | 4,924 | 7.6 | 40% |
 | outbound / playbook / outbound playbook | 42 | 0.83× | 39% | 8,730 | 4.9 | 35% |
@@ -86,7 +86,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | Sat | 7 | 1.50× | 86% | 4,496 | 21.9 | 23% |
 | Sun | 30 | 1.33× | 73% | 10,009 | 6.8 | 23% |
-| Mon | 96 | 1.18× | 55% | 5,956 | 8.5 | 27% |
+| Mon | 96 | 1.18× | 55% | 5,961 | 8.5 | 27% |
 | Wed | 92 | 1.12× | 53% | 5,750 | 8.5 | 24% |
 | Fri | 54 | 1.01× | 50% | 7,438 | 6.9 | 33% |
 | Tue | 93 | 0.92× | 47% | 5,877 | 9.0 | 25% |
@@ -110,5 +110,5 @@ Totals for October 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 101 | 101 | ✓ |
 | likes | 2,898 | 2,898 | ✓ |
-| views | 452,889 | 452,889 | ✓ |
+| views | 452,933 | 452,933 | ✓ |
 

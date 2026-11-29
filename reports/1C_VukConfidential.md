@@ -13,7 +13,7 @@
 ## Best posts (vs own baseline)
 
 - **7.6×** · 2,878 views · long-form post, statement · [The best argument I have heard against my own job came from Shopify's head of growth.  They do not have a CMO and it's a deliberate choice: ](https://x.com/VukConfidential/status/2085372913042305513)
-- **7.4×** · 1,917 views · long-form post, giveaway / comment-to-get · [Stan Stojanović spent $3k to $5k a month on ads and got replies from 574 enterprise buyers, in a market where 1 deal is worth up to $800k.  ](https://x.com/VukConfidential/status/2108216400418680960)
+- **7.4×** · 1,918 views · long-form post, giveaway / comment-to-get · [Stan Stojanović spent $3k to $5k a month on ads and got replies from 574 enterprise buyers, in a market where 1 deal is worth up to $800k.  ](https://x.com/VukConfidential/status/2108216400418680960)
 - **5.4×** · 4,540 views · article, statement · [How to book 40 meetings a month with outbound: the 6-step system behind our DFY program](https://x.com/VukConfidential/status/2107504291862991358)
 - **4.8×** · 7,546 views · quote post, number / result · [I spent almost four years selling cold email. Employee #1 at the tool. They were doing like $250K ARR when I joined. $13.5M when I left.  Fo](https://x.com/VukConfidential/status/2094466245257318874)
 - **4.3×** · 543 views · long-form post, statement · [Word-of-mouth tactics I've actually run, ranked:  S tier:  your team posting from their own accounts, not the logo's putting your users in t](https://x.com/VukConfidential/status/2125578605615079709)
@@ -31,17 +31,17 @@
 | format | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | article | 19 | 1.97× | 74% | 2,895 | 10.3 | 18% |
-| quote post | 20 | 1.37× | 65% | 2,242 | 10.7 | 18% |
-| long-form post | 62 | 0.91× | 43% | 578 | 21.6 | 15% |
+| quote post | 20 | 1.37× | 65% | 2,243 | 10.7 | 18% |
+| long-form post | 62 | 0.91× | 43% | 578 | 21.5 | 15% |
 | thread | 11 | 0.88× | 40% | 390 | 43.1 | 31% |
-| short + media ⚠ few posts | 3 | 0.61× | 33% | 248 | 33.3 | 25% |
+| short + media ⚠ few posts | 3 | 0.61× | 33% | 248 | 33.1 | 25% |
 | short text ⚠ few posts | 4 | 0.46× | 0% | 170 | 53.5 | — |
 
 ## Opening line (hook)
 
 | hook | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| giveaway / comment-to-get | 12 | 2.03× | 58% | 1,326 | 25.2 | 12% |
+| giveaway / comment-to-get | 12 | 2.03× | 58% | 1,326 | 25.1 | 12% |
 | number / result | 31 | 1.24× | 62% | 813 | 19.7 | 32% |
 | contrarian ⚠ few posts | 2 | 1.04× | 50% | 1,453 | 34.8 | 33% |
 | statement | 50 | 0.98× | 48% | 833 | 16.0 | 14% |
@@ -54,7 +54,7 @@
 | topic | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | reply / campaigns / acceptance | 16 | 1.40× | 56% | 857 | 20.7 | 8% |
-| email / cold email / signals | 14 | 1.31× | 62% | 1,111 | 12.9 | 19% |
+| email / cold email / signals | 14 | 1.31× | 62% | 1,117 | 12.9 | 19% |
 | list / outbound / cold | 10 | 1.30× | 56% | 378 | 27.0 | 46% |
 | word / word mouth / mouth | 40 | 1.04× | 54% | 1,090 | 13.3 | 18% |
 | linkedin outreach / outreach / meetings | 19 | 1.01× | 56% | 1,305 | 21.4 | 21% |
@@ -93,7 +93,7 @@
 
 | day_slot | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 1st post of day | 110 | 1.04× | 53% | 820 | 18.2 | 20% |
+| 1st post of day | 110 | 1.04× | 53% | 822 | 18.2 | 20% |
 | 2nd | 6 | 0.74× | 17% | 277 | 54.4 | — |
 | 3rd+ ⚠ few posts | 3 | 0.62× | 33% | 353 | 43.1 | 17% |
 
@@ -107,5 +107,5 @@ Totals for October 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 58 | 58 | ✓ |
 | likes | 353 | 353 | ✓ |
-| views | 49,072 | 49,072 | ✓ |
+| views | 49,095 | 49,095 | ✓ |
 

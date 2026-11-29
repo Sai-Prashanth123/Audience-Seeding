@@ -2,7 +2,7 @@
  "bookmarks": {
   "alpha": 0.034,
   "judged": 97,
-  "inside": 0.7010309278350515
+  "inside": 0.711340206185567
  },
  "likes": {
   "alpha": 0.188,
@@ -70,9 +70,9 @@
   "inside": 0.7272727272727273
  },
  "kenny_gtm|bookmarks": {
-  "alpha": 0.128,
+  "alpha": 0.168,
   "judged": 26,
-  "inside": 0.7307692307692307
+  "inside": 0.7692307692307693
  },
  "kenny_gtm|likes": {
   "alpha": 0.248,
