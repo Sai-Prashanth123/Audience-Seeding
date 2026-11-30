@@ -30,7 +30,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | michlieben | quotes | 23 | 83% | 1.34× |
 | michlieben | replies | 23 | 70% | 2.06× |
 | michlieben | reposts | 23 | 74% | 2.16× |
-| michlieben | views | 23 | 78% | 2.21× |
+| michlieben | views | 23 | 78% | 2.22× |
 | michlieben | xscore | 23 | 83% | 2.08× |
 | nikolak47 | bookmarks | 2 | 100% | 1.70× |
 | nikolak47 | likes | 2 | 100% | 1.32× |
@@ -65,5 +65,5 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | vukconfidential | quotes | 17 | 71% | 1.36× |
 | vukconfidential | replies | 17 | 82% | 1.85× |
 | vukconfidential | reposts | 17 | 100% | 1.58× |
-| vukconfidential | views | 17 | 88% | 2.27× |
+| vukconfidential | views | 17 | 88% | 2.28× |
 | vukconfidential | xscore | 17 | 82% | 2.01× |
