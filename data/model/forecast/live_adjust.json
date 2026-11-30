@@ -1,42 +1,42 @@
 {
- "updated_at": "2026-11-30T00:09:17.174675+00:00",
+ "updated_at": "2026-11-30T09:17:13.780838+00:00",
  "actions": {
   "bookmarks": {
    "enabled": false,
    "tested_posts": 85,
-   "miss_raw": 2.6230955049409137,
-   "miss_adj": 2.8630643812292007,
-   "why": "tested on 85 live posts: typical miss 2.62x without, 2.86x with",
+   "miss_raw": 2.6238231990440606,
+   "miss_adj": 2.8653748456969006,
+   "why": "tested on 85 live posts: typical miss 2.62x without, 2.87x with",
    "judged": 103,
    "adj": {
-    "all": 0.14279921911605206,
-    "itsalexvacca": 0.42602633411022606,
-    "kenny_gtm": -0.107453609309101,
-    "michlieben": 0.029369294800658877,
-    "nikolak47": 0.008975853918140292,
-    "pierreherubel": -0.21953351609306374,
-    "thejcron": 0.03280430665434707,
-    "vick_mucunski": 0.1682558862915963,
-    "vukconfidential": -0.02409320937227105
+    "all": 0.14464105616826256,
+    "itsalexvacca": 0.4271290573733216,
+    "kenny_gtm": -0.10621036151972274,
+    "michlieben": 0.035423436776253106,
+    "nikolak47": 0.010456007696970498,
+    "pierreherubel": -0.21783220461274228,
+    "thejcron": 0.03444149514520084,
+    "vick_mucunski": 0.16973604007042647,
+    "vukconfidential": -0.023358295629020642
    }
   },
   "likes": {
    "enabled": false,
    "tested_posts": 85,
-   "miss_raw": 2.2701383028989945,
-   "miss_adj": 2.431889075624981,
+   "miss_raw": 2.2719251659540536,
+   "miss_adj": 2.4337949979500237,
    "why": "tested on 85 live posts: typical miss 2.27x without, 2.43x with",
    "judged": 103,
    "adj": {
-    "all": 0.19075905176266084,
-    "itsalexvacca": 0.3843025758063471,
-    "kenny_gtm": -0.07021589961567126,
-    "michlieben": 0.013835653954412663,
-    "nikolak47": 0.09686500431919484,
-    "pierreherubel": -0.18775244874453573,
-    "thejcron": 0.03967835766379621,
-    "vick_mucunski": 0.14155741319991444,
-    "vukconfidential": 0.33140802566268057
+    "all": 0.19234594580720638,
+    "itsalexvacca": 0.385260578430625,
+    "kenny_gtm": -0.06999891838719835,
+    "michlieben": 0.014400035678830914,
+    "nikolak47": 0.09814027848843702,
+    "pierreherubel": -0.18685335299020284,
+    "thejcron": 0.04108893014783671,
+    "vick_mucunski": 0.14283268736915664,
+    "vukconfidential": 0.3349284055208007
    }
   },
   "quotes": {
@@ -61,20 +61,20 @@
   "replies": {
    "enabled": false,
    "tested_posts": 85,
-   "miss_raw": 1.8803168864481619,
-   "miss_adj": 1.9071870027822642,
-   "why": "tested on 85 live posts: typical miss 1.88x without, 1.91x with",
+   "miss_raw": 1.875156099915446,
+   "miss_adj": 1.9019524675450032,
+   "why": "tested on 85 live posts: typical miss 1.88x without, 1.90x with",
    "judged": 103,
    "adj": {
-    "all": 0.06926248121047246,
-    "itsalexvacca": 0.25722654608126905,
-    "kenny_gtm": -0.040504716912998645,
-    "michlieben": 0.29341813249853127,
-    "nikolak47": 0.1241206979140322,
-    "pierreherubel": -0.054204380772961705,
-    "thejcron": -0.019540144888764654,
-    "vick_mucunski": 0.04452046593020971,
-    "vukconfidential": -0.05544280974925497
+    "all": 0.07449926334891283,
+    "itsalexvacca": 0.2590608445580299,
+    "kenny_gtm": -0.032834467738072776,
+    "michlieben": 0.2991488226089586,
+    "nikolak47": 0.1283291282210565,
+    "pierreherubel": -0.0512373467714026,
+    "thejcron": -0.014885227432373208,
+    "vick_mucunski": 0.048728896237234004,
+    "vukconfidential": -0.053353274652038124
    }
   },
   "reposts": {
@@ -99,39 +99,39 @@
   "views": {
    "enabled": false,
    "tested_posts": 85,
-   "miss_raw": 2.9044657885836984,
-   "miss_adj": 3.224876135698437,
-   "why": "tested on 85 live posts: typical miss 2.90x without, 3.22x with",
+   "miss_raw": 2.9052494713806722,
+   "miss_adj": 3.225190542263182,
+   "why": "tested on 85 live posts: typical miss 2.91x without, 3.23x with",
    "judged": 103,
    "adj": {
-    "all": 0.1860965636393496,
-    "itsalexvacca": 0.4574980266864721,
-    "kenny_gtm": -0.1600474852783517,
-    "michlieben": 0.076833260674107,
-    "nikolak47": 0.05940012043036558,
-    "pierreherubel": -0.16548427008781033,
-    "thejcron": -0.05680305454280035,
-    "vick_mucunski": -0.15813851354287536,
-    "vukconfidential": 0.12461015472003978
+    "all": 0.19181862909030684,
+    "itsalexvacca": 0.4629054401179444,
+    "kenny_gtm": -0.15502776337975332,
+    "michlieben": 0.08497473128783742,
+    "nikolak47": 0.06399853850963227,
+    "pierreherubel": -0.16180612197676003,
+    "thejcron": -0.0517167741419495,
+    "vick_mucunski": -0.15354009546360864,
+    "vukconfidential": 0.12866495776232995
    }
   },
   "xscore": {
    "enabled": false,
    "tested_posts": 85,
-   "miss_raw": 2.143931341461122,
-   "miss_adj": 2.252476111153868,
+   "miss_raw": 2.1448313799631142,
+   "miss_adj": 2.2533706727497003,
    "why": "tested on 85 live posts: typical miss 2.14x without, 2.25x with",
    "judged": 103,
    "adj": {
-    "all": 0.16787060015422312,
-    "itsalexvacca": 0.3556037844419535,
-    "kenny_gtm": -0.00171878127821129,
-    "michlieben": 0.26476269545327863,
-    "nikolak47": 0.1760983329613813,
-    "pierreherubel": -0.1726238401565689,
-    "thejcron": -0.06826773946264456,
-    "vick_mucunski": 0.07549022210874953,
-    "vukconfidential": 0.12983699755753958
+    "all": 0.17109367043167806,
+    "itsalexvacca": 0.35696621086307334,
+    "kenny_gtm": 0.0019504970560482449,
+    "michlieben": 0.2683907927232613,
+    "nikolak47": 0.1786884858985723,
+    "pierreherubel": -0.17079772655286812,
+    "thejcron": -0.06540278810490685,
+    "vick_mucunski": 0.07808037504594051,
+    "vukconfidential": 0.13187277295204627
    }
   }
  }
