@@ -59,7 +59,7 @@
 | signals / email / leads | 58 | 1.24× | 56% | 1,592 | 10.1 | 11% |
 | ai / agents / agencies | 57 | 0.91× | 45% | 200 | 10.0 | 0% |
 | email / cold email / cold | 14 | 0.74× | 42% | 714 | 17.1 | 0% |
-| said / cook / build | 43 | 0.50× | 33% | 131 | 7.5 | 1% |
+| said / cook / build | 43 | 0.50× | 33% | 132 | 7.5 | 1% |
 | laptop / great / gift | 50 | 0.38× | 19% | 122 | 8.5 | 25% |
 | german / line wrong / inside days | 14 | 0.12× | 0% | 121 | 3.0 | — |
 
@@ -78,7 +78,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 12-17 UTC | 111 | 1.41× | 53% | 557 | 9.8 | 11% |
 | 18-23 UTC | 95 | 1.13× | 52% | 1,261 | 7.8 | 17% |
-| 06-11 UTC | 66 | 0.50× | 30% | 132 | 9.7 | 25% |
+| 06-11 UTC | 66 | 0.50× | 30% | 134 | 9.7 | 25% |
 | 00-05 UTC | 17 | 0.00× | 8% | 118 | 0.0 | — |
 
 ## Weekday
@@ -105,11 +105,11 @@ X's published ranker shows a 2nd post by the same author to a viewer in the same
 
 ## Data check (1C gate)
 
-Totals for October 2026 in this store vs xplatform's own client summary:
+Totals for November 2026 in this store vs xplatform's own client summary:
 
 | measure | xplatform (raw posts) | this store | match |
 |---|---:|---:|---|
-| posts (excl. retweets) | 123 | 123 | ✓ |
-| likes | 15,357 | 15,357 | ✓ |
-| views | 10,499,423 | 10,499,423 | ✓ |
+| posts (excl. retweets) | 22 | 22 | ✓ |
+| likes | 215 | 215 | ✓ |
+| views | 48,777 | 48,777 | ✓ |
 

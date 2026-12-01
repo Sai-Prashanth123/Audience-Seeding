@@ -30,9 +30,9 @@
   "inside": 0.7735849056603774
  },
  "xscore": {
-  "alpha": 0.184,
+  "alpha": 0.204,
   "judged": 106,
-  "inside": 0.7924528301886793
+  "inside": 0.8018867924528302
  },
  "itsalexvacca|bookmarks": {
   "alpha": 0.048,
@@ -170,8 +170,8 @@
   "inside": 0.8888888888888888
  },
  "vukconfidential|xscore": {
-  "alpha": 0.184,
+  "alpha": 0.224,
   "judged": 18,
-  "inside": 0.7777777777777778
+  "inside": 0.8333333333333334
  }
 }

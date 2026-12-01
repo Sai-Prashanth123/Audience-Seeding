@@ -99,11 +99,11 @@ X's published ranker shows a 2nd post by the same author to a viewer in the same
 
 ## Data check (1C gate)
 
-Totals for October 2026 in this store vs xplatform's own client summary:
+Totals for November 2026 in this store vs xplatform's own client summary:
 
 | measure | xplatform (raw posts) | this store | match |
 |---|---:|---:|---|
-| posts (excl. retweets) | 150 | 150 | ✓ |
-| likes | 76 | 76 | ✓ |
-| views | 6,346 | 6,346 | ✓ |
+| posts (excl. retweets) | 0 | 0 | ✓ |
+| likes | 0 | 0 | ✓ |
+| views | 0 | 0 | ✓ |
 
