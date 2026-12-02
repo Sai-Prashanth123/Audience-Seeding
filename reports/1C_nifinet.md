@@ -35,7 +35,7 @@
 | short + media | 33 | 1.07× | 50% | 95 | 21.1 | 9% |
 | long-form post | 51 | 1.00× | 48% | 769 | 12.6 | 13% |
 | short text | 31 | 0.66× | 33% | 52 | 7.8 | — |
-| quote post | 121 | 0.49× | 26% | 220 | 5.2 | 0% |
+| quote post | 121 | 0.49× | 26% | 220 | 5.4 | 0% |
 
 ## Opening line (hook)
 
@@ -55,7 +55,7 @@
 | topic | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | outbound / signal based / based | 21 | 3.96× | 86% | 7,673 | 4.0 | 31% |
-| claude / claude code / code | 32 | 2.15× | 62% | 888 | 7.4 | 18% |
+| claude / claude code / code | 32 | 2.15× | 62% | 889 | 7.4 | 18% |
 | signals / email / leads | 58 | 1.24× | 56% | 1,592 | 10.1 | 11% |
 | ai / agents / agencies | 57 | 0.91× | 45% | 200 | 10.0 | 0% |
 | email / cold email / cold | 14 | 0.74× | 42% | 714 | 17.1 | 0% |
@@ -68,7 +68,7 @@
 | length | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | 281-1,000 | 44 | 1.70× | 63% | 726 | 11.3 | 0% |
-| <100 chars | 115 | 1.00× | 44% | 239 | 5.3 | 21% |
+| <100 chars | 115 | 1.00× | 44% | 239 | 5.4 | 21% |
 | 1,000+ | 60 | 0.99× | 49% | 1,410 | 10.4 | 19% |
 | 100-280 | 70 | 0.50× | 33% | 174 | 8.1 | 17% |
 
@@ -78,7 +78,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 12-17 UTC | 111 | 1.41× | 53% | 557 | 9.8 | 11% |
 | 18-23 UTC | 95 | 1.13× | 52% | 1,261 | 7.8 | 17% |
-| 06-11 UTC | 66 | 0.50× | 30% | 134 | 9.7 | 25% |
+| 06-11 UTC | 66 | 0.50× | 30% | 136 | 9.7 | 25% |
 | 00-05 UTC | 17 | 0.00× | 8% | 118 | 0.0 | — |
 
 ## Weekday
@@ -110,6 +110,6 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 | measure | xplatform (raw posts) | this store | match |
 |---|---:|---:|---|
 | posts (excl. retweets) | 22 | 22 | ✓ |
-| likes | 215 | 215 | ✓ |
-| views | 48,777 | 48,777 | ✓ |
+| likes | 216 | 216 | ✓ |
+| views | 48,828 | 48,828 | ✓ |
 
