@@ -1,42 +1,42 @@
 {
- "updated_at": "2026-12-02T22:12:37.518017+00:00",
+ "updated_at": "2026-12-03T07:11:15.866646+00:00",
  "actions": {
   "bookmarks": {
    "enabled": false,
    "tested_posts": 99,
-   "miss_raw": 2.6069480140060923,
-   "miss_adj": 2.8109897979600573,
-   "why": "tested on 99 live posts: typical miss 2.61x without, 2.81x with",
+   "miss_raw": 2.6026133951815855,
+   "miss_adj": 2.80577536250164,
+   "why": "tested on 99 live posts: typical miss 2.60x without, 2.81x with",
    "judged": 117,
    "adj": {
-    "all": -0.033073088860427,
-    "itsalexvacca": 0.4070829294561289,
-    "kenny_gtm": -0.24142441199619058,
-    "michlieben": -0.1709709868219795,
-    "nikolak47": -0.1323602436104381,
-    "pierreherubel": -0.31852073755506544,
-    "thejcron": -0.12352663376918988,
-    "vick_mucunski": 0.026919788763017885,
-    "vukconfidential": -0.053551437405760675
+    "all": -0.031282362130494165,
+    "itsalexvacca": 0.41259024905728053,
+    "kenny_gtm": -0.24084225606296417,
+    "michlieben": -0.16943072834623196,
+    "nikolak47": -0.13092116357185313,
+    "pierreherubel": -0.31884528340046436,
+    "thejcron": -0.12193487667591624,
+    "vick_mucunski": 0.028358868801602863,
+    "vukconfidential": -0.052880637493577465
    }
   },
   "likes": {
    "enabled": false,
    "tested_posts": 99,
-   "miss_raw": 2.288676658014065,
-   "miss_adj": 2.390134131922525,
+   "miss_raw": 2.28913960025735,
+   "miss_adj": 2.3906175964839824,
    "why": "tested on 99 live posts: typical miss 2.29x without, 2.39x with",
    "judged": 117,
    "adj": {
-    "all": 0.06038013444786313,
-    "itsalexvacca": 0.38837610236537184,
-    "kenny_gtm": -0.16081222412810547,
-    "michlieben": -0.1645445673656223,
-    "nikolak47": -0.00791128243846314,
-    "pierreherubel": -0.2616219874293497,
-    "thejcron": -0.07621401328269065,
-    "vick_mucunski": 0.03678112644225648,
-    "vukconfidential": 0.34654063601641083
+    "all": 0.06092800404713439,
+    "itsalexvacca": 0.3885581779920663,
+    "kenny_gtm": -0.1606341145748616,
+    "michlieben": -0.1636012226215251,
+    "nikolak47": -0.007470998507431173,
+    "pierreherubel": -0.26131157777577135,
+    "thejcron": -0.07572701808333843,
+    "vick_mucunski": 0.037221410373288424,
+    "vukconfidential": 0.34674586603444546
    }
   },
   "quotes": {
@@ -99,39 +99,39 @@
   "views": {
    "enabled": false,
    "tested_posts": 99,
-   "miss_raw": 2.824134570338065,
-   "miss_adj": 3.066295861517437,
-   "why": "tested on 99 live posts: typical miss 2.82x without, 3.07x with",
+   "miss_raw": 2.821865381491944,
+   "miss_adj": 3.0638123319918007,
+   "why": "tested on 99 live posts: typical miss 2.82x without, 3.06x with",
    "judged": 117,
    "adj": {
-    "all": -0.04497282659656918,
-    "itsalexvacca": 0.36017479344678177,
-    "kenny_gtm": -0.3083072160914546,
-    "michlieben": -0.18547471145799313,
-    "nikolak47": -0.1262939564257854,
-    "pierreherubel": -0.29439865456588893,
-    "thejcron": -0.2621980680858393,
-    "vick_mucunski": -0.33969205426408366,
-    "vukconfidential": 0.1156509358405651
+    "all": -0.04227125018068644,
+    "itsalexvacca": 0.36182519977596406,
+    "kenny_gtm": -0.3061693471951507,
+    "michlieben": -0.18233122115777006,
+    "nikolak47": -0.12412289111033406,
+    "pierreherubel": -0.2926325978844897,
+    "thejcron": -0.25979666682727687,
+    "vick_mucunski": -0.33752098894863236,
+    "vukconfidential": 0.11788072710670658
    }
   },
   "xscore": {
    "enabled": false,
    "tested_posts": 99,
-   "miss_raw": 2.132765601048456,
-   "miss_adj": 2.231635211613375,
+   "miss_raw": 2.132989859485813,
+   "miss_adj": 2.2314075732004874,
    "why": "tested on 99 live posts: typical miss 2.13x without, 2.23x with",
    "judged": 117,
    "adj": {
-    "all": 0.027490754551694654,
-    "itsalexvacca": 0.3280413960275898,
-    "kenny_gtm": -0.08305570624403258,
-    "michlieben": 0.02427573064016218,
-    "nikolak47": 0.06328500960532905,
-    "pierreherubel": -0.25215966273336254,
-    "thejcron": -0.19304982444266988,
-    "vick_mucunski": -0.03732310124730272,
-    "vukconfidential": 0.14739589420040267
+    "all": 0.02777445036584897,
+    "itsalexvacca": 0.3281356777567119,
+    "kenny_gtm": -0.08296347821242911,
+    "michlieben": 0.02476420993443366,
+    "nikolak47": 0.06351299580576675,
+    "pierreherubel": -0.25199892755201575,
+    "thejcron": -0.19279765038564384,
+    "vick_mucunski": -0.037095115046865024,
+    "vukconfidential": 0.1475021656510045
    }
   }
  }

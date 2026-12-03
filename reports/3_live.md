@@ -11,7 +11,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | ALL | reposts | 117 | 80% | 2.08× |
 | ALL | views | 117 | 74% | 2.83× |
 | ALL | xscore | 117 | 79% | 2.23× |
-| itsalexvacca | bookmarks | 28 | 68% | 3.86× |
+| itsalexvacca | bookmarks | 28 | 68% | 3.83× |
 | itsalexvacca | likes | 28 | 71% | 3.29× |
 | itsalexvacca | quotes | 28 | 86% | 1.60× |
 | itsalexvacca | replies | 28 | 82% | 2.06× |
@@ -30,7 +30,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | michlieben | quotes | 27 | 85% | 1.31× |
 | michlieben | replies | 27 | 74% | 1.99× |
 | michlieben | reposts | 27 | 78% | 2.09× |
-| michlieben | views | 27 | 74% | 2.36× |
+| michlieben | views | 27 | 74% | 2.35× |
 | michlieben | xscore | 27 | 81% | 2.18× |
 | nikolak47 | bookmarks | 2 | 100% | 1.70× |
 | nikolak47 | likes | 2 | 100% | 1.32× |
@@ -39,7 +39,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | nikolak47 | reposts | 2 | 100% | 1.61× |
 | nikolak47 | views | 2 | 50% | 1.57× |
 | nikolak47 | xscore | 2 | 100% | 1.54× |
-| pierreherubel | bookmarks | 7 | 71% | 3.30× |
+| pierreherubel | bookmarks | 7 | 71% | 3.31× |
 | pierreherubel | likes | 7 | 57% | 2.73× |
 | pierreherubel | quotes | 7 | 86% | 1.38× |
 | pierreherubel | replies | 7 | 86% | 1.96× |
