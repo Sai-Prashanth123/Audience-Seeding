@@ -42,7 +42,7 @@
 | hook | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | announcement ⚠ few posts | 1 | 6.11× | 100% | 8,037 | 14.5 | 13% |
-| giveaway / comment-to-get | 10 | 3.36× | 67% | 2,542 | 10.6 | 1% |
+| giveaway / comment-to-get | 10 | 3.36× | 67% | 2,544 | 10.6 | 1% |
 | how-to / list | 5 | 2.07× | 50% | 146 | 10.4 | — |
 | question | 6 | 1.00× | 0% | 88 | 21.3 | — |
 | statement | 212 | 1.00× | 48% | 397 | 7.4 | 18% |
@@ -55,7 +55,7 @@
 | topic | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | outbound / signal based / based | 21 | 3.96× | 86% | 7,673 | 4.0 | 31% |
-| claude / claude code / code | 32 | 2.15× | 62% | 889 | 7.4 | 18% |
+| claude / claude code / code | 32 | 2.15× | 62% | 890 | 7.4 | 18% |
 | signals / email / leads | 58 | 1.24× | 56% | 1,592 | 10.1 | 11% |
 | ai / agents / agencies | 57 | 0.91× | 45% | 200 | 10.0 | 0% |
 | email / cold email / cold | 14 | 0.74× | 42% | 714 | 17.1 | 0% |
@@ -111,5 +111,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 22 | 22 | ✓ |
 | likes | 216 | 216 | ✓ |
-| views | 48,828 | 48,828 | ✓ |
+| views | 48,854 | 48,854 | ✓ |
 

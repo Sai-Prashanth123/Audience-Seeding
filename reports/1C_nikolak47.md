@@ -6,7 +6,7 @@
 
 ## Headline
 
-- Median views per post: **2,451**
+- Median views per post: **2,453**
 - Median X-weighted score per 1k views: **20.0**
 - Average niche share of engagers (posts with ≥3 captured): **28%**
 
@@ -76,7 +76,7 @@
 
 | hour_block | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 12-17 UTC | 136 | 1.17× | 59% | 2,432 | 19.7 | 29% |
+| 12-17 UTC | 136 | 1.17× | 59% | 2,434 | 19.7 | 29% |
 | 18-23 UTC | 53 | 0.98× | 43% | 3,151 | 17.7 | 20% |
 | 06-11 UTC | 26 | 0.82× | 36% | 1,626 | 24.8 | 38% |
 | 00-05 UTC | 12 | 0.55× | 44% | 1,656 | 25.6 | 37% |
@@ -87,7 +87,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | Sun | 6 | 2.07× | 100% | 10,636 | 14.2 | 21% |
 | Sat | 21 | 1.18× | 60% | 1,470 | 26.1 | 48% |
-| Thu | 45 | 1.17× | 60% | 2,451 | 22.6 | 33% |
+| Thu | 45 | 1.17× | 60% | 2,453 | 22.6 | 33% |
 | Tue | 43 | 1.13× | 56% | 2,773 | 17.4 | 19% |
 | Fri | 29 | 1.04× | 52% | 3,192 | 18.1 | 30% |
 | Mon | 42 | 0.92× | 45% | 2,380 | 18.8 | 28% |
@@ -97,7 +97,7 @@
 
 | day_slot | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 3rd+ | 7 | 1.11× | 71% | 1,359 | 43.6 | 51% |
+| 3rd+ | 7 | 1.11× | 71% | 1,359 | 43.5 | 51% |
 | 1st post of day | 170 | 1.10× | 54% | 2,858 | 17.9 | 26% |
 | 2nd | 50 | 0.91× | 42% | 1,874 | 21.6 | 28% |
 
@@ -111,5 +111,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 142 | 142 | ✓ |
 | likes | 1,646 | 1,646 | ✓ |
-| views | 83,033 | 83,033 | ✓ |
+| views | 83,035 | 83,035 | ✓ |
 
