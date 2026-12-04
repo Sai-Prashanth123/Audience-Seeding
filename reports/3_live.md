@@ -19,7 +19,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | itsalexvacca | views | 31 | 71% | 4.01× |
 | itsalexvacca | xscore | 31 | 74% | 2.76× |
 | kenny_gtm | bookmarks | 32 | 78% | 2.65× |
-| kenny_gtm | likes | 32 | 84% | 2.05× |
+| kenny_gtm | likes | 32 | 84% | 2.04× |
 | kenny_gtm | quotes | 32 | 91% | 1.26× |
 | kenny_gtm | replies | 32 | 84% | 1.79× |
 | kenny_gtm | reposts | 32 | 88% | 1.99× |
@@ -30,7 +30,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | michlieben | quotes | 30 | 87% | 1.29× |
 | michlieben | replies | 30 | 77% | 1.89× |
 | michlieben | reposts | 30 | 80% | 2.00× |
-| michlieben | views | 30 | 77% | 2.39× |
+| michlieben | views | 30 | 77% | 2.38× |
 | michlieben | xscore | 30 | 83% | 2.05× |
 | nikolak47 | bookmarks | 2 | 100% | 1.70× |
 | nikolak47 | likes | 2 | 100% | 1.32× |
