@@ -4,13 +4,13 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 
 | client | action | posts | inside the 80% range | typical miss |
 |---|---|---:|---:|---:|
-| ALL | bookmarks | 139 | 75% | 2.85× |
-| ALL | likes | 139 | 78% | 2.33× |
-| ALL | quotes | 139 | 83% | 1.36× |
-| ALL | replies | 139 | 78% | 1.94× |
-| ALL | reposts | 139 | 81% | 2.07× |
-| ALL | views | 139 | 71% | 2.86× |
-| ALL | xscore | 139 | 80% | 2.24× |
+| ALL | bookmarks | 141 | 75% | 2.83× |
+| ALL | likes | 141 | 78% | 2.33× |
+| ALL | quotes | 141 | 84% | 1.35× |
+| ALL | replies | 141 | 79% | 1.93× |
+| ALL | reposts | 141 | 81% | 2.05× |
+| ALL | views | 141 | 72% | 2.86× |
+| ALL | xscore | 141 | 79% | 2.26× |
 | itsalexvacca | bookmarks | 34 | 71% | 4.16× |
 | itsalexvacca | likes | 34 | 74% | 3.22× |
 | itsalexvacca | quotes | 34 | 74% | 1.60× |
@@ -32,6 +32,13 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | michlieben | reposts | 33 | 82% | 1.99× |
 | michlieben | views | 33 | 79% | 2.34× |
 | michlieben | xscore | 33 | 85% | 2.03× |
+| nifinet | bookmarks | 2 | 100% | 1.54× |
+| nifinet | likes | 2 | 100% | 2.50× |
+| nifinet | quotes | 2 | 100% | 1.00× |
+| nifinet | replies | 2 | 100% | 1.20× |
+| nifinet | reposts | 2 | 100% | 1.27× |
+| nifinet | views | 2 | 100% | 3.05× |
+| nifinet | xscore | 2 | 50% | 3.64× |
 | nikolak47 | bookmarks | 2 | 100% | 1.70× |
 | nikolak47 | likes | 2 | 100% | 1.32× |
 | nikolak47 | quotes | 2 | 100% | 1.81× |
@@ -65,5 +72,5 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | vukconfidential | quotes | 24 | 75% | 1.33× |
 | vukconfidential | replies | 24 | 75% | 1.90× |
 | vukconfidential | reposts | 24 | 96% | 1.53× |
-| vukconfidential | views | 24 | 79% | 2.19× |
+| vukconfidential | views | 24 | 79% | 2.18× |
 | vukconfidential | xscore | 24 | 83% | 1.98× |

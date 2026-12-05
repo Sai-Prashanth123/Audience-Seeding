@@ -1,38 +1,38 @@
 {
  "bookmarks": {
-  "alpha": 0.062,
-  "judged": 139,
-  "inside": 0.7482014388489209
+  "alpha": 0.07,
+  "judged": 141,
+  "inside": 0.75177304964539
  },
  "likes": {
-  "alpha": 0.136,
-  "judged": 139,
-  "inside": 0.7769784172661871
+  "alpha": 0.144,
+  "judged": 141,
+  "inside": 0.7801418439716312
  },
  "quotes": {
-  "alpha": 0.296,
-  "judged": 139,
-  "inside": 0.8345323741007195
+  "alpha": 0.304,
+  "judged": 141,
+  "inside": 0.8368794326241135
  },
  "replies": {
-  "alpha": 0.156,
-  "judged": 139,
-  "inside": 0.7841726618705036
+  "alpha": 0.164,
+  "judged": 141,
+  "inside": 0.7872340425531915
  },
  "reposts": {
-  "alpha": 0.216,
-  "judged": 139,
-  "inside": 0.8057553956834532
+  "alpha": 0.224,
+  "judged": 141,
+  "inside": 0.8085106382978723
  },
  "views": {
-  "alpha": 0.01,
-  "judged": 139,
-  "inside": 0.7122302158273381
+  "alpha": 0.018,
+  "judged": 141,
+  "inside": 0.7163120567375887
  },
  "xscore": {
-  "alpha": 0.196,
-  "judged": 139,
-  "inside": 0.7985611510791367
+  "alpha": 0.184,
+  "judged": 141,
+  "inside": 0.7943262411347518
  },
  "itsalexvacca|bookmarks": {
   "alpha": 0.072,
