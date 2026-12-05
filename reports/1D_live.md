@@ -4,9 +4,9 @@ Each pilot-client post was scored **within its first hours, before its outcome w
 
 | client | posts | Spearman (expected vs actual, vs usual) | predicted above usual → was above usual |
 |---|---:|---:|---:|
-| itsalexvacca | 47 | 0.49 | 93% of 14 |
-| kenny_gtm | 45 | 0.42 | 65% of 34 |
-| michlieben | 45 | 0.35 | 62% of 21 |
+| itsalexvacca | 48 | 0.50 | 93% of 14 |
+| kenny_gtm | 47 | 0.44 | 66% of 35 |
+| michlieben | 46 | 0.32 | 62% of 21 |
 | nifinet | 2 | — | 0% of 1 |
 | nikolak47 | 15 | 0.08 | 89% of 9 |
 | pierreherubel | 15 | 0.05 | 54% of 13 |
@@ -14,5 +14,5 @@ Each pilot-client post was scored **within its first hours, before its outcome w
 | vick_mucunski | 2 | — | — |
 | vukconfidential | 26 | 0.12 | 67% of 15 |
 
-198 posts evaluated so far (06 Nov – 02 Dec). The plan runs this for two weeks before judging it.
+202 posts evaluated so far (06 Nov – 02 Dec). The plan runs this for two weeks before judging it.
 
