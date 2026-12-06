@@ -14,7 +14,7 @@
 
 - **7.6×** · 2,878 views · long-form post, statement · [The best argument I have heard against my own job came from Shopify's head of growth.  They do not have a CMO and it's a deliberate choice: ](https://x.com/VukConfidential/status/2085372913042305513)
 - **7.4×** · 1,920 views · long-form post, giveaway / comment-to-get · [Stan Stojanović spent $3k to $5k a month on ads and got replies from 574 enterprise buyers, in a market where 1 deal is worth up to $800k.  ](https://x.com/VukConfidential/status/2108216400418680960)
-- **6.0×** · 1,725 views · long-form post, statement · [Hiring is still one of the cleanest intent signals in GTM.  Jobs just went live in @loopsterGTM. 104M job posts. 250k new ones every single ](https://x.com/VukConfidential/status/2127749882005860824)
+- **6.0×** · 1,727 views · long-form post, statement · [Hiring is still one of the cleanest intent signals in GTM.  Jobs just went live in @loopsterGTM. 104M job posts. 250k new ones every single ](https://x.com/VukConfidential/status/2127749882005860824)
 - **5.4×** · 4,540 views · article, statement · [How to book 40 meetings a month with outbound: the 6-step system behind our DFY program](https://x.com/VukConfidential/status/2107504291862991358)
 - **4.8×** · 7,546 views · quote post, number / result · [I spent almost four years selling cold email. Employee #1 at the tool. They were doing like $250K ARR when I joined. $13.5M when I left.  Fo](https://x.com/VukConfidential/status/2094466245257318874)
 
@@ -33,8 +33,8 @@
 | article | 19 | 1.97× | 74% | 2,895 | 10.3 | 18% |
 | quote post | 21 | 1.33× | 62% | 2,198 | 11.6 | 18% |
 | long-form post | 70 | 0.99× | 49% | 612 | 26.9 | 23% |
-| thread | 12 | 0.90× | 45% | 406 | 41.3 | 31% |
-| short + media ⚠ few posts | 3 | 0.61× | 33% | 251 | 32.7 | 25% |
+| thread | 12 | 0.90× | 45% | 406 | 41.2 | 31% |
+| short + media ⚠ few posts | 3 | 0.61× | 33% | 252 | 32.6 | 25% |
 | short text ⚠ few posts | 4 | 0.46× | 0% | 170 | 52.8 | — |
 
 ## Opening line (hook)
@@ -46,7 +46,7 @@
 | contrarian ⚠ few posts | 2 | 1.04× | 50% | 1,458 | 33.7 | 33% |
 | statement | 55 | 1.00× | 51% | 851 | 18.4 | 25% |
 | how-to / list | 8 | 0.94× | 50% | 895 | 13.1 | — |
-| story | 17 | 0.83× | 44% | 415 | 32.7 | 19% |
+| story | 17 | 0.83× | 44% | 415 | 32.6 | 19% |
 | question ⚠ few posts | 1 | 0.26× | 0% | 184 | 19.2 | — |
 
 ## Topic cluster
@@ -54,10 +54,10 @@
 | topic | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | reply / acceptance / rate | 15 | 1.44× | 64% | 813 | 23.4 | 8% |
-| cold / list / warm | 16 | 1.33× | 60% | 616 | 19.4 | 34% |
+| cold / list / warm | 16 | 1.33× | 60% | 618 | 19.4 | 34% |
 | arr / saas / distribution | 30 | 1.31× | 69% | 1,916 | 12.3 | 21% |
 | loop / content / mouth | 16 | 1.11× | 56% | 606 | 22.5 | 19% |
-| signals / meetings / loopster | 17 | 1.02× | 53% | 421 | 40.3 | 26% |
+| signals / meetings / loopster | 17 | 1.02× | 53% | 421 | 40.2 | 26% |
 | channel / brand / ai copy | 18 | 0.89× | 29% | 524 | 20.7 | 17% |
 | linkedin outreach / linkedin / outreach | 9 | 0.87× | 50% | 1,458 | 18.1 | 18% |
 | claude / funny / gtm | 8 | 0.86× | 25% | 710 | 25.3 | 43% |
@@ -83,7 +83,7 @@
 
 | weekday | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| Mon | 21 | 1.83× | 76% | 972 | 20.4 | 35% |
+| Mon | 21 | 1.83× | 76% | 973 | 20.4 | 35% |
 | Sun ⚠ few posts | 3 | 1.64× | 100% | 3,776 | 7.7 | — |
 | Wed | 27 | 1.21× | 58% | 669 | 23.4 | 21% |
 | Fri | 20 | 1.02× | 55% | 666 | 18.4 | 17% |
@@ -109,5 +109,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 94 | 94 | ✓ |
 | likes | 380 | 380 | ✓ |
-| views | 17,013 | 17,013 | ✓ |
+| views | 17,025 | 17,025 | ✓ |
 

@@ -12,7 +12,7 @@
 
 ## Best posts (vs own baseline)
 
-- **13.9×** · 100,227 views · article, statement · [How to Become a GTM Engineer: The Complete Guide](https://x.com/Kenny_GTM/status/2122396018008609118)
+- **13.9×** · 100,239 views · article, statement · [How to Become a GTM Engineer: The Complete Guide](https://x.com/Kenny_GTM/status/2122396018008609118)
 - **7.3×** · 2,558 views · quote post, statement · [If you're doing GTM, you might want to save this...  (these are the insights we gathered from building GTM systems for 275+ companies)  ICP ](https://x.com/Kenny_GTM/status/2097036167128764813)
 - **6.6×** · 2,862 views · long-form post, contrarian · [Stop calling outbound your GTM.  Outbound is 1 of the 5 systems behind your pipeline, and you need all 5 running. Here they are:  1/ AI sear](https://x.com/Kenny_GTM/status/2118445946413662223)
 - **5.5×** · 14,700 views · thread, number / result · [GTM back in the day (2023):  • Spray and pray • Export the same Apollo list • Pay a VA to research leads • "Hey {first name}, saw you went t](https://x.com/Kenny_GTM/status/2118685602648596897)
@@ -31,7 +31,7 @@
 | format | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | thread | 5 | 1.95× | 100% | 1,952 | 10.3 | 75% |
-| article | 35 | 1.46× | 71% | 3,145 | 8.6 | 22% |
+| article | 35 | 1.46× | 71% | 3,146 | 8.6 | 22% |
 | short + media ⚠ few posts | 1 | 1.35× | 100% | 2,830 | 14.1 | — |
 | long-form post | 30 | 1.06× | 65% | 607 | 29.6 | 16% |
 | quote post | 45 | 0.56× | 27% | 781 | 19.2 | 35% |
@@ -42,7 +42,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | story ⚠ few posts | 2 | 2.16× | 100% | 466 | 62.5 | — |
 | contrarian ⚠ few posts | 4 | 1.26× | 50% | 1,082 | 33.1 | 30% |
-| statement | 70 | 1.08× | 59% | 2,124 | 13.3 | 26% |
+| statement | 70 | 1.08× | 59% | 2,126 | 13.2 | 26% |
 | number / result | 29 | 0.91× | 46% | 617 | 23.5 | 32% |
 | giveaway / comment-to-get | 5 | 0.64× | 40% | 1,059 | 26.5 | 17% |
 | how-to / list | 6 | 0.63× | 17% | 879 | 23.1 | — |
@@ -55,9 +55,9 @@
 | claude / code / skill | 16 | 1.03× | 53% | 537 | 27.3 | 25% |
 | accounts / account / tier | 21 | 0.96× | 50% | 647 | 26.5 | 22% |
 | linkedin / customers / revenue | 28 | 0.94× | 50% | 1,349 | 14.0 | 24% |
-| cold email / cold / email | 10 | 0.93× | 50% | 1,836 | 11.6 | — |
+| cold email / cold / email | 10 | 0.93× | 50% | 1,846 | 11.5 | — |
 | domain / domains / spam | 14 | 0.90× | 38% | 1,714 | 21.9 | 46% |
-| anthropic / marketer / runs claude ⚠ few posts | 4 | 0.63× | 25% | 1,466 | 11.3 | — |
+| anthropic / marketer / runs claude ⚠ few posts | 4 | 0.63× | 25% | 1,468 | 11.3 | — |
 
 ## Length
 
@@ -81,7 +81,7 @@
 | weekday | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | Sun ⚠ few posts | 3 | 1.35× | 67% | 2,830 | 13.8 | 33% |
-| Mon | 23 | 1.25× | 55% | 2,101 | 23.5 | 30% |
+| Mon | 23 | 1.25× | 55% | 2,102 | 23.5 | 30% |
 | Thu | 22 | 1.22× | 67% | 1,777 | 15.5 | 16% |
 | Wed | 26 | 1.04× | 56% | 952 | 18.3 | 23% |
 | Fri | 16 | 1.01× | 60% | 832 | 11.6 | 38% |
@@ -94,7 +94,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 1st post of day | 78 | 1.04× | 58% | 1,024 | 17.3 | 25% |
 | 3rd+ | 13 | 0.90× | 38% | 1,427 | 11.5 | 42% |
-| 2nd | 25 | 0.81× | 48% | 2,105 | 17.3 | 23% |
+| 2nd | 25 | 0.81× | 48% | 2,109 | 17.3 | 23% |
 
 X's published ranker shows a 2nd post by the same author to a viewer in the same session at ×0.625 and a 3rd at ×0.4375, so later same-day posts are expected to do worse.
 
@@ -106,5 +106,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 95 | 95 | ✓ |
 | likes | 1,879 | 1,879 | ✓ |
-| views | 292,197 | 292,197 | ✓ |
+| views | 292,237 | 292,237 | ✓ |
 

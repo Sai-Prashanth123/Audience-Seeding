@@ -23,14 +23,14 @@
 - **0.0×** · 455 views · short + media, how-to / list · [Here's the right way to copy a viral format on LinkedIn for your own account. ](https://x.com/MichLieben/status/2092945463330951514)
 - **0.0×** · 1,394 views · quote post, number / result · [me after spending 3 weeks building a campaign that AI just did in 15 minutes from a single link ](https://x.com/MichLieben/status/2041304757567205434)
 - **0.0×** · 575 views · quote post, number / result · [When I turned 29, I was pissed I wasn’t a millionnaire, nor I was close from becoming one.  So I figured I’d stop drinking until I was worth](https://x.com/MichLieben/status/2038737227182936103)
-- **0.0×** · 508 views · quote post, number / result · [10,000 leads from one chat should be illegal ](https://x.com/MichLieben/status/2127493445136875981)
+- **0.0×** · 510 views · quote post, number / result · [10,000 leads from one chat should be illegal ](https://x.com/MichLieben/status/2127493445136875981)
 - **0.0×** · 237 views · article, statement · [Run your entire GTM motion from Claude Code](https://x.com/MichLieben/status/2099205855577358557)
 
 ## Format
 
 | format | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| thread | 39 | 1.80× | 82% | 3,424 | 18.8 | 39% |
+| thread | 39 | 1.80× | 82% | 3,426 | 18.8 | 39% |
 | long-form post | 90 | 1.23× | 61% | 2,382 | 17.0 | 26% |
 | article | 157 | 0.96× | 46% | 6,687 | 5.2 | 43% |
 | quote post | 180 | 0.95× | 48% | 4,164 | 8.1 | 36% |
@@ -46,7 +46,7 @@
 | story | 14 | 1.18× | 57% | 2,326 | 12.5 | 38% |
 | how-to / list | 31 | 1.07× | 55% | 4,615 | 8.4 | 39% |
 | statement | 275 | 0.94× | 45% | 5,161 | 6.7 | 42% |
-| question | 6 | 0.88× | 40% | 3,490 | 14.5 | 33% |
+| question | 6 | 0.88× | 40% | 3,492 | 14.5 | 33% |
 | contrarian | 17 | 0.68× | 29% | 2,340 | 10.4 | 42% |
 | announcement ⚠ few posts | 2 | 0.58× | 0% | 6,044 | 6.9 | — |
 
@@ -68,7 +68,7 @@
 | length | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | 1,000+ | 131 | 1.54× | 68% | 3,213 | 16.7 | 33% |
-| 281-1,000 | 77 | 1.19× | 55% | 3,070 | 14.1 | 33% |
+| 281-1,000 | 77 | 1.19× | 55% | 3,073 | 14.1 | 33% |
 | <100 chars | 196 | 0.97× | 47% | 6,708 | 5.2 | 39% |
 | 100-280 | 80 | 0.71× | 34% | 3,854 | 6.1 | 48% |
 
@@ -86,7 +86,7 @@
 | weekday | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | Sun | 29 | 1.44× | 72% | 4,180 | 10.2 | 35% |
-| Sat | 9 | 1.25× | 67% | 6,874 | 8.8 | 50% |
+| Sat | 9 | 1.25× | 67% | 6,876 | 8.8 | 50% |
 | Tue | 85 | 1.17× | 54% | 5,109 | 9.1 | 27% |
 | Fri | 61 | 1.09× | 54% | 5,674 | 6.7 | 40% |
 | Thu | 98 | 1.03× | 51% | 3,754 | 9.8 | 39% |
@@ -111,5 +111,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 356 | 356 | ✓ |
 | likes | 2,313 | 2,313 | ✓ |
-| views | 326,972 | 326,972 | ✓ |
+| views | 327,116 | 327,116 | ✓ |
 
