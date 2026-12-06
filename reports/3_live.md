@@ -28,7 +28,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | michlieben | bookmarks | 35 | 80% | 2.45× |
 | michlieben | likes | 35 | 80% | 2.23× |
 | michlieben | quotes | 35 | 89% | 1.29× |
-| michlieben | replies | 35 | 77% | 1.89× |
+| michlieben | replies | 35 | 77% | 1.88× |
 | michlieben | reposts | 35 | 83% | 1.95× |
 | michlieben | views | 35 | 80% | 2.34× |
 | michlieben | xscore | 35 | 86% | 1.99× |

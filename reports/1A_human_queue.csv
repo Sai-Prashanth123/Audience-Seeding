@@ -1,187 +1,173 @@
 ﻿kind,username,url,model_segment,model_also,ai_segment,ai_also,ai_confidence,ai_reason,bio
-AI and model disagree,coreymode,https://x.com/coreymode,none,,tech,,0.4,"Bio says he founded several ventures linked by shortened URLs, which suggests a tech or startup founder, but there are no posts to confirm what he works on.","Systems Thinker - Master Tinkerer
+AI and model disagree,jdroege,https://x.com/jdroege,none,,ai,,0.45,"Bio says they currently work at Scale AI (previously Benchmark and Uber Eats), but there are no posts to confirm what they write about.","current: 👨‍👩‍👧‍👦,  @scale_AI prev: @benchmark, @ubereats, @axon_us"
+AI and model disagree,michlimlim,https://x.com/michlimlim,tech,b2b,ai,b2b,0.72,"CEO of Flint building self-improving (AI/agent) systems for performance marketing, sold to business customers, and posts about agentifying customer work.","Co-founder, CEO @flintHQ. Building self-improving systems for performance marketing."
+AI and model disagree,fluidsonic,https://x.com/fluidsonic,none,,tech,,0.5,"Bio says they are building @staygenki (an insurance startup) and lists tech interests, but there are few posts to confirm it.","❤️ travel / health / tech / crypto / insurance
+🛠 building @staygenki
+🏳️‍🌈 hell yes world residents"
+AI and model disagree,leakerapple,https://x.com/leakerapple,tech,,none,,0.8,"Consumer tech gadget leaks and reviews (Apple, iPad, Surface Duo), not SaaS founding, B2B selling, or AI building.",Former Apple leaker featured on Max Tech and FPT. Not affiliated with Apple Inc in any way ⚠️ DM or leakerapple@gmail.com for leaks or business enquires ✉️
+AI and model disagree,ypatil125,https://x.com/ypatil125,tech,,ai,tech,0.85,"CEO of Applied Compute, which provides custom model training and inference to enterprise customers, and posts startup revenue and fundraising updates.","Co-Founder, CEO @appliedcompute"
+AI and model disagree,cryptotomyt,https://x.com/cryptotomyt,tech,,none,,0.93,"Co-founder of a crypto token launchpad posting about coins, tokenomics, and onchain value, which is crypto content.",Co-founder @AscendLaunch
+AI and model disagree,herissontemich,https://x.com/herissontemich,ai,,none,,0.85,"Bio describes a web3 'degen' and Base chain researcher with casual AI art, which is crypto-focused rather than B2B, AI building, or SaaS.","base researcher,somewhat ai artist,virtual degen🎩 /web3 pirate 🏴‍☠️"
+AI and model disagree,powersfoss,https://x.com/powersfoss,tech,,none,,0.45,Generic software engineer bio with one reply about running a model locally; too little evidence for any segment.,I am a software engineer just trying to figure things out.
+AI and model disagree,primelineai,https://x.com/primelineai,none,,ai,,0.8,"Bio says they benchmark AI models, Claude Code and agents on their own code and post results, a hands-on AI practitioner.","I run the benchmark on my own code and post what happened. Models, Claude Code, agents. Usually the answer is: measure your own task. Da Nang"
+AI and model disagree,adv_ceo,https://x.com/adv_ceo,none,,b2b,,0.5,"The bio says they have been running ads since 2015, which points to paid acquisition, but there are no posts to confirm it.",running ads since 2015
+AI and model disagree,dropee_app,https://x.com/dropee_app,tech,,none,,0.85,"The account promotes the $DROPEE token with 'you're early' hype, which makes it a crypto project rather than a SaaS or AI builder.","We build 100+ apps a year, driving adoption and revenue to $DROPEE - Led by a unicorn founder and ex-president of Voodoo & EA."
+AI and model disagree,whoisadityaj,https://x.com/whoisadityaj,none,,tech,,0.4,"Bio is just links, and the only post is a reply to developer @theo about t3code, which hints at software/dev interest but the evidence is thin.","🧈 https://t.co/Nybr88U3ng
+🖱️ https://t.co/j7JzTOcbrY
 
-Founder of 
+More @ https://t.co/0daW6XCb2q"
+AI and model disagree,radh1ka_,https://x.com/radh1ka_,b2b,,ai,b2b,0.8,"Bio says she shares AI insights, and her posts show using an AI tool (Perplexity) as an SDR to research leads and write cold emails.","I share insights about AI and data science. Sometimes business and finance too.
+Your only limit is your mindset.
+DM for collaborations ✉️"
+AI and model disagree,_rexliu,https://x.com/_rexliu,none,,tech,,0.4,"Bio only says co-founder of @gen_analysis, suggesting a startup founder, but there are no posts to confirm the focus.",co-founder @gen_analysis
+AI and model disagree,jeremiahprummer,https://x.com/jeremiahprummer,none,,tech,b2b,0.6,"Bio shows he was founder of KnoCommerce and CEO of Stamped (ecommerce SaaS) and now mentors founders, though his posts give little topical evidence.","Helping my friends scale. Family man. Prev: Founder @knocommerce, CEO @ Stamped. Book me on MentorPass. Let’s solve a problem together."
+AI and model disagree,seeksahib,https://x.com/seeksahib,b2b,tech,none,,0.7,"He runs a growth agency for crypto companies and posts mainly about Web3 marketing, such as Solana projects.",Helping crypto companies dominate their niche | CEO @pandoragrowth I Host credible builders in Web3 & Tech on The Based Show
+AI and model disagree,omoreviews,https://x.com/omoreviews,b2b,,tech,,0.85,"Bio describes building a creator-economy SaaS platform for courses and communities with a public MRR progress bar, classic build-in-public.","Building PopHop to help 1,000 creators build 6-figure businesses | All-in-one platform for courses & communities.
 
-https://t.co/elSaSrYFF0
-https://t.co/QP56lsNmM2
-https://t.co/18RIm5lu10
-https://t.co/EURtERmIOU
-https://t.co/adLkTyDMfb"
-AI and model disagree,block9app,https://x.com/block9app,b2b,ai,none,,0.6,Bio centers on Bitcoin L1/L2 consulting and tokenized dApp docs; AI agents are mentioned but within a crypto-focused business.,"BTC L1 & L2 Consulting, Education, & Services
-Managed #Agents As A Service. https://t.co/M9p5eA0IaH.
-#dApp Tokenized Docs 🤖.  Patent pending 📜."
-AI and model disagree,itsscatto,https://x.com/itsscatto,b2b,,tech,b2b,0.6,"Posts discuss solo builders, MVPs, MRR and customer acquisition tactics like cold outreach versus Reddit DMs, though the bio gives little detail.",TLC - The Learning Company
-AI and model disagree,timflynnleary,https://x.com/timflynnleary,b2b,,none,,0.6,"He runs a home-services handyman company selling to homeowners, posting about sales objections and job margins, which is not B2B, AI, or SaaS.","Built a 7-Figure Handyman Company in 12mo, Scaling in public to a $100M exit"
-AI and model disagree,itswesty,https://x.com/itswesty,ai,,tech,ai,0.55,"Bio says he is a founder who vibe codes with Next.js, Vercel and Cursor, and his one post compares AI models, so he looks like a tech builder using AI, but there is little evidence.","Founder of https://t.co/rE93CV3teN. Tech geek, gamer, gin lover and BHAFC supporter. Vibe coding, Next.js, Vercel, Sanity, Cursor"
-AI and model disagree,pzakin,https://x.com/pzakin,ai,,tech,ai,0.6,"VC partner and former startup founder (YC, sold a company) investing in AI and dev tools; the single post is a short reply praising a dev product, so the evidence is thin.","Partner @upfrontvc investing in AI + dev tools. Sold Hyper Travel to @tradeshift. ex @venmo, @usemacro, YC S2010."
-AI and model disagree,theanejageet,https://x.com/theanejageet,b2b,,tech,,0.45,"Bio describes a former Google/Meta growth person now building their own business, and one post discusses user retention and product profitability, but the evidence is thin and mixed with generic commentary.","Built brands. Scaled businesses. Worked at Google & Meta. Now building my own. Sharing what I learn about growth, AI, psychology & wealth."
-AI and model disagree,steveruizok,https://x.com/steveruizok,ai,,tech,ai,0.8,"Founder of tldraw, a tech product, posting about product design and startup building, with some posts on AI prompting and AI engineering.",founder @tldraw
-AI and model disagree,aleshu_ber,https://x.com/aleshu_ber,ai,,none,,0.55,"Bio and post are general AI/tech news commentary and memes rather than building with AI, selling to businesses, or running a SaaS.","Catch up with AI and tech. Focus on what matters, no buzz. Simple visuals, clear explanations, occasional memes. Dad x2."
-AI and model disagree,aminert,https://x.com/aminert,none,,tech,ai,0.55,"Bio describes a startup founder (@attaapp) with an ML PhD and Apple FaceID background, but there are no posts to confirm what he writes about.",Founder @attaapp. ML PhD. Previously worked on FaceID at Apple.
-AI and model disagree,jerols,https://x.com/jerols,ai,,tech,ai,0.62,"Bio shows a product director at Superhuman and past SaaS/app founder, and his top post is about using Claude, though posts are thin.","PM Director/Builder at @superhuman. Past: @coda_hq, founder of @tapityapps & @usehours."
-AI and model disagree,benjammin_sol,https://x.com/benjammin_sol,ai,,none,,0.55,"Bio is about land development and rentals with only a passing mention of AI bots, and the single post is a casual question about operating systems.","I develop land, run rentals, and let my AI bots do the boring parts."
-AI and model disagree,cesargstnn,https://x.com/cesargstnn,ai,tech,b2b,,0.6,"Bio says founder of a Reddit marketing agency, a marketing/lead-gen service sold to businesses; posts are too thin to add much.",❖ Founder Skilfut (reddit agency)
-AI and model disagree,prometheanaix,https://x.com/prometheanaix,none,,ai,,0.55,"Creative director partnered with AI image/video tools like Kling, Higgsfield and InVideo, suggesting AI creative content, though posts give little evidence.","Creative director & creator. Adobe Ambassador, CPP: @ImagineArt_X
- @invideoOfficial @Kling_ai @lovart_ai @higgsfield.  Collab: DM or info@promethean-ai.com"
-AI and model disagree,zoyaa_khan28,https://x.com/zoyaa_khan28,none,,b2b,,0.55,"Bio sells founder personal-branding/visibility services on X to businesses, a B2B growth agency offer, but there are no posts to confirm.","Founder visibility, engineered. 55M+ impressions. 42K+ followers. 9-fig signed. Authority Branding on X."
-AI and model disagree,gr00vyfairy,https://x.com/gr00vyfairy,tech,,ai,tech,0.8,Works in product marketing/GTM at Manus AI and posts about building a startup end-to-end with an AI agent.,"Product Marketing, GTM @manusai |@cueagents | building @ningcollective 🩵🧚‍♀️ 
+🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜ 100K MRR"
+AI and model disagree,teneo_protocol,https://x.com/teneo_protocol,ai,,none,,0.55,"Teneo Protocol is a decentralized network product, likely crypto/DePIN, though its posts focus on web access infrastructure for AI agents and on agent news.","Live access to the open web, built for AI."
+AI and model disagree,jaminel_igwe,https://x.com/jaminel_igwe,none,,ai,,0.55,"Bio says AI evangelist and software developer and lists creator-partner programs for AI tools (Kinovi, Dreamina), but there are no posts to confirm it.","🚀 AI Evangelist | 💻 Software Developer | ➗ Math Enthusiast
+→ Living soft, with AI and Software.
+CPP: @kinovi_ai @dreamina_ai Growth: https://t.co/xbgw3rp3rl"
+AI and model disagree,eidolonnight,https://x.com/eidolonnight,ai,,tech,ai,0.5,"Bio says he does marketing for WordPress at Automattic, a tech company, and his only post jokes about AI agents; evidence is thin.",Monochromatic mad man marketing @WordPress with @Automattic. Hiker of trails. Keeper of fish. Uglier half of a service dog team. All posts are my own.
+AI and model disagree,darrenmarble,https://x.com/darrenmarble,b2b,ai,tech,,0.6,CEO of a fundraising platform posting startup advice like pitch deck slide order for founders raising money.,Creator of Going Public — the first show where viewers Click-to-Invest in real-time. 100M views on X. CEO of @issuanceHQ.
+AI and model disagree,beeforbacon1,https://x.com/beeforbacon1,tech,ai,none,,0.8,"Bio and posts center on Bitcoin and Lightning node management, which is crypto content rather than B2B, AI, or SaaS.","free agent Bitcoin/lightning guy. 
+previously: @voltage_cloud , @thebtcco, @blockdaemonhq 
+aviation enthusiast"
+AI and model disagree,hey_am_cherry,https://x.com/hey_am_cherry,ai,,none,,0.55,"Bio is an AI creator-program promoter for image/video tools offering paid promotions, and the posts show no practitioner AI building or business content.","Exploring the future with AI 
+CPP : @ImagineArt_X | @Hailuo_AI 
 
-views are my own!"
-AI and model disagree,lm_braswell,https://x.com/lm_braswell,b2b,,tech,ai,0.6,A VC partner at Kleiner Perkins and former early Scale AI PM who invests in infra and ML startups; the posts are about the startup ecosystem rather than hands-on AI building.,"partner @kleinerperkins; previously investing @foundersfund, first pm & early eng @scale_ai; if you like infra, ML, or poker let's chat"
-AI and model disagree,hubdotxyz,https://x.com/hubdotxyz,ai,,none,,0.55,"Despite the YC backing and AI/creator-economy wording, the posts read like a crypto-style community project ('First Creator Round', 'layer', engagement-driven AI) rather than practical AI or SaaS building.","Human and Machine Symbiosis.
+📩 DM for paid promotions and collaborations."
+AI and model disagree,mahatopr1yanshu,https://x.com/mahatopr1yanshu,none,,ai,,0.45,"The bio jokes about 'making machines think', hinting at AI/ML work, but there are no posts to confirm what the account actually covers.",making machines think while I overthink if thinking means anything at all
+AI and model disagree,theosteiner,https://x.com/theosteiner,none,,tech,,0.5,"Software engineer in Tokyo and Svelte/Neovim enthusiast posting about developer tools, not B2B selling or AI practice.","🍣 Sushi is life
+🗼 Software Engineer at LINE in Tokyo
+🤖 @sveltejs ambassador
+⌨️ @neovim aficionado
+🐯 tiger․dad at @get_tigermom
 
-Backed by @ycombinator"
-AI and model disagree,genzmultifamily,https://x.com/genzmultifamily,tech,,none,,0.7,"The account is mainly about being a real estate (multifamily rental) investor; one post about building a Grok bot for accounting is incidental, not a focus on AI.","26 year old multifamily investor. 25 units in Ohio, self manage from California.          Nothing I say is advice, just sharing my experience."
-AI and model disagree,kokage_kun,https://x.com/kokage_kun,none,,ai,tech,0.55,"Bio says vibe-coder and AI app builder, but there are no posts to confirm what the account actually shares.",vibe-coder(20)/ai-app builder/...
-AI and model disagree,zaddyfi,https://x.com/zaddyfi,ai,tech,none,,0.45,"Bio says marketing/AI at a startup but the posts are casual commentary about creator pay rates with no clear practitioner AI, SaaS, or B2B content; handle style hints at crypto culture.",Marketing/AI @VibeVibeFun
-AI and model disagree,irohan_g,https://x.com/irohan_g,none,,b2b,,0.85,"Bio describes a fractional GTM engineer doing cold email, LinkedIn outreach and CRM work to book meetings; no posts available to confirm.","I turn cold email, LinkedIn and your CRM into booked meetings. Fractional GTM engineer · Clay, EmailBison, HubSpot · 69M+ prospects contacted"
-AI and model disagree,singhalism,https://x.com/singhalism,none,,tech,ai,0.5,"Writes about payments and financial infrastructure as a fintech/tech operator, and the one post discusses agent-commerce tooling for agent builders.","Financial infrastructure, payments & digital trust. Writing Systems Over Signals. Tracking how money moves and who controls the systems behind it."
-AI and model disagree,jkowall,https://x.com/jkowall,none,,tech,,0.6,"Bio shows a product executive at a SaaS infrastructure company and open-source maintainer, but the posts are just brief replies with little topical content.","SVP, Product @spaceliftio | @jaegertracing Maintainer and @OpenSearchProj technical steering committee | When I'm not working I'm diving"
-AI and model disagree,landforce,https://x.com/landforce,ai,tech,none,,0.45,"Bio says 'building things and making content' and posts are about a new HQ building, Siri jokes and viral videos, with no clear SaaS, B2B sales or AI practitioner content.",Building things and making content. 🛠️🏴‍☠️
-AI and model disagree,humantrust_,https://x.com/humantrust_,b2b,ai,tech,b2b,0.62,"Bio is about helping vibecoders market and monetize their products, and the post shares a lead-scoring tool for Kajabi creators, fitting startup/creator software with some lead-gen angle.","Helping vibecoders market their product and make a profitable business out of their ideas. One move a week.
+I'd much rather be on 🦋🦋🦋"
+AI and model disagree,maisonnatmax,https://x.com/maisonnatmax,b2b,,tech,,0.4,"Bio says CEO learning in public about building and making information useful, hinting at a startup founder, but posts give little detail.","ceo. learning in public about building, judgment, and making information useful."
+AI and model disagree,helloprerona,https://x.com/helloprerona,tech,ai,b2b,ai,0.85,"Head of Content at Gojiberry AI (a YC startup) who posts about outbound, LinkedIn lead-gen, demos booked, and pipeline growth for selling to businesses, with Claude-themed AI content.","I make people comment ""Claude"" on LinkedIn │Head of Content @Gojiberryai"
+AI and model disagree,judasphigates8,https://x.com/judasphigates8,tech,,b2b,,0.55,"Bio describes a founder offering client acquisition, trust and retention services to businesses (370+ clients), but posts are thin generic replies.","👑 Founder @ https://t.co/a9zevtVqMF • Client value architecture to win better clients, build trust, retention & lifetime value • 370+ clients • Wealth Wizzards Empire"
+AI and model disagree,jacobvm04,https://x.com/jacobvm04,none,,ai,,0.5,"Bio says robotics/AI research and previously worked at Plastic Labs (an AI startup), but there are no posts to confirm practitioner content.",robotics/ai research | unc dropout | prev @plasticlabs
+AI and model disagree,cagrimbakirci,https://x.com/cagrimbakirci,none,,ai,tech,0.5,PhD in evolutionary algorithms and founder of a science outlet and a creator-support platform (Kreosus); his posts discuss testing an AI tool and replying to Claude Code's lead (@bcherny) about usage.,"📚 PhD, Evolutionary Algorithms
+🦧 Fascinated by anything that can evolve.
+🧪 #SciComm since 2010.
+💫 Founder: @evrimagaci & @kreosus
+🦜 English tweets only."
+AI and model disagree,frydwia,https://x.com/frydwia,tech,,ai,tech,0.85,"Co-founder of Viktor, an AI employee product, posting about its launch and revenue growth ($15M to $50M ARR, self-serve to enterprise).",co-founder @viktor_com
+AI and model disagree,poudelprakash,https://x.com/poudelprakash,none,,tech,,0.45,"Bio describes an engineering manager scaling engineering teams, which loosely fits tech operators, but there are no posts to confirm it.","Engineering Manager who spent over a decade coding, managing and scaling engineering teams."
+AI and model disagree,hashishrajan,https://x.com/hashishrajan,none,,ai,b2b,0.6,"Bio describes a CISO and author focused on AI security engineering, helping enterprises secure AI agents, but there are no posts to confirm.","CISO | AI Security Engineering author 📕
+Helping enterprises secure AI that takes action.
+Chief Researcher @ AI Security Lab
+🎙️ @CloudSecPod + @AISecPod"
+AI and model disagree,latencius,https://x.com/latencius,none,,ai,,0.62,"A developer whose post shares a talk on practical AI agent use in coding (verification, lint/CI constraints, parallelization).",Dev/ Cargo cult programmer
+AI and model disagree,magverse_ai,https://x.com/magverse_ai,tech,,none,,0.8,"Bio says 'Onchain' and posts are about Web3 creators and KOLs promoting crypto projects, so AI and user-acquisition terms are secondary to crypto.","Sustainable income for creators • Precision user acquisition for brands. AI-powered. Onchain. Real People 🤖❌
+Comm Hub: https://t.co/5MWLfXDUPZ"
+AI and model disagree,jackieberardo,https://x.com/jackieberardo,none,,tech,,0.55,"Bio says she invests at Designer Fund and writes about tech, but her only post is a personal NYC photo, so evidence is thin.","Investing in the future @designerfund. 
 
-→ https://t.co/L4Sd0F5Dsl"
-AI and model disagree,huuvantran,https://x.com/huuvantran,b2b,,tech,,0.7,"Runs Facebook pages for traffic and is building a SaaS tool (Insight Hive) for content research and scheduling, sharing results build-in-public style.","I run FB pages for traffic & $$$. Building Insight Hive to find winning posts, research competitors, track traffic & schedule everything in one place."
-AI and model disagree,bruceandrewmag,https://x.com/bruceandrewmag,none,,tech,,0.5,"Bio says chief of staff at String (a startup) and 'building great things', suggesting a startup operator, but there are no posts to confirm.",building great things // chief of staff at string // ex-bain
-AI and model disagree,seanmcginnis,https://x.com/seanmcginnis,tech,,b2b,,0.5,"He advises founder-led e-commerce businesses on operations (EOS, scorecards), which is business advisory but not clearly GTM, AI, or SaaS.",Senior advisor to founder-led e-commerce companies. EOS expert.
-AI and model disagree,finityx,https://x.com/finityx,none,,tech,b2b,0.45,"Works on payments at Slash, a fintech startup, and replies to a lead-gen/scraping post about cost per 1000 leads; evidence is thin.","payments @slashapp
-https://t.co/iowHDwrYCK"
-AI and model disagree,randfish,https://x.com/randfish,tech,,b2b,tech,0.7,"Rand Fishkin is CEO of SparkToro-style marketing software companies and posts about marketing strategy (Zero Click Marketing, AI visibility), fitting B2B marketing/demand gen with a tech founder angle.","Author of Zero Click Marketing. CEO of https://t.co/UdbZdchqS5, https://t.co/p1vp6dBZkE & https://t.co/hWzhpB4ku1. I help people do better marketing."
-AI and model disagree,cheenaedo,https://x.com/cheenaedo,ai,,tech,ai,0.55,"Bio says they are building Neloz, a tool for X engagement, and posts about AI and vibe coding, but there is little evidence beyond that.","Ideas, insights & observations on AI, business, content and the digital world.
+Writing abt tech @hellofutureof.
 
-Building Neloz to make consistent engagement on X easier."
-AI and model disagree,guydealership,https://x.com/guydealership,b2b,,none,,0.7,"Posts are auto retail industry news and car market stats for dealerships, not B2B GTM, AI building, or SaaS founding.","The voice of auto retail | news, intelligence & industry insight | Ask any dealership question: https://t.co/xyrcQtQhR1"
-AI and model disagree,exadevelopers,https://x.com/exadevelopers,tech,,ai,,0.8,"Developer account for Exa's AI web search API, posting about AI tooling and open-source builds using it.","Official developer account of @ExaAILabs
+Prev. @instagram @meta design research. jackie@designerfund.com"
+AI and model disagree,artists_voyage,https://x.com/artists_voyage,b2b,,none,,0.6,"Bio describes a paid promoter for AI and crypto brands and a BNB holder, and the posts are short generic replies to brands rather than hands-on AI or SaaS work.",Tracking AI news & crypto shifts. I work with AI & crypto brands grow on X + LinkedIn. 150k Family on X n LinkedIn  | DM to collaborate | #BNB Holder
+AI and model disagree,iperautismo,https://x.com/iperautismo,none,,ai,,0.6,"The only post discusses technical details of AI coding sessions and token usage, suggesting a hands-on AI tooling user, though the bio gives no detail.","I shall either find a way, or make one."
+AI and model disagree,kammysliwiec,https://x.com/kammysliwiec,ai,,tech,ai,0.7,Creator of the NestJS open-source framework and co-founder of a dev consultancy; top post announces an MCP module for building AI tools.,"Creator of @nestframework ❤️ Co-Founder of @trilon_io. Google Developer Expert GDE. Speaker, Trainer and Consultant. OpenSource enthusiast. Cat person."
+AI and model disagree,henokejr,https://x.com/henokejr,none,,ai,,0.45,"Bio says Data & ML Engineering, suggesting an AI/ML practitioner, but there are no posts to confirm.",Data & ML Engineering
+AI and model disagree,vida_phils,https://x.com/vida_phils,b2b,,none,,0.55,"A social media and content strategist for brands whose posts are generic networking and self-improvement replies, with no clear B2B sales, AI, or SaaS focus.","Helping brands show up, stand out & grow.
+Social Media & Content Strategist.
+DMs open | vidaphils80@gmail.com"
+AI and model disagree,frankrietta,https://x.com/frankrietta,ai,,tech,ai,0.55,CEO of a security-focused software dev agency who posts about using Claude Code in development work.,"CEO @riettainc, a Security Focused Software Dev Agency. Expert Witness. Husband & Father. M.S. in Information Security. Black belt in Hapkido. OWASP Life Member"
+AI and model disagree,ambroseabaasa,https://x.com/ambroseabaasa,tech,,ai,tech,0.5,"Bio says software engineer/ML and co-founder, and a post jokes about using Claude Code, but evidence is thin.",Software engineer/ ML 👨‍🔧💻 | just a Tech guy l Co-Founder/ https://t.co/9rSqYNZ98r
+AI and model disagree,ayushbench,https://x.com/ayushbench,none,,ai,tech,0.55,"Bio shows work at Mercor (AI data/talent company) and a previous AI startup co-founder role plus VC, but there are no posts to confirm what the account discusses.","Pushing the frontier @Mercor
+Prev. co-founder @conciergedotai 🦾 || VC @Revolution 🚌 || Product @Stryker_NV 🧠 || Research @ J&J 🫀"
+AI and model disagree,waiting4_asi,https://x.com/waiting4_asi,tech,,ai,tech,0.65,"Handle and bio center on AI, and he runs an enterprise AI services company alongside bootstrapped content and software businesses.","waited for agi. i live to experiment. don't take me too seriously I am an idiot. content, games, and tools. 
+what i do: https://t.co/TTTw6uADaH"
+AI and model disagree,johnpolacek,https://x.com/johnpolacek,tech,,ai,tech,0.6,"Software engineer who posts about vibe coding apps with AI prompts and AI filmmaking, with a background building web tools.","Staff Software Eng @ VEG. Amateur AI Filmmaker & Reality Theorist. Creator of web relics like Scrollorama, BigVideo, Responsivator. https://t.co/79DN8SnmDf"
+AI and model disagree,ztownsend,https://x.com/ztownsend,b2b,ai,tech,,0.55,"CEO of Meanwhile, an insurance startup being rebuilt from first principles; that makes him a tech/startup founder, but there is little posting evidence to go on.",CEO @meanwhile Rebuilding long-term insurance from first principles to protect your family and your wealth.
+AI and model disagree,r_cauldron,https://x.com/r_cauldron,b2b,,tech,,0.75,Bio describes a startup founding engineer and founder building a product in public toward an MRR goal; no posts to confirm.,"Founding Engineer @ VC-backed startup
+Founder @ ProductFlow - coming soon
+Building in public → $100k MRR"
+AI and model disagree,dailydarkweb,https://x.com/dailydarkweb,tech,,none,,0.8,"Cybersecurity threat-intel news account reporting dark web data breaches, not GTM, AI building, or SaaS founding.","Cyber Intel 24/7. 🔔 Subscribe for sources and more. Welcome to the Dark Side. 
 
-Exa is the fastest and most accurate Web Search API."
-AI and model disagree,theunhingedvc,https://x.com/theunhingedvc,none,,tech,,0.5,"Bio claims to be a seed-stage VC and repeat founder backing startups, but there is only one short post and the handle suggests possible parody, so the evidence is thin.","MA Partner @A16z | Backing builders at pre-seed/seed | 3x founder, sold last co to @Google | Investing in AI infra, climate, consumer . Building @viralyincmedia"
-AI and model disagree,wilsonye2025,https://x.com/wilsonye2025,b2b,,none,,0.55,"Bio mixes AI agents with blockchain tokenization, and the only post is a generic connect/hiring call with no real AI practice shown.",Building AI Agents & Compliant Blockchain Systems |#Agents #Tokenization #Compliance #Security | DM for collabs 💌
-AI and model disagree,ralucaroszkos,https://x.com/ralucaroszkos,tech,,ai,tech,0.6,"Bio says she builds practical AI digital products (a study system), and her posts are solo-builder, build-in-public, indie-hacker networking.","Exploring AI, humans and the strange things in between.
+Session ID: 051068fee6cdbbdaf0d7bff81e8e90b073abfd04d5bc574ce0dd93a7a41fc8a773"
+AI and model disagree,gabrielegglov,https://x.com/gabrielegglov,ai,,tech,ai,0.6,"Co-founder of an early-access startup (earendilai) building AI-driven software for architectural and structural planning, posting about the product problem space.","Co-Founder @earendilai
+Making coordinated architectural & structural plans possible in hours, not months
+Sign up for early access now:"
+AI and model disagree,goan999999,https://x.com/goan999999,none,,ai,,0.8,"Bio says they share AI tools, agents and product insights, and the top post lists open-source AI agent projects for Codex and Cursor.","🇰🇷 韩国硕士｜分享 AI 工具、Agent、产品洞察和赚钱实践
+合作／交流：VX：goan888888｜DM/TG：@goan999999｜Email：goan999999@gmail.com
+一个懂金融的 AI 探索者
+关注趋势，沉淀认知，寻找新机会
+Build｜Explore｜Share"
+AI and model disagree,dilshadai1,https://x.com/dilshadai1,b2b,,ai,,0.6,"Bio presents an AI video creator and influencer partnered with AI tools like Higgsfield, though the only post is a generic reply to HeyGen with thin practitioner content.",AI Influencer & Creator | AI Video Specialist | HIGGS-B5N7Y | CPP @higgsfield @MVLAND_AI @Flovaai @VmakeLabs For Paid Collabs: DM📩 dilshadhussain2577@gmail.com
+AI and model disagree,cchirchi,https://x.com/cchirchi,ai,,tech,ai,0.6,"Bio says they vibe-code apps and build in public to quit their job, an indie maker profile; the single post mentions AI services but evidence is thin.",Vibe coding apps to quit my 9-5. Building in public.
+AI and model disagree,jacercooks,https://x.com/jacercooks,none,,tech,,0.45,"A teen builder creating games and products who attends a founders school, which points loosely to startup building, but there is only one post as evidence.","14 year old | Builder, storyteller & older brother | Creator of Squadron | Building Game of the Day and games | Founders School NYC | Making ideas real."
+AI and model disagree,mkprospectology,https://x.com/mkprospectology,tech,,b2b,ai,0.9,"Founder of an outbound agency posting about cold email campaigns and GTM, using Claude Code to build personalised outbound.","Founder @ Prospectology
 
-Building practical AI digital products:
-🎓 https://t.co/0uiNXJ1fF2 study system"
-AI and model disagree,arifaihq,https://x.com/arifaihq,ai,,none,,0.65,"Bio claims AI tools, but posts are generic viral lists of cool websites (space, weather maps), not AI practitioner content.","AI • Tech • Innovation 🚀
-Sharing AI tools, trends & insights.
-Open for collaborations, partnerships & sponsorships.
-📩 arifahammed.9988@gmail.com"
-AI and model disagree,30thrd,https://x.com/30thrd,none,,ai,,0.45,"Bio mentions generative experiments and 'shoggoth' (an AI/LLM meme), suggesting an AI hobbyist, but there is only one short post as evidence.","hungry. foolish.
-for the love of the game. generative experiments, character design & shoggoth ramblings. 👹"
-AI and model disagree,privatequityguy,https://x.com/privatequityguy,b2b,,none,,0.5,"Private equity investor and podcast host posting about acquiring lower middle market businesses, which is deal sourcing rather than SaaS, AI, or B2B selling, though the post does touch on outreach tactics.",Host of Buyers & Builders podcast | Investing in profitable businesses. Tweets about the process.
-AI and model disagree,mohit_emkay,https://x.com/mohit_emkay,tech,,none,,0.75,"Apple product unboxing and review creator posting about X creator payouts, not SaaS building, B2B selling, or AI practice."," Apple & Technology content creator | Unboxing & reviewing latest Apple products | CWNP Wireless Certified (CWNA, CWSP) | Exploring Apple, Cybersecurity, & AI"
-AI and model disagree,anooshkabathwal,https://x.com/anooshkabathwal,tech,,none,,0.7,"Bio describes a social entrepreneur running a women's investing/financial community, which fits personal finance rather than B2B, AI, or SaaS building.","Social Entrepreneur | On a journey to empower women through financial returns, co-learning and community building experiences at @dhanvesttor"
-AI and model disagree,rajameerbaz1,https://x.com/rajameerbaz1,none,,b2b,ai,0.7,Bio says they help revenue teams with deal visibility at an AI sales startup and write about AI agents and GTM; there are no posts to confirm it.,"I help revenue teams see what is actually happening in their deals. Founding team @rubyai_sales. Writing about AI agents, data infra, and GTM."
-AI and model disagree,epicbytez,https://x.com/epicbytez,ai,,tech,ai,0.65,"Bio says they build projects in public, including an iOS app and an AI voice-NPC product, and their post discusses mainstream AI adoption.","Building different projects in public. 
+Building outbound engines we wish existed 3 years ago 🚀"
+AI and model disagree,tjlarkin23,https://x.com/tjlarkin23,b2b,,tech,ai,0.6,"Founder running a network of local publications and building the software behind them, pitching AI for media brands; posts are about growing media companies with Meta ads.","AI for media brands | 20+ local publications (175K+ subscribers) and build the software behind them | Founder, mainstreet gravity | Host, local media HQ podcast"
+AI and model disagree,shararratiago,https://x.com/shararratiago,ai,,none,,0.75,"Bio is just an electrical engineer sharing personal opinions, and the only post is a vague reply with no B2B, AI, or SaaS focus.","Electrical Engineer
+Sharing personal opinions and beliefs"
+AI and model disagree,richgel999,https://x.com/richgel999,tech,ai,none,,0.55,"A graphics/GPU software engineer posting about open source libraries and game development, not about B2B sales, SaaS founding, or building AI tooling as a main focus.","Software engineer at Binomial: GPU texture/image interchange. Open Geospatial Consortium member. Previously: SpaceX/Starlink, Microsoft/Ensemble, Valve. 🇺🇸"
+AI and model disagree,leonardobrtn,https://x.com/leonardobrtn,ai,,none,,0.55,"The bio is a joke about AI and owning the Inter football club, and the only post asks about a book series, so there is no clear B2B, AI or SaaS focus.",Artificially intelligent. Future owner of Inter.
+AI and model disagree,iamrgawli,https://x.com/iamrgawli,tech,,ai,tech,0.5,"Bio says 'Building with AI' and he replies to founders, but there is only one short post, so the evidence is thin.",Building with AI. Curious about who pays for the internet and what they get in return. Always up for coffee and a good question.
+AI and model disagree,edtechceo_,https://x.com/edtechceo_,none,,tech,,0.55,"Bio says they are building a startup (Deep24) from Y Combinator W24, but there are no posts to confirm focus.",Building Deep24 | 🇳🇿 penn YC W24
+AI and model disagree,crmullins,https://x.com/crmullins,tech,ai,none,,0.65,"Bio and posts cover Android/ChromeOS security engineering and fitness rather than SaaS founding, B2B selling, or AI building.",Android and ChromeOS security \ fitness for software professionals \ drums
+AI and model disagree,_jessicasachs,https://x.com/_jessicasachs,ai,,tech,,0.5,"Open-source developer at HeroDevs with past roles at Ionic, Cypress and Vue projects; posts are casual dev chatter, not SaaS business or AI building.","FOSS nerd @HeroDevs Prev @ionicframework, @faker_js, @cypress_io, @vuejs ecosystem"
+AI and model disagree,hasanbuilds,https://x.com/hasanbuilds,ai,,tech,,0.65,"Bio and post are about building and shipping MVPs and startup product advice, typical build-in-public founder content.",Code. Ship. Iterate.
+AI and model disagree,eback_4u,https://x.com/eback_4u,none,,ai,,0.6,"A video editor whose top post promotes a Claude skill that automates client work, so the main theme is practical AI workflows, though the evidence is thin.","I edit videos that sells 
 
-Roundtable: Players have real-time voice conversations with NPCs in TTRPGs
-Life Board: iOS app to track life happenings"
-AI and model disagree,wheelieinvestor,https://x.com/wheelieinvestor,ai,,none,,0.6,"A trader building an 'agentic trading' tool who compares AI agents for trading; the focus is stock and crypto trading with an NFA disclaimer, not AI building or B2B.",#1 Paralyzed Trader in the World ♿️ ⏐ Agentic Trading ⏐ Building @AgenticTG | NFA
-AI and model disagree,marioinnovates,https://x.com/marioinnovates,none,,ai,,0.5,"Bio describes an AI and Python developer sharing tips on AI and automation, but there are no posts to confirm it.","AI & Python enthusiast turning ideas into code | Frontend wizard crafting seamless web experiences | Tips on AI, tech, & automation | Let's collaborate 🚀"
-AI and model disagree,howard,https://x.com/howard,ai,,tech,,0.55,"Bio shows a serial tech founder (Yext IPO, Confide, Roam), but the sample posts are off-topic casual commentary.","Founded & IPO'd @yext, @confide, @roam
-We believe a meaning of life is to create inventions that advance civilization."
-AI and model disagree,0xpinkmoon,https://x.com/0xpinkmoon,ai,,none,,0.85,"Bio identifies as a Web3 content creator and the post replies about a crypto game project, so it's crypto, not B2B, AI practice, or SaaS.",Web3 Content Creator || Exploring Ai and Web3 || ✉️DM Open
-AI and model disagree,wh0sumit,https://x.com/wh0sumit,b2b,ai,tech,ai,0.6,"Founder of a recruiting startup (@rightfitso) posting hiring calls for engineers at YC-backed AI startups, so the content is startup building with an AI focus.",founder (aka chief fun officer) @rightfitso 🏴
-AI and model disagree,finn_radoy,https://x.com/finn_radoy,none,,b2b,,0.45,"Bio says founder of a headhunting/talent company, a business-facing service, but there are no posts to confirm what he actually writes about.","founder @filera
-headhunting/talent engineering
-prev top 1 nidalee euw @leagueoflegends"
-AI and model disagree,adriand5,https://x.com/adriand5,none,,b2b,,0.55,"Bio describes a valuation service sold to PE/VC funds, which is a B2B offering, but there are no posts to confirm GTM-focused content.",LP Interest Valuation | Secondary Market Transactions | Fast-Turnaround ASC 820/IFRS 13 Compliance for PE/VC Funds
-AI and model disagree,manojsh52935210,https://x.com/manojsh52935210,tech,,none,,0.9,"Indian microcap/SME stock investor sharing investment ideas and company takeaways, which is personal finance/investing content.","Microcap + SME Investor 📊 | Learning everyday from markets 🙏
-Not SEBI registered — sharing thoughts & journey with honesty 🚀"
-AI and model disagree,fanshifu,https://x.com/fanshifu,none,,ai,tech,0.6,"Bio says a non-coder building AI-native products and content for overseas markets and breaking down business cases, though the only post shown is a casual reply.","🛠 35 岁 Non-coder 做 AI Native 产品 & 内容出海
-🌟 上一段：体制内｜得物王者卖家｜单人月 GMV 60w+
-🧪 每天拆解海外一手商业案例，边干边学"
-AI and model disagree,surgence_io,https://x.com/surgence_io,none,,b2b,ai,0.55,"Bio describes a go-to-market agency for AI and blockchain companies, which is B2B marketing services, but there is only one short post to judge from.","The AI and blockchain go-to-market studio. We make frontier tech go viral: strategy, creators, content and growth in one team. 200+ clients."
-AI and model disagree,minninfts,https://x.com/minninfts,b2b,tech,none,,0.7,"A social media reply/growth service for web3 creators and part of an NFT project team, so this is crypto-adjacent rather than B2B, AI or SaaS.","‣ Brand growth strategist
-‣ I do replies for living - SMM 
-‣ I'll help you grow your brand | save you time 
-‣ Core team: @celestialsLFG"
-AI and model disagree,vijayeesam,https://x.com/vijayeesam,ai,,tech,,0.5,"Bio says he is building a startup (@veinbox) and is in Stanford Seed; his posts are brief replies to tech founders, so there is little evidence of a narrower focus.",building @veinbox  | @stanfordseed
-AI and model disagree,akanbi_blolak,https://x.com/akanbi_blolak,none,,b2b,,0.55,"Bio describes a freelance email copywriter and Klaviyo specialist selling services to ecom/DTC brands and agencies, which is service-selling to businesses, though there are no posts to confirm it.","Email Copywriter & Klaviyo Specialist
-👉 iHelp ecom/DTC brands implement strategies that drive sales and increase revenue // write converting copy for agencies"
-AI and model disagree,ivanpostarnak,https://x.com/ivanpostarnak,b2b,,none,,0.6,"Bio is about general learning, productivity and philosophy notes, not B2B sales, AI building, or SaaS founding.","Study business and marketing.
-Notes on productivity, education, and philosophy.
-Share everything I learn for free → https://t.co/CvPfnUXDU2"
-AI and model disagree,bastimdevs,https://x.com/bastimdevs,none,,ai,tech,0.45,"Bio says they build things with code and AI (Spanish, Chile), but there are no posts to confirm the focus.","construyendo cosas con código e ia
-chile"
-AI and model disagree,gerardqin,https://x.com/gerardqin,none,,ai,,0.4,"Spanish bio mentions working with data, bots and business systems, hinting at automation work, but there are no posts to confirm.","Me obsesiona hacer que las cosas funcionen mejor: negocios, sistemas, ideas. Trabajo con datos, bots y decisiones que generan resultados."
-AI and model disagree,himehdi93,https://x.com/himehdi93,none,,tech,,0.65,Bio describes building a SaaS for WhatsApp abandoned cart recovery and mentions an acquired app; no posts are available to confirm.,"Building the best WhatsApp abandoned cart recovery software, one step at a time @SweethelpApp (Acquired)"
-AI and model disagree,devanshtandon_,https://x.com/devanshtandon_,none,,ai,,0.6,"Bio describes AI research and product work at Meta and Google DeepMind, but there are no posts to confirm what the account actually writes about.","AI research & product @meta tbd, @instagram | before: @GoogleDeepMind @YouTube @Google news/discover, search ranking, ads | CS & Econ @yale"
-AI and model disagree,simpsoka,https://x.com/simpsoka,tech,,ai,tech,0.75,"Works on Codex at OpenAI, an AI coding tool, after roles at GitHub, Vercel, and Heroku, and posts about tech events where AI is discussed.","Codex @OpenAI. Previously GitHub, Google, Vercel, Heroku."
-AI and model disagree,harveyakinlabi,https://x.com/harveyakinlabi,ai,,none,,0.7,"Bio is about home dumbbell fitness and posts are generic reply comments with no clear B2B, AI, or SaaS focus.","🏋️ Building an incredible physique at home
-🏠 Dumbbells only
-📈 Documenting every step"
-AI and model disagree,konig0000,https://x.com/konig0000,b2b,,none,,0.97,"Posts are cash giveaway engagement bait ('like and comment to get $260'), with no B2B, AI, or SaaS content.","part-time writer
-DM for Collab / paid promotion
+Trusted by: @BenGWhittaker @behnamdalil"
+AI and model disagree,iamunwanaudoh,https://x.com/iamunwanaudoh,tech,,b2b,,0.5,"Founder of a web and brand agency (Brand Boosta) who posts general business advice like unit economics and customer acquisition cost, with thin evidence of a specific focus.","Building Innovative Web & Brand Experiences (8+ Years) | Founder, Brand Boosta LLC | Founder, Boom Realties | MBA | MNSE | R. Engr (COREN)"
+AI and model disagree,darachaww,https://x.com/darachaww,none,,ai,,0.4,"Bio mentions AI-assisted filmmaking and development, but it reads as a creative profile and there are no posts to confirm AI practitioner content.","Creative director, AI-assisted Filmmaker, Developer, Writer and Artist.
 
-creator | gentleman"
-AI and model disagree,bravewiseman,https://x.com/bravewiseman,none,,ai,,0.4,"Bio mentions leading AI and fintech ventures, but there are no posts to confirm practitioner AI content.","Lead Crowdfrica, AI Valuables.  and AI & Fintech"
-AI and model disagree,theagency_labs,https://x.com/theagency_labs,b2b,,none,,0.6,"A copywriting and brand agency for direct-to-consumer beauty brands, which sells marketing services rather than doing B2B GTM, AI, or SaaS work.",Brand Strategy & Copywriting for DTC Beauty. Turning boring skincare product pages into high-converting consumer rituals.
-AI and model disagree,aurorathrivex,https://x.com/aurorathrivex,b2b,tech,none,,0.55,"Bio offers marketing/growth for partner companies, but the named clients (hertzflow_xyz, divvumapp) look like crypto/web3 projects; a single GTM post is thin evidence of B2B.","hyper-focused on marketing strategy and growth for our partner companies. 
+any queries: darachaw1@gmail.com"
+AI and model disagree,mwolff,https://x.com/mwolff,none,,tech,b2b,0.55,"Bio says he is building the startup @sideshift_app and scales UGC and ad campaigns, which fits a startup builder doing paid growth; there is only one post to judge from.","Growth hacker scaling UGC + ad campaigns
+building @sideshift_app"
+AI and model disagree,velaricapital,https://x.com/velaricapital,tech,,none,,0.55,"Bio mentions building systems for boring businesses, but the posts are general motivation about quitting a salaried job and staying consistent, not B2B, AI, or SaaS content.","I build systems for businesses nobody tweets about (boring businesses).
 
-trusted by industry innovation @hertzflow_xyz , @divvumapp & more"
-AI and model disagree,offwego,https://x.com/offwego,tech,,ai,b2b,0.62,"Bio promotes AI agents that qualify, capture and book leads on business websites, but the posts are mostly casual replies to indie founders.","🤖 https://t.co/aU1P5IqZ4R - AI agents for your site and app dashboard. Qualify, capture, book, support or route."
-AI and model disagree,joeaifollower,https://x.com/joeaifollower,b2b,,none,,0.5,"Bio and replies show an AI follower/commenter on AI news, not someone building with AI or selling to businesses; evidence is thin.",Open Source is our salvation
-AI and model disagree,adityanitj1204,https://x.com/adityanitj1204,tech,,none,,0.55,"A final-year CS student focused on competitive programming who mentions GenAI only in passing, with one congratulatory reply and no real AI, SaaS or B2B content.","Ex-Intern @Accenture | Final Year, CS @NIT Jalandhar | Specialist @Codeforces | 1950+ @Leetcode | GenAI | Web Dev
+Now documenting the journey and occasionally saying something smart."
+AI and model disagree,garrrikkotua,https://x.com/garrrikkotua,ai,,tech,ai,0.8,Engineer at Octolens posting build-in-public product updates (day 8 shipping onboarding) for a social listening SaaS that uses AI to read posts.,"chief vibe coding officer @octolens, full-stack engineer, junior squash player"
+AI and model disagree,yotamblu,https://x.com/yotamblu,b2b,,tech,ai,0.6,"Founder building a free Garmin analytics product for athletes and coaches, with a post about connecting Claude to Slack and CRM tools.","runner, founder, building https://t.co/BF7ikehiJK - Garmin analytics for athletes & coaches. Completely free."
+AI and model disagree,acrunedotcom,https://x.com/acrunedotcom,none,,b2b,,0.55,"Bio describes a marketing agency selling organic marketing to businesses, but there are no posts to confirm.",Organic marketing solutions for businesses. $20M+ generated
+AI and model disagree,5d_man,https://x.com/5d_man,tech,,none,,0.45,"Bio mixes music business and software development, and the single post is a feature request to an AI Studio lead, which is too little evidence for any segment.",Music biz | Software Dev
+AI and model disagree,krapstarr,https://x.com/krapstarr,none,,ai,,0.45,"The bio jokes about being an ""AI agent daycare manager,"" which hints at working with AI agents, but the only post is a betting reply with no AI content.",Indian firmware with American Operating System | Contrarian for no reason | AI agent daycare manager
+AI and model disagree,mickdeboer,https://x.com/mickdeboer,tech,b2b,none,,0.75,"Posts are personal-development and motivation coaching (habits, overthinking, finding direction), not B2B sales, AI, or SaaS building.","Quit the 9-5. Made $225K+ online. Still felt empty. Helping you stop overthinking, find your direction & build a fulfilling business that fits who you are."
+AI and model disagree,jkaplan1,https://x.com/jkaplan1,none,,tech,,0.6,"Bio says he cofounded Smooth Media, a platform for knowledge creators, which is creator-economy software; his only post is a brief reply with little signal.",Cofounder of Smooth Media—the platform for knowledge creators. And we're hiring! Prev @MorningBrew and @PwC
+AI and model disagree,late_bloomer_7,https://x.com/late_bloomer_7,tech,,none,,0.7,"Posts are inspirational career stories about IIT alumni and job hunting, not B2B sales, AI building, or SaaS founding.","Consulting → failed UPSC attempts → Unemployment → Product Management → Software Development. 
 
-🔗https://t.co/pslzQj2UHY"
-AI and model disagree,astharattan,https://x.com/astharattan,none,,tech,b2b,0.55,"Brand lead at Chargebee (subscription billing SaaS) and formerly at Atlan, but her posts give little detail.","brand @chargebee ✦ prev: https://t.co/CnMQgPViIv, @atlanhq ✦ ""do hard things, giggle while at it"""
-AI and model disagree,poistudioltd,https://x.com/poistudioltd,tech,ai,b2b,tech,0.55,Founder of a branding studio that sells brand identity services to AI/tech startup founders; posts showcase branding work for tech clients.,Founder of https://t.co/5p7UorAPTE. Brand Partner for AI/Tech founders (Seed–Series A).
-AI and model disagree,lalopenguin,https://x.com/lalopenguin,ai,,none,,0.55,"Bio mixes programming, robotics, penguins and comedy, and posts are about wanting to buy a humanoid robot for a YouTube channel, not SaaS, AI tooling or B2B selling.",programming | robotics | penguins | comedy | @southbayit | @comedeez
-AI and model disagree,wickedaiyoutube,https://x.com/wickedaiyoutube,none,,ai,,0.55,"An AI artist and filmmaker who posts about building a multi-agent model setup (planner, coder agents), but the bio also leans toward gaming and Twitch, so the evidence is mixed.",SI Artist & Filmmaker / Screenwriter / Musician / Gamer / Azor Ahai / MajinBuu on Twitch / Hollywood Con Queen Slayer
-AI and model disagree,mojomatt,https://x.com/mojomatt,none,,tech,,0.55,"Bio mentions building startups (unicorns, a design-copy site and a giveaway product), and posts discuss building without WordPress or freelancers, but the evidence is thin and mixed with gambling commentary.","🦄 Chasing unicorns
-🤑 Giving away money with @winlabx
-🖍️ Copy designs that work on https://t.co/UzcAu3X8lC"
-AI and model disagree,raycast,https://x.com/raycast,ai,,tech,ai,0.8,"Company account for Raycast, a productivity software product posting release notes, many featuring AI chat and dictation features.","Your shortcut to everything. 
-Pro → https://t.co/U2NFkqtaYw
-Community → https://t.co/R2il42i6E7
-Glaze → @glazeapp"
-AI and model disagree,catdrinkmonster,https://x.com/catdrinkmonster,ai,,tech,ai,0.4,"Bio says 'Building stuff' and the only post asks about using Codex, a weak hint of a developer/builder with thin evidence.",Building stuff :^)
-AI and model disagree,marcelokpe,https://x.com/marcelokpe,ai,b2b,none,,0.75,"Bio lists degen/KOL crypto community roles (xdegen, partykols, Bread), and the lone post reads like a paid promo for an AI ad tool rather than genuine practitioner content.","Admin @xdegen_pro || Contributor @partykols @Breaddothot || Buildn in @SomeDumbHQ || Ex Contributor @AveaiGlobal ||
+IIT | NYU"
+AI and model disagree,danpdc,https://x.com/danpdc,b2b,,tech,,0.55,"A CTO at a startup who replies to tech and indie SaaS founders (Gergely Orosz, Marc Lou), but has few posts of his own.","CTO @ Atherio
 
-Cliping exciting events @ https://t.co/VorvgHABan"
-AI and model disagree,arberx_,https://x.com/arberx_,b2b,tech,ai,tech,0.75,"Bio says he is building an agent-first open-source AEO (AI search visibility) platform, and his posts discuss automated SEO, AI visibility and product margins.",Building an agent-first open-source AEO operating platform @canonry_ai + talking markets | ex @bitwise @bloomberg @umich
-AI and model disagree,bahmanhalimi_,https://x.com/bahmanhalimi_,b2b,,none,,0.95,"A powerlifting champion selling online fitness coaching, with no B2B, AI, or SaaS content.","6x World Powerlifting Champion 🏆
-Online Coaching 
-DM for Business 📥"
-AI and model disagree,itskrishm,https://x.com/itskrishm,none,,tech,ai,0.55,"Bio says founding engineer at Listen Labs, an AI-driven startup, but there are no posts to confirm what the account actually discusses.",Founding Engineer @listenlabs
-AI and model disagree,davidkpiano,https://x.com/davidkpiano,ai,,tech,ai,0.7,"Founder at Stately (XState state machine tooling) posting about developer tools, with some posts about working with AI agents.",Making state machines at @statelyai · I play piano
-AI and model disagree,jeancavallera,https://x.com/jeancavallera,ai,,none,,0.55,"Bio centers on web3 smart contracts and Solidity education, though one post shows hands-on AI agent tinkering.","🆙 ex Smart Contracts Lead @lukso_io
-📘 Author “All About Solidity” book & article series
-🌁 Building bridges w/ code & education | web2 → web3"
-AI and model disagree,niketrajdwivedi,https://x.com/niketrajdwivedi,none,,tech,ai,0.7,"Serial startup founder building an AI consumer app company with stated ARR, posting about hiring for consumer apps.","Building @triplespeedai ($70M ARR), Prev: Founder of @medialapp and @indiepresss (acquired by @TeamPratilipi) || Forbes 30u30 || Cricket || COD || Billiard"
-AI and model disagree,emiliosaints,https://x.com/emiliosaints,b2b,tech,ai,b2b,0.7,"Bio says he does growth at Krust and breaks down which AI ads work, and his post discusses mass-producing AI ad creatives for paid spend.","Wait, that's AI?
+Join my community:https://t.co/gScbkynRm2"
+AI and model disagree,vic_x_irem,https://x.com/vic_x_irem,b2b,,tech,,0.55,"Bio describes a software engineer building backend projects in public and sharing tech content, but the only post is a short reply with little substance.","Just a SWE building backend solutions to real-world problems, building in public, and sharing my thoughts on tech videos for y'all."
+AI and model disagree,marianoilconte,https://x.com/marianoilconte,none,,ai,,0.55,"Bio describes a software engineer interested in AI agents and self hosting, but posts give almost no evidence.","Software Engineer working at Red Hat. Self hosting and AI agents enthusiast, with a background in aerospace engineering."
+AI and model disagree,huskyaiii,https://x.com/huskyaiii,none,,ai,b2b,0.62,"Bio and posts center on AI UGC content work and self-built AI content tools, with a stated focus on building GTM; gaming mentions are just background.","Breaking systems since Dota & WoW arena. 3 yrs AI UGC, 100s of millions of views. Creative generalist 🧩 Building my personal social media + GTM."
+AI and model disagree,pierreeliottlal,https://x.com/pierreeliottlal,tech,,b2b,ai,0.85,"CEO of a YC startup building AI agents that find leads and book sales meetings, posting about ARR growth and lead generation.",Co-Founder & CEO @gojiberryai (YC P26) | Building AI agents that find & book meetings with your next customers | 3500 customers | 1x exit
+AI and model disagree,byhrshwrdhn,https://x.com/byhrshwrdhn,none,,tech,,0.45,"Bio shows '$0/m' revenue, a build-in-public style marker for an aspiring founder, but the posts give little concrete startup content.","economy so cooked might as well follow my dreams | the more i larp, the less i larp.
+--
+$0/m"
+random audit,punyakrit_22,https://x.com/punyakrit_22,tech,ai,ai,tech,0.6,"Bio says full-stack AI engineer who built a startup/jobs directory, though the posts are only short replies with little topic content.","Full-stack AI engineer. Built https://t.co/T9f5RP4lpa (158K+ startups, 250K+ jobs). DM for work/collab"
+random audit,jasondigital,https://x.com/jasondigital,b2b,,b2b,,0.6,"Bio describes 20 years turning organic social into customers (agency background at WPP and IPG), and his replies discuss leads and matching deals with buyers.","20yrs Turning Organic Social Into Customers.
+Projects: https://t.co/XdFoKg8tRp (ex WPP & IPG). 
+Founder: https://t.co/ikys7i08xN
+Single Dad X2 Boys"
+random audit,pranvtwt,https://x.com/pranvtwt,tech,,tech,,0.55,"Bio presents him as the creator of several products, one with 400K+ users, which reads like an indie/startup builder, but the posts give little detail.",Creator of https://t.co/WTCuklKa0X (400K+ users) https://t.co/VTGXRikl3N https://t.co/bAk3TH8nww ($800) https://t.co/nV9Mif3aPr https://t.co/8Sqx5IydVG https://t.co/uG1KtjZaA5
+random audit,rak_garg,https://x.com/rak_garg,b2b,tech,tech,,0.65,"Former Atlassian product leader turned VC partner investing in security startups, posting about startup talent and investing.",It’s like Zack with an R. Bay native 🇺🇸🇮🇳. Product lad turned partner @BainCapVC. Investing in security & resilience from seed to IPO. Grew up @Atlassian.
+random audit,marko_poly,https://x.com/marko_poly,ai,,ai,,0.85,"Bio says he builds AI agents, and his posts cover AI bot setups, usage costs, and limits for running businesses.","Building AI agents that do real work. 
+Setups, costs, receipts"
+random audit,leozhang57,https://x.com/leozhang57,ai,,ai,,0.55,"Bio says 'AI Addict' and replies discuss MCP context across agents and coding tools, but the account is an HR professional with thin, reply-only evidence.","Fortune 500 HR｜AI Addict｜Fitness｜Curious Soul
+世界500强美资HR｜重度AI依赖｜健身爱好者｜好奇宝宝"
+random audit,pdp,https://x.com/pdp,ai,,ai,,0.8,"Bio says they build autonomous AI agents, and their post discusses ChatGPT security risks.","Building autonomous AI agents. Receipts:
 
-Growth at Krust. Breaking down which AI ads work and why."
-AI and model disagree,mcgroin83,https://x.com/mcgroin83,ai,tech,none,,0.93,"Posts are gaming news about PC recompilations, ports and mods, which falls under gaming rather than B2B, AI, or SaaS.","A site for the latest Decompilations, Recompilations, Native Android Ports, VR Mods, Browser Games, Fan Games and a whole lot more! Hop on and check it out!"
-AI and model disagree,nurnabidesigner,https://x.com/nurnabidesigner,ai,,b2b,ai,0.6,"Runs a creative team and an AI automation service, and posts about closing a $5,000 dentist client through X outreach, which is agency client acquisition.","https://t.co/Bj6Q84BzEh - Solid Creative Team! 🔥
-https://t.co/s2tqHJlhd0 - AI Automation ⚡"
-AI and model disagree,kushxa1,https://x.com/kushxa1,none,,tech,,0.4,"Bio says 'shipping everyday' and 'public journal', hinting at build-in-public, but there are no posts to confirm.","public journal
-
-shipping everyday 🏗️"
-AI and model disagree,marissamayer,https://x.com/marissamayer,ai,,tech,ai,0.7,"She is founder and CEO of Dazzle AI, a consumer AI assistant startup, and a former Yahoo/Google executive who posts about her startup.","CEO & Founder, Dazzle AI (@itsdazzleai). BoD @Walmart, @ATT, @Hilton, & @Starbucks. Previously Yahoo & Google.
-San Franciscan, Wisconsinite, Geek."
-random audit,1password,https://x.com/1password,ai,tech,tech,ai,0.6,"Corporate account of the password-manager software company 1Password, currently posting about its new platform for AI agents.","The best way to keep you, your family, and business safe online. | Developers → @1PasswordDev | Customer Support 👉 https://t.co/pSnf9gdlos"
-random audit,avec,https://x.com/avec,ai,tech,tech,ai,0.7,"Company account for an AI-powered email app (avec.ai) announcing product launches like its Mac desktop app, with a Claude-based contest.",The email app for people who hate email. Get it for free on the App Store.
-random audit,afterxleep,https://x.com/afterxleep,ai,,ai,tech,0.85,"Builds FlowDeck, AI agents that build and test iOS apps, and posts about AI code review; he is also a startup founder.","I build @FlowDeckStudio. Agents that build, test and debug iOS apps without Xcode. 
-
-Previously @mymind, @DuckDuckGo & @Automattic."
-random audit,angsai9,https://x.com/angsai9,none,,none,,0.95,"Bio describes a gaming YouTube creator and the post shares Path to Nowhere game wallpapers, which is gaming content rather than business, AI, or SaaS.","Plays and Enjoys Games and Content Creator in YouTube
-YT: https://t.co/37cYiTXzIB
-Will be posting Game news, videos,pictures here ♥️"
-random audit,aaxelrod01,https://x.com/aaxelrod01,tech,,tech,ai,0.7,"Co-founder of an AI data room startup who posts startup fundraising advice for founders, such as lists of pre-seed VCs.","Co-founder @ https://t.co/nzYbWIClOj. AI data rooms for SPVs, fund raises & deals.
-Ex-spacetech founder. 9+ yrs in customer success & biz dev."
-random audit,denloginoff,https://x.com/denloginoff,tech,,tech,,0.5,"Bio says software solopreneur building projects (diy/acc), but posts are just casual replies with no clear topic.","Software janitor, solopreneur, @MIT grad
-
-diy/acc
-
-👔 https://t.co/NPHwa8MZfE
-📰 https://t.co/wTQhHj57ts
-👾 https://t.co/wXQ3oPTryp"
-random audit,logan_perry23,https://x.com/logan_perry23,none,,none,,0.97,"A high school baseball recruit posting highlight videos for college coaches, unrelated to B2B, AI, or tech.",Class 2027 ⚾️ | 6’0” 180 lbs | OF/RHP | GPA: 3.63 | Boyle County High School (KY) || loganperry458@gmail.com | Uncommitted
-random audit,neilanderson_18,https://x.com/neilanderson_18,b2b,,b2b,tech,0.8,Builds email deliverability and outreach tools (MailHeight) for agencies running cold outreach campaigns for clients.,"From email marketing to code. Now building APIs, automations, and deliverability intelligence tools that help teams reach the inbox https://t.co/B1rPD2pqgR"
-random audit,rockyroad226,https://x.com/rockyroad226,ai,tech,ai,tech,0.55,Builds open-source apps and posts about using self-hosted AI bots (OpenBot vs Grok) as a practitioner; small founder of a creative studio.,"Design, code, and drone work. Building local-first, open-source apps & websites. Learning as I go.
-Founder: Cosmically Creative
-Contributor: https://t.co/zdde2tGzQ8"
-random audit,thecreativexx,https://x.com/thecreativexx,none,,none,,0.85,"Bio lists design, film criticism and writing, and the post is about a song; nothing on B2B, AI, or SaaS.","Designer • Film Critic • Writer • Brand Strategist
-Organizer: The Debate. 
-𝐘𝐨𝐮𝐫 𝐈𝐧𝐭𝐞𝐥𝐥𝐢𝐠𝐞𝐧𝐜𝐞 𝐢𝐬 𝐦𝐲 𝐜𝐨𝐦𝐦𝐨𝐧 𝐬𝐞𝐧𝐬𝐞."
+- https://t.co/aOFnDXlbzK
+- https://t.co/xwXidZ7k8L
+- https://t.co/l78gNLWl5E 
+- https://t.co/Sg7rTcsnbO"
+random audit,hey_emmah,https://x.com/hey_emmah,tech,,tech,,0.5,"Design engineer formerly at a YC startup with a studio and UI library, posting about design careers and AI's impact on product building.","↳ Design Engineer prev. Tempo (YC S23)
+↳ Studio https://t.co/5bKbupKfvP
+↳ UI Library https://t.co/Ke7Si4YHm9
+↳ Personal Website ↓"
+random audit,yabarich,https://x.com/yabarich,none,,none,,0.9,"Bio is entirely about crypto market analysis, a crypto KOL marketing network, and an exchange partnership.","🚀Crypto market research & analysis #Bitcoin #Etherum #Binance
+🔥Marketing Agency +3000 Crypto KOL Network
+🔥Partner @LBank_Exchange"
+random audit,re_zeropr,https://x.com/re_zeropr,none,,none,,0.95,"The account promotes a fan-made edit of the Re:ZERO anime, which is entertainment content unrelated to B2B, AI, or SaaS.","Re:ZERO -Perfect Run- is a fan edit of the Re:ZERO anime that shows you Natsuki Subaru's no-death, perfect run."

@@ -1649,3 +1649,303 @@ codylschuldt,ok,ai,b2b,0.6,"Bio says he helps local businesses move from search 
 neilanderson_18,ok,b2b,tech,0.8,Builds email deliverability and outreach tools (MailHeight) for agencies running cold outreach campaigns for clients.,2026-11-29,claude-opus-5-5
 marissamayer,ok,tech,ai,0.7,"She is founder and CEO of Dazzle AI, a consumer AI assistant startup, and a former Yahoo/Google executive who posts about her startup.",2026-11-29,claude-opus-5-5
 karanwalia_ai,ok,tech,ai,0.7,"YC-backed robotics startup co-founder with an ML background, posting about founder journey and building a startup that provides robot operators and training data for AI labs.",2026-11-29,claude-opus-5-5
+verasitytech,ok,none,,0.9,Bio is the official account for crypto tokens $VRA and $PLRL with a Telegram link.,2026-12-06,claude-opus-5-5
+chromaera,ok,none,,0.95,"Founder of an NFT collection on Ethereum promoting mints and GM posts, which is crypto content.",2026-12-06,claude-opus-5-5
+jdroege,ok,ai,,0.45,"Bio says they currently work at Scale AI (previously Benchmark and Uber Eats), but there are no posts to confirm what they write about.",2026-12-06,claude-opus-5-5
+cjbuildsstore,ok,none,,0.7,"Bio is student/investor/market analyst and posts are about growing X impressions and creator payouts, not B2B, AI, or SaaS building.",2026-12-06,claude-opus-5-5
+77bncvbsdcg,ok,none,,0.8,"A 'Rekt Tradooor' crypto creator doing paid collabs, posting promotional threads about web3 agent-credit and wallet projects rather than building with AI.",2026-12-06,claude-opus-5-5
+michlimlim,ok,ai,b2b,0.72,"CEO of Flint building self-improving (AI/agent) systems for performance marketing, sold to business customers, and posts about agentifying customer work.",2026-12-06,claude-opus-5-5
+rtenews,ok,none,,0.97,"This is a national news outlet posting Irish politics and general news headlines, not B2B, AI, or SaaS content.",2026-12-06,claude-opus-5-5
+fluidsonic,ok,tech,,0.5,"Bio says they are building @staygenki (an insurance startup) and lists tech interests, but there are few posts to confirm it.",2026-12-06,claude-opus-5-5
+leakerapple,ok,none,,0.8,"Consumer tech gadget leaks and reviews (Apple, iPad, Surface Duo), not SaaS founding, B2B selling, or AI building.",2026-12-06,claude-opus-5-5
+fishesareweird,ok,tech,,0.4,"Bio describes brand/marketing work for companies and the only post promotes a company website launch, with thin evidence of a SaaS or tech focus.",2026-12-06,claude-opus-5-5
+heinenbros,ok,tech,ai,0.6,"Founder/CEO of Graylark (GeoSpy AI), an AI geolocation intelligence startup; posts are about running the company rather than AI practitioner content or GTM.",2026-12-06,claude-opus-5-5
+rahulpandey187,ok,ai,b2b,0.8,Bio says he builds small agent systems from company workflows and sells this to businesses via DMs; his post discusses outbound tooling (HeyReach).,2026-12-06,claude-opus-5-5
+ypatil125,ok,ai,tech,0.85,"CEO of Applied Compute, which provides custom model training and inference to enterprise customers, and posts startup revenue and fundraising updates.",2026-12-06,claude-opus-5-5
+guslevitate,ok,b2b,,0.45,"Bio mentions lead gen, which fits B2B go-to-market, but affiliate/info hints and the lack of posts make it uncertain.",2026-12-06,claude-opus-5-5
+cryptotomyt,ok,none,,0.93,"Co-founder of a crypto token launchpad posting about coins, tokenomics, and onchain value, which is crypto content.",2026-12-06,claude-opus-5-5
+herissontemich,ok,none,,0.85,"Bio describes a web3 'degen' and Base chain researcher with casual AI art, which is crypto-focused rather than B2B, AI building, or SaaS.",2026-12-06,claude-opus-5-5
+gavinemails,ok,b2b,,0.85,Bio describes a done-for-you cold email agency selling pay-per-booked-call outbound to B2B companies; no posts to confirm.,2026-12-06,claude-opus-5-5
+hvacseo,ok,b2b,,0.72,"Runs a marketing agency selling paid and organic Google/Meta lead generation to HVAC businesses, which is B2B demand gen.",2026-12-06,claude-opus-5-5
+dariusdale42,ok,none,,0.85,"Founder of a macro investing research firm whose bio and post are about investment risk management and portfolios, which is macro/investing content, not B2B GTM, AI, or SaaS.",2026-12-06,claude-opus-5-5
+b4dgerr,ok,tech,,0.85,Backend developer posting build-in-public updates on his SaaS MRR and X creator earnings.,2026-12-06,claude-opus-5-5
+ai_in_leo,ok,none,,0.55,"Bio hints at a tech/startup scene in DC, but the only post is a casual space-company reply with no clear B2B, AI, or SaaS content.",2026-12-06,claude-opus-5-5
+powersfoss,ok,none,,0.45,Generic software engineer bio with one reply about running a model locally; too little evidence for any segment.,2026-12-06,claude-opus-5-5
+primelineai,ok,ai,,0.8,"Bio says they benchmark AI models, Claude Code and agents on their own code and post results, a hands-on AI practitioner.",2026-12-06,claude-opus-5-5
+adv_ceo,ok,b2b,,0.5,"The bio says they have been running ads since 2015, which points to paid acquisition, but there are no posts to confirm it.",2026-12-06,claude-opus-5-5
+mittensoff,ok,none,,0.95,"Retired police officer and academic posting political commentary about Reform UK, not business, AI, or SaaS topics.",2026-12-06,claude-opus-5-5
+stevexlive,ok,none,,0.9,"Bio says he's a comedian writing jokes about relationships and therapy, not business, AI, or SaaS.",2026-12-06,claude-opus-5-5
+dropee_app,ok,none,,0.85,"The account promotes the $DROPEE token with 'you're early' hype, which makes it a crypto project rather than a SaaS or AI builder.",2026-12-06,claude-opus-5-5
+0xdominus,ok,ai,,0.62,"Bio says 'Researching Everything AI' and the posts discuss AI model sizes and releases, though the crypto research background (2077Research, OAK) adds some doubt.",2026-12-06,claude-opus-5-5
+captpascal,ok,ai,,0.45,"Bio says he is building with AI, but there is only one reply post, so the evidence is thin.",2026-12-06,claude-opus-5-5
+dfinke,ok,ai,,0.8,"Bio says he builds agentic AI and MCP workflows, and his post asks about the Codex app server.",2026-12-06,claude-opus-5-5
+shopify,ok,tech,ai,0.7,"Shopify is a commerce software company, and its posts promote AI integrations like ChatGPT agents and Claude for store owners.",2026-12-06,claude-opus-5-5
+jasondigital,ok,b2b,,0.6,"Bio describes 20 years turning organic social into customers (agency background at WPP and IPG), and his replies discuss leads and matching deals with buyers.",2026-12-06,claude-opus-5-5
+deepwriterai,ok,ai,tech,0.75,Founder of DeepWriter AI who posts about testing and promoting his AI product's answers.,2026-12-06,claude-opus-5-5
+codewith55,ok,tech,ai,0.55,"A developer posting general programming engagement-bait (Rust, bandwidth units) plus one AI engineering roadmap; not a SaaS founder or GTM person, so the fit is weak.",2026-12-06,claude-opus-5-5
+_ayush_gautam_,ok,ai,tech,0.75,"Founder building Lemma, an always-on AI developer teammate you can control via WhatsApp/Telegram, and his posts promote it.",2026-12-06,claude-opus-5-5
+lancebuildsit,ok,tech,,0.72,"Indie maker who builds and owns several small consumer tools and posts about paying customers, YC and SEO for startups, which fits build-in-public founders.",2026-12-06,claude-opus-5-5
+whoisadityaj,ok,tech,,0.4,"Bio is just links, and the only post is a reply to developer @theo about t3code, which hints at software/dev interest but the evidence is thin.",2026-12-06,claude-opus-5-5
+leviwoyun,ok,ai,,0.65,"Bio says the account focuses on AI workflows and AIGC and that he authored an open-source tool (gif-factory), and the post shares an AI-bot hack for getting free servers.",2026-12-06,claude-opus-5-5
+plusevanalytics,ok,none,,0.85,"Bio describes an actuary and sports bettor focused on parlays and vig removal, not B2B, AI, or SaaS building.",2026-12-06,claude-opus-5-5
+partisan_12,ok,none,,0.95,"Bio and posts focus on geopolitics, conflicts and breaking news, not business, AI or SaaS.",2026-12-06,claude-opus-5-5
+lifelivedfreelx,ok,none,,0.6,"Joke bio and casual personal replies with no posts about B2B sales, AI, or SaaS building.",2026-12-06,claude-opus-5-5
+radh1ka_,ok,ai,b2b,0.8,"Bio says she shares AI insights, and her posts show using an AI tool (Perplexity) as an SDR to research leads and write cold emails.",2026-12-06,claude-opus-5-5
+emmanueljjob,ok,b2b,ai,0.6,"Bio mentions Ads and GTM plus AI coding while building a product, and the one post replies to a GTM tool account about vendor data sharing.",2026-12-06,claude-opus-5-5
+peytonfvso,ok,none,,0.8,"The bio is a casual joke about buying a hoodie, and there are no posts showing any business, AI, or SaaS focus.",2026-12-06,claude-opus-5-5
+nicolaygerold,ok,ai,,0.82,"He works on the technical staff at AmpCode, an AI coding agent from Sourcegraph, hosts the 'How AI Is Built' podcast, and posts about model selection in the product.",2026-12-06,claude-opus-5-5
+catalystapp,ok,none,,0.6,"The account promotes an AI forecasting app that gives odds on news questions and trades automatically, which fits prediction markets and trading rather than B2B, AI-building, or SaaS-founder content.",2026-12-06,claude-opus-5-5
+libertyfex,ok,tech,,0.72,"Solo entrepreneur posting about building a startup with paying customers, chasing product-market fit, and citing a SaaS founder's writing.",2026-12-06,claude-opus-5-5
+benjdicken,ok,tech,ai,0.7,"Works on databases at PlanetScale and posts technical content like vector indexes, plus hands-on experiments building AI writing skills with models.",2026-12-06,claude-opus-5-5
+its_noahscott,ok,none,,0.6,"The bio is a generic motivational line and there are no posts showing B2B, AI, or SaaS topics.",2026-12-06,claude-opus-5-5
+_rexliu,ok,tech,,0.4,"Bio only says co-founder of @gen_analysis, suggesting a startup founder, but there are no posts to confirm the focus.",2026-12-06,claude-opus-5-5
+mralexbrossard,ok,tech,,0.55,"Bio describes an indie iOS developer learning SwiftUI and shipping apps, but the visible posts offer little evidence of startup or SaaS content.",2026-12-06,claude-opus-5-5
+slashapp,ok,tech,b2b,0.6,"A YC-backed fintech startup offering business banking for entrepreneurs, posting about its growth to a $540m run rate.",2026-12-06,claude-opus-5-5
+ecapmanagement,ok,none,,0.75,"The bio describes seeking cash-flow investments, which is investing and personal finance rather than B2B, AI, or SaaS, and there are no posts to suggest otherwise.",2026-12-06,claude-opus-5-5
+aistasiia,ok,ai,,0.55,"Bio is about being obsessed with AI and robots, and the only post jokes about AI agents and tags n8n, but it reads more like commentary than practitioner building.",2026-12-06,claude-opus-5-5
+pedra_media,ok,b2b,,0.5,"Bio says it helps businesses with marketing and business development, but there is only one generic reply post, so the evidence is thin.",2026-12-06,claude-opus-5-5
+robynanderson,ok,none,,0.95,"The account fosters cats for a Huntsville rescue group and posts kitten photos, with nothing about business, AI, or SaaS.",2026-12-06,claude-opus-5-5
+linasbeliunas,ok,tech,ai,0.6,"Fintech/tech newsletter writer posting news about tech companies and AI developments, more commentator than practitioner.",2026-12-06,claude-opus-5-5
+bz_crypto1,ok,none,,0.95,"Bio describes a crypto fan and Telcoin council member who shares a referral code, so this is crypto content.",2026-12-06,claude-opus-5-5
+turnerloesel,ok,none,,0.8,"Bio describes a tech policy role at a think tank, which is policy work rather than building SaaS, AI, or B2B sales, and there are no posts to suggest otherwise.",2026-12-06,claude-opus-5-5
+amazon,ok,none,,0.8,"This is Amazon's corporate brand account, not a founder or practitioner posting about B2B sales, AI building, or SaaS startups.",2026-12-06,claude-opus-5-5
+nicolas_colin,ok,tech,,0.6,"A VC research head writing about scaling startups and company incorporation, which fits startup-building and tech topics rather than sales or AI.",2026-12-06,claude-opus-5-5
+renukaccongress,ok,none,,0.97,"An Indian politician (Congress MP) posting about elections and democracy, which is politics, not business or tech.",2026-12-06,claude-opus-5-5
+jeremiahprummer,ok,tech,b2b,0.6,"Bio shows he was founder of KnoCommerce and CEO of Stamped (ecommerce SaaS) and now mentors founders, though his posts give little topical evidence.",2026-12-06,claude-opus-5-5
+fawadalokozai5,ok,none,,0.9,"Personal motivational bio and a post about Afghan news and investment, with nothing about B2B sales, AI, or SaaS.",2026-12-06,claude-opus-5-5
+seeksahib,ok,none,,0.7,"He runs a growth agency for crypto companies and posts mainly about Web3 marketing, such as Solana projects.",2026-12-06,claude-opus-5-5
+andyybzyy,ok,none,,0.97,"A minor who posts fan art and animation requests, with nothing about business, AI, or SaaS.",2026-12-06,claude-opus-5-5
+omoreviews,ok,tech,,0.85,"Bio describes building a creator-economy SaaS platform for courses and communities with a public MRR progress bar, classic build-in-public.",2026-12-06,claude-opus-5-5
+jbahrdestefano,ok,tech,,0.7,Fintech VC investor who posts about startup ARR growth and revenue metrics of tech companies like Slash and Sierra.,2026-12-06,claude-opus-5-5
+teneo_protocol,ok,none,,0.55,"Teneo Protocol is a decentralized network product, likely crypto/DePIN, though its posts focus on web access infrastructure for AI agents and on agent news.",2026-12-06,claude-opus-5-5
+adamjhumphreys,ok,b2b,,0.5,"Founder of an SEO agency (Making8) replying to SEO figures, suggesting B2B marketing/agency work, though posts are sparse.",2026-12-06,claude-opus-5-5
+jaminel_igwe,ok,ai,,0.55,"Bio says AI evangelist and software developer and lists creator-partner programs for AI tools (Kinovi, Dreamina), but there are no posts to confirm it.",2026-12-06,claude-opus-5-5
+_jesserosa,ok,b2b,,0.92,"Bio describes a cold email agency for B2B companies replacing SDRs, and posts share outbound cold email tips.",2026-12-06,claude-opus-5-5
+cormachayden_,ok,tech,,0.55,"Founder of a consumer health app (Oasis) posting about startup hiring, creator programs and health products; startup-building but consumer, not B2B or AI.",2026-12-06,claude-opus-5-5
+eidolonnight,ok,tech,ai,0.5,"Bio says he does marketing for WordPress at Automattic, a tech company, and his only post jokes about AI agents; evidence is thin.",2026-12-06,claude-opus-5-5
+johnathanw2511,ok,none,,0.95,"Bio and posts are gaming/anime fandom jokes (Fawful from Mario & Luigi, One Piece references), not business, AI, or SaaS.",2026-12-06,claude-opus-5-5
+marcelkargul,ok,tech,ai,0.65,"Founder of a design and engineering studio for scale-ups who is building a product (Underlay), and he posts about using Claude Code for design work.",2026-12-06,claude-opus-5-5
+aswincode,ok,ai,tech,0.7,"Engineer at Polymarket who posts about coding agents, Swift hot reload for agent workflows, and building Grok bots.",2026-12-06,claude-opus-5-5
+niksmac_,ok,ai,,0.45,"Bio mixes AI, programming and blockchain/Bitcoin, and the one post compares AI video model pricing (Veo 3.1 on ElevenLabs vs fal), but the evidence is thin.",2026-12-06,claude-opus-5-5
+averyzelo,ok,none,,0.92,"Personal bio about age and music with a vague post; nothing about B2B, AI, or tech.",2026-12-06,claude-opus-5-5
+davelane191591,ok,none,,0.6,"Bio is a generic mix of tech curiosity, markets, and ultrarunning, with no posts showing B2B, AI building, or SaaS work.",2026-12-06,claude-opus-5-5
+r69shabh,ok,none,,0.4,Generic bio about takes with sources and a single reply to an indie SaaS founder about metadata stripping; too little evidence of a clear segment.,2026-12-06,claude-opus-5-5
+cogentia,ok,ai,,0.6,"Bio says AI/Biology/Science and the top post discusses a new CAD diffusion transformer model and domain-specific AI models, though there is little evidence of hands-on building.",2026-12-06,claude-opus-5-5
+darrenmarble,ok,tech,,0.6,CEO of a fundraising platform posting startup advice like pitch deck slide order for founders raising money.,2026-12-06,claude-opus-5-5
+robhope,ok,tech,,0.6,"Works at Framer, a website-building software company, and previously ran One Page Love, a design site that was acquired; his posts here are casual and not clearly about business topics.",2026-12-06,claude-opus-5-5
+beeforbacon1,ok,none,,0.8,"Bio and posts center on Bitcoin and Lightning node management, which is crypto content rather than B2B, AI, or SaaS.",2026-12-06,claude-opus-5-5
+hey_am_cherry,ok,none,,0.55,"Bio is an AI creator-program promoter for image/video tools offering paid promotions, and the posts show no practitioner AI building or business content.",2026-12-06,claude-opus-5-5
+mahatopr1yanshu,ok,ai,,0.45,"The bio jokes about 'making machines think', hinting at AI/ML work, but there are no posts to confirm what the account actually covers.",2026-12-06,claude-opus-5-5
+theosteiner,ok,tech,,0.5,"Software engineer in Tokyo and Svelte/Neovim enthusiast posting about developer tools, not B2B selling or AI practice.",2026-12-06,claude-opus-5-5
+25645i357465375,ok,none,,0.95,"The bio says the account is closed and archived with no useful content, and it has no posts.",2026-12-06,claude-opus-5-5
+refrip98,ok,none,,0.82,"Posts are promotional threads for crypto projects (onchain privacy payments, Base-anchored data provenance), typical crypto shilling despite AI buzzwords.",2026-12-06,claude-opus-5-5
+maisonnatmax,ok,tech,,0.4,"Bio says CEO learning in public about building and making information useful, hinting at a startup founder, but posts give little detail.",2026-12-06,claude-opus-5-5
+agazdecki,ok,tech,,0.85,"Founder of Acquire.com, a marketplace for buying and selling startups, who posts about startup building, marketing and distribution for founders.",2026-12-06,claude-opus-5-5
+fuckscales,ok,ai,,0.7,"Posts share Claude Code prompts for automating faceless AI video content, though with engagement-bait 'rt + like and follow' tactics.",2026-12-06,claude-opus-5-5
+helloprerona,ok,b2b,ai,0.85,"Head of Content at Gojiberry AI (a YC startup) who posts about outbound, LinkedIn lead-gen, demos booked, and pipeline growth for selling to businesses, with Claude-themed AI content.",2026-12-06,claude-opus-5-5
+aileonardm,ok,ai,b2b,0.6,"Bio focuses on AI and automation for businesses, and the post discusses automated outbound personalization, though it is a sponsored partner post with thin evidence.",2026-12-06,claude-opus-5-5
+judasphigates8,ok,b2b,,0.55,"Bio describes a founder offering client acquisition, trust and retention services to businesses (370+ clients), but posts are thin generic replies.",2026-12-06,claude-opus-5-5
+ali0xbt,ok,ai,,0.6,"Bio and post focus on AI bot/agent templates and setups, though the hype style, trading-desk mentions and 0x handle hint at crypto-adjacent content.",2026-12-06,claude-opus-5-5
+adeluxui,ok,tech,,0.9,Solo mobile app founder sharing build-in-public MRR/ARR milestones for a dating app and a waitlist for a new product.,2026-12-06,claude-opus-5-5
+sergey_rura,ok,ai,,0.8,"Bio says he builds multi-agent systems, harnesses and evals for production AI agents, though the sample posts are casual replies.",2026-12-06,claude-opus-5-5
+sdurden_07,ok,none,,0.95,"Young football fan (CR7, Man Utd) posting memes and personal jokes, nothing about business, AI building, or SaaS.",2026-12-06,claude-opus-5-5
+jacobvm04,ok,ai,,0.5,"Bio says robotics/AI research and previously worked at Plastic Labs (an AI startup), but there are no posts to confirm practitioner content.",2026-12-06,claude-opus-5-5
+loicreco,ok,b2b,tech,0.72,"Builds product at ColdIQ, a cold outbound/GTM company with $6M ARR, and posts about GTM.",2026-12-06,claude-opus-5-5
+y_hungryguy,ok,tech,ai,0.6,"Young creator making launch videos for tech startups, posting about SF startup life and organizing an AI-sponsored hackathon (Replit, LangChain, ElevenLabs).",2026-12-06,claude-opus-5-5
+cagrimbakirci,ok,ai,tech,0.5,PhD in evolutionary algorithms and founder of a science outlet and a creator-support platform (Kreosus); his posts discuss testing an AI tool and replying to Claude Code's lead (@bcherny) about usage.,2026-12-06,claude-opus-5-5
+milanwirex,ok,none,,0.97,"The account posts AC Milan football news and match coverage, which is sports content.",2026-12-06,claude-opus-5-5
+immrtransistor,ok,none,,0.95,"Voice actor for games and anime posting about voice roles, unrelated to B2B, AI, or SaaS.",2026-12-06,claude-opus-5-5
+iconiksongs,ok,none,,0.95,"Music fan account sharing songs like One Direction, with no business, AI, or SaaS content.",2026-12-06,claude-opus-5-5
+dogged_gtm,ok,b2b,,0.8,Bio offers outbound pipeline building for B2B founders and sales reps; no posts to confirm.,2026-12-06,claude-opus-5-5
+la_moquette,ok,tech,b2b,0.6,"Founder building a data/OSINT product at $2M ARR, discussing people and company enrichment with a B2B GTM figure.",2026-12-06,claude-opus-5-5
+cyberrobbie,ok,none,,0.9,"Lawyer and Tesla investor posting about Elon Musk, gaming and sports, not B2B, AI building, or SaaS.",2026-12-06,claude-opus-5-5
+aedanmcdermott,ok,b2b,,0.6,"Bio says he makes founders go viral on LinkedIn, a B2B audience-growth service, and his posts discuss cold email personalization and free trials.",2026-12-06,claude-opus-5-5
+frydwia,ok,ai,tech,0.85,"Co-founder of Viktor, an AI employee product, posting about its launch and revenue growth ($15M to $50M ARR, self-serve to enterprise).",2026-12-06,claude-opus-5-5
+maybelaurent,ok,tech,,0.6,"Bio says they make free invoicing software, a software founder, though posts are mostly casual replies with little detail.",2026-12-06,claude-opus-5-5
+poudelprakash,ok,tech,,0.45,"Bio describes an engineering manager scaling engineering teams, which loosely fits tech operators, but there are no posts to confirm it.",2026-12-06,claude-opus-5-5
+amiichani,ok,none,,0.95,"Personal account with a cutesy emoticon bio and casual non-business posts, unrelated to B2B, AI, or SaaS.",2026-12-06,claude-opus-5-5
+findmemail,ok,b2b,,0.85,"Bio pitches a lead generation tool for sales and marketing teams, and the post discusses email bounce tracking for outbound sends.",2026-12-06,claude-opus-5-5
+hashishrajan,ok,ai,b2b,0.6,"Bio describes a CISO and author focused on AI security engineering, helping enterprises secure AI agents, but there are no posts to confirm.",2026-12-06,claude-opus-5-5
+_lopopolo,ok,ai,,0.75,"Bio describes a principal engineer working on agentic AI at Google Cloud, previously at OpenAI, focused on agent harness engineering.",2026-12-06,claude-opus-5-5
+latencius,ok,ai,,0.62,"A developer whose post shares a talk on practical AI agent use in coding (verification, lint/CI constraints, parallelization).",2026-12-06,claude-opus-5-5
+tudorxjh,ok,tech,ai,0.8,"Bio says he builds software and AI in public with a 13k-user product and a Windows notch app, and his posts share product UI progress and talk about coding with Claude.",2026-12-06,claude-opus-5-5
+magverse_ai,ok,none,,0.8,"Bio says 'Onchain' and posts are about Web3 creators and KOLs promoting crypto projects, so AI and user-acquisition terms are secondary to crypto.",2026-12-06,claude-opus-5-5
+alexch3n,ok,tech,,0.45,"Young engineer at a startup (ex-Google, CS student) posting casual jokes and a dev-tool shoutout, with thin evidence of startup-building content.",2026-12-06,claude-opus-5-5
+jackieberardo,ok,tech,,0.55,"Bio says she invests at Designer Fund and writes about tech, but her only post is a personal NYC photo, so evidence is thin.",2026-12-06,claude-opus-5-5
+rak_garg,ok,tech,,0.65,"Former Atlassian product leader turned VC partner investing in security startups, posting about startup talent and investing.",2026-12-06,claude-opus-5-5
+ssisodiya,ok,none,,0.8,"The bio is about gratitude, kindness and conversation, with no business, AI or tech focus, and there are no posts to judge from.",2026-12-06,claude-opus-5-5
+moizasifff,ok,b2b,,0.5,"Design lead whose one post discusses selling agency retainers to clients, a B2B sales topic, but evidence is thin.",2026-12-06,claude-opus-5-5
+itsandytaylor,ok,b2b,tech,0.72,"A ghostwriter with a B2B enterprise sales background who sells content services to SaaS and AI founders, posting about content that converts buyers.",2026-12-06,claude-opus-5-5
+erbybody,ok,tech,b2b,0.5,"Bio 'ad maxi' and posts about paid ads, automating distribution, and documenting an ecom 0-to-$1m build-in-public challenge suggest a startup/growth operator, though evidence is thin.",2026-12-06,claude-opus-5-5
+artists_voyage,ok,none,,0.6,"Bio describes a paid promoter for AI and crypto brands and a BNB holder, and the posts are short generic replies to brands rather than hands-on AI or SaaS work.",2026-12-06,claude-opus-5-5
+anttarri,ok,ai,tech,0.6,"Bio says he is building an AI guidance product for electricians, though his only post is a joke reply with little substance.",2026-12-06,claude-opus-5-5
+askvyera,ok,ai,b2b,0.7,"Bio pitches an AI co-founder product for marketing and strategy, and its posts discuss founder outreach and how AI answers affect positioning.",2026-12-06,claude-opus-5-5
+iperautismo,ok,ai,,0.6,"The only post discusses technical details of AI coding sessions and token usage, suggesting a hands-on AI tooling user, though the bio gives no detail.",2026-12-06,claude-opus-5-5
+kammysliwiec,ok,tech,ai,0.7,Creator of the NestJS open-source framework and co-founder of a dev consultancy; top post announces an MCP module for building AI tools.,2026-12-06,claude-opus-5-5
+fabianmaume,ok,b2b,tech,0.65,"Bio describes a product marketing manager at Apify and a growth hacker for B2B and SaaS working as a fractional CMO, though there is only one post.",2026-12-06,claude-opus-5-5
+javitoshi,ok,ai,,0.55,"Bio says 'ai engineer, experimenting', but the only post is a friendly reply with no AI content, so the evidence is thin.",2026-12-06,claude-opus-5-5
+mimitearant,ok,none,,0.97,"Personal fandom account about Genshin, anime and fandom drama, with no business, AI or SaaS content.",2026-12-06,claude-opus-5-5
+wolfepereira,ok,ai,b2b,0.72,"Founder and CEO of an AI governance company for enterprises that posts about autonomous agents, which puts AI first with an enterprise (B2B) focus.",2026-12-06,claude-opus-5-5
+kanojiyaaakash1,ok,ai,,0.8,"Bio says he explains AI and tech tools for builders, and his posts cover AI models, agents, and agent tooling.",2026-12-06,claude-opus-5-5
+henokejr,ok,ai,,0.45,"Bio says Data & ML Engineering, suggesting an AI/ML practitioner, but there are no posts to confirm.",2026-12-06,claude-opus-5-5
+jordangal,ok,ai,b2b,0.75,"Cofounder of an AI receptionist product sold to small businesses; the only post is a casual greeting, so the evidence comes mostly from the bio.",2026-12-06,claude-opus-5-5
+retainwithsandy,ok,b2b,,0.6,"Founder of a retention marketing (email/SMS) service selling to ecom brand owners, which is a B2B agency offering.",2026-12-06,claude-opus-5-5
+marko_poly,ok,ai,,0.85,"Bio says he builds AI agents, and his posts cover AI bot setups, usage costs, and limits for running businesses.",2026-12-06,claude-opus-5-5
+demnikoart,ok,none,,0.9,"A 3D artist posting Blender rigging and animation work, not B2B, AI, or SaaS content.",2026-12-06,claude-opus-5-5
+stevehind,ok,tech,ai,0.75,"Co-founder of Lorikeet (an AI customer support startup) posting about ARR growth and enterprise deals, which fits a SaaS founder with an AI product.",2026-12-06,claude-opus-5-5
+vida_phils,ok,none,,0.55,"A social media and content strategist for brands whose posts are generic networking and self-improvement replies, with no clear B2B sales, AI, or SaaS focus.",2026-12-06,claude-opus-5-5
+frankrietta,ok,tech,ai,0.55,CEO of a security-focused software dev agency who posts about using Claude Code in development work.,2026-12-06,claude-opus-5-5
+jannat188219,ok,none,,0.95,"NFT/ape ecosystem account posting GM shill threads about Web3 games, whitelist spots and onchain bounties on Base.",2026-12-06,claude-opus-5-5
+punyakrit_22,ok,ai,tech,0.6,"Bio says full-stack AI engineer who built a startup/jobs directory, though the posts are only short replies with little topic content.",2026-12-06,claude-opus-5-5
+nicolasgoehler,ok,b2b,,0.72,"Bio is about using public data for go-to-market, and the post discusses cold email reply rates, which are B2B outbound topics.",2026-12-06,claude-opus-5-5
+dave1agar,ok,none,,0.88,"Retired news director sharing general news headlines, not business, AI, or SaaS content.",2026-12-06,claude-opus-5-5
+jiteshghanchi,ok,tech,ai,0.6,"Bio says solopreneur learning by building with multiple product links, and replies to indie hacker Marc Lou mention Codex and AI tokens.",2026-12-06,claude-opus-5-5
+venture_launch,ok,tech,,0.55,"Runs startup acceleration programs and shares founder program applications, which is startup-building content, though 'pop-up cities for emerging ecosystems' hints at crypto with thin evidence.",2026-12-06,claude-opus-5-5
+ai_timon,ok,ai,,0.88,"The account promotes Timon, an open-source agentic workstation with AI agents, memory, routines and dev tooling.",2026-12-06,claude-opus-5-5
+thomasn83907509,ok,tech,,0.7,"Bio says he has built Shopify apps for years at Avada Commerce, and his replies engage with SaaS founders about ARR.",2026-12-06,claude-opus-5-5
+thecodycarnes,ok,b2b,,0.72,"Posts a cold email outbound playbook for booking sales calls with businesses, a B2B lead-gen topic.",2026-12-06,claude-opus-5-5
+rpenacastro,ok,tech,b2b,0.8,"CEO of SaaS Leadsales posting about ARR growth and churn for SMB customers, a sales tool sold to businesses.",2026-12-06,claude-opus-5-5
+rachael__nelson,ok,b2b,tech,0.65,"Startup founder (Brandy, referral distribution) with growth background who posts about cold email subject lines and LinkedIn outreach templates.",2026-12-06,claude-opus-5-5
+adswithcami,ok,b2b,,0.6,"Ad agency owner posting about running a marketing agency and paid ads, a B2B service business, though the evidence is limited.",2026-12-06,claude-opus-5-5
+mprado,ok,ai,,0.6,"Bio says he is a Staff AI Engineer leading Brex's AI Assistant product, though his posts are just short replies with little topic content.",2026-12-06,claude-opus-5-5
+buildsbyben,ok,ai,tech,0.65,"Bio says he automates life with AI and is building products (RetellVideo), while his only post comments on an AI audio tool; evidence is thin.",2026-12-06,claude-opus-5-5
+aitalesnbh,ok,none,,0.6,"A physician making AI art and music as a creator, not building AI tools, SaaS, or selling to businesses; no posts to suggest otherwise.",2026-12-06,claude-opus-5-5
+luizvergennes,ok,tech,b2b,0.62,"A developer who builds TypeScript apps for companies and launched a small SaaS tool (HostClip) for people selling video to Airbnb hosts, which reads as a tech/product builder with a sales angle.",2026-12-06,claude-opus-5-5
+ambroseabaasa,ok,ai,tech,0.5,"Bio says software engineer/ML and co-founder, and a post jokes about using Claude Code, but evidence is thin.",2026-12-06,claude-opus-5-5
+alsamahi,ok,ai,,0.6,"Bio is about AI and frontier models, and the posts are light replies to AI commentators about benchmarks and Gemini, with no building or practitioner content shown.",2026-12-06,claude-opus-5-5
+luna_jones79,ok,none,,0.95,"Bio and posts focus on politics and culture-war topics (Trump vs LeBron), not business, AI, or SaaS.",2026-12-06,claude-opus-5-5
+beyebekol,ok,none,,0.92,"Freelance illustrator taking commissions and posting about original characters, not B2B, AI, or SaaS.",2026-12-06,claude-opus-5-5
+dtcmamun,ok,b2b,,0.65,"A Meta ads media buyer selling paid acquisition services to DTC ecommerce brands, which fits the paid acquisition part of B2B go-to-market.",2026-12-06,claude-opus-5-5
+yuchenping,ok,ai,tech,0.88,"Founder building real-time AI video agents and avatar models, previously sold a startup to Google.",2026-12-06,claude-opus-5-5
+aymenzayani_,ok,b2b,,0.75,"Agency founder selling paid ad and creative strategy services to eCom brands, which is B2B paid acquisition.",2026-12-06,claude-opus-5-5
+alexscoutner,ok,tech,b2b,0.65,Bio describes a former B2B SaaS founder who scaled to $10M ARR and is now building a new startup focused on software distribution; no posts to confirm.,2026-12-06,claude-opus-5-5
+burnedchris,ok,tech,,0.75,"YC-backed founder launching an open-source developer tool (c15t cookie banner standard), i.e., a tech/startup builder.",2026-12-06,claude-opus-5-5
+jeene2yarr,ok,none,,0.9,"Bio is a vague one-liner and the only post is celebrity/relationship gossip, with nothing about business, AI, or tech.",2026-12-06,claude-opus-5-5
+jamesallwinton,ok,none,,0.6,"Bio is about making money publishing books, a creator/self-publishing niche rather than B2B, AI, or SaaS, and there are no posts to suggest otherwise.",2026-12-06,claude-opus-5-5
+gavinsbaker,ok,none,,0.6,"Hedge fund CIO posting about tech stocks, Nvidia news, and politics-tinged commentary rather than building with AI or selling to businesses.",2026-12-06,claude-opus-5-5
+drsjaishankar,ok,none,,0.97,"India's External Affairs Minister posting about diplomacy and G20 meetings, which is politics, not B2B, AI, or tech.",2026-12-06,claude-opus-5-5
+mustafasuleyman,ok,ai,tech,0.85,"CEO of Microsoft AI who posts about AI models, AI agents, and AI safety policy; he also co-founded tech startups.",2026-12-06,claude-opus-5-5
+pranvtwt,ok,tech,,0.55,"Bio presents him as the creator of several products, one with 400K+ users, which reads like an indie/startup builder, but the posts give little detail.",2026-12-06,claude-opus-5-5
+ayushbench,ok,ai,tech,0.55,"Bio shows work at Mercor (AI data/talent company) and a previous AI startup co-founder role plus VC, but there are no posts to confirm what the account discusses.",2026-12-06,claude-opus-5-5
+im_roy_lee,ok,tech,ai,0.8,"CEO of Cluely (an AI assistant startup) posting about bootstrapping, profitability, funding and building apps, which is startup-founder content.",2026-12-06,claude-opus-5-5
+ashishllm,ok,ai,,0.75,"Bio says Generative AI engineer, and posts share AI engineering knowledge like building AI voice agents, though some posts are career advice.",2026-12-06,claude-opus-5-5
+venkydotdev,ok,ai,tech,0.55,"Bio says they build apps and talk about AI, and posts joke about AI tool releases (Codex), but evidence is thin.",2026-12-06,claude-opus-5-5
+waiting4_asi,ok,ai,tech,0.65,"Handle and bio center on AI, and he runs an enterprise AI services company alongside bootstrapped content and software businesses.",2026-12-06,claude-opus-5-5
+aleiahlock,ok,ai,,0.7,"Bio says AI researcher and coder, and posts are about building and explaining Grok Bot agent setups, though with hype-style framing.",2026-12-06,claude-opus-5-5
+johnpolacek,ok,ai,tech,0.6,"Software engineer who posts about vibe coding apps with AI prompts and AI filmmaking, with a background building web tools.",2026-12-06,claude-opus-5-5
+renechavez_wooo,ok,ai,,0.55,"Bio says he builds businesses run by AI agents and burns LLM tokens, but his visible posts are only casual replies with little substance.",2026-12-06,claude-opus-5-5
+imguarracinox,ok,b2b,ai,0.8,"Founder of an agency selling performance-based outbound and sales-rep services to DTC brands, using AI-powered outbound.",2026-12-06,claude-opus-5-5
+ztownsend,ok,tech,,0.55,"CEO of Meanwhile, an insurance startup being rebuilt from first principles; that makes him a tech/startup founder, but there is little posting evidence to go on.",2026-12-06,claude-opus-5-5
+r_cauldron,ok,tech,,0.75,Bio describes a startup founding engineer and founder building a product in public toward an MRR goal; no posts to confirm.,2026-12-06,claude-opus-5-5
+aco5_u,ok,none,,0.95,"Bio and posts are about Bitcoin price trading and order flow, which is crypto content.",2026-12-06,claude-opus-5-5
+dailydarkweb,ok,none,,0.8,"Cybersecurity threat-intel news account reporting dark web data breaches, not GTM, AI building, or SaaS founding.",2026-12-06,claude-opus-5-5
+gabrielegglov,ok,tech,ai,0.6,"Co-founder of an early-access startup (earendilai) building AI-driven software for architectural and structural planning, posting about the product problem space.",2026-12-06,claude-opus-5-5
+goan999999,ok,ai,,0.8,"Bio says they share AI tools, agents and product insights, and the top post lists open-source AI agent projects for Codex and Cursor.",2026-12-06,claude-opus-5-5
+abhi__160,ok,none,,0.97,"Hindi-language devotional and motivational posts about Rajasthan and Mahakal, with nothing about business, AI, or SaaS.",2026-12-06,claude-opus-5-5
+bonniedebug,ok,ai,tech,0.6,"Bio says she designs and builds an AI product, and her one post is excited about a design/dev tool, but there is little other evidence.",2026-12-06,claude-opus-5-5
+dilshadai1,ok,ai,,0.6,"Bio presents an AI video creator and influencer partnered with AI tools like Higgsfield, though the only post is a generic reply to HeyGen with thin practitioner content.",2026-12-06,claude-opus-5-5
+levan_salia,ok,ai,,0.85,"Bio says he runs AI agents on a real data stack (Snowflake, dbt, n8n) and builds open-source AI skills, and his post discusses model evals.",2026-12-06,claude-opus-5-5
+cchirchi,ok,tech,ai,0.6,"Bio says they vibe-code apps and build in public to quit their job, an indie maker profile; the single post mentions AI services but evidence is thin.",2026-12-06,claude-opus-5-5
+foliofed,ok,tech,,0.8,"Bio says he builds software and shares the journey, and he made GummySearch and The Hive Index, both bootstrapped SaaS products.",2026-12-06,claude-opus-5-5
+agenticoperator,ok,ai,b2b,0.7,"Marketer focused on AI visibility (getting brands cited by AI engines) and agentic commerce, serving brands as clients.",2026-12-06,claude-opus-5-5
+parsashabestari,ok,b2b,,0.7,"Bio describes building a client acquisition system for clinics and helping agencies hit revenue targets, which is B2B lead-gen/agency work.",2026-12-06,claude-opus-5-5
+jacercooks,ok,tech,,0.45,"A teen builder creating games and products who attends a founders school, which points loosely to startup building, but there is only one post as evidence.",2026-12-06,claude-opus-5-5
+gauraavvii,ok,tech,,0.4,"Bio says exploring tech and building something, and the only post is a generic AI/tech/startup connect post; the evidence is thin.",2026-12-06,claude-opus-5-5
+mkprospectology,ok,b2b,ai,0.9,"Founder of an outbound agency posting about cold email campaigns and GTM, using Claude Code to build personalised outbound.",2026-12-06,claude-opus-5-5
+sticks19621,ok,none,,0.95,"Bio and posts are about spirituality, free speech and 'patriots', with nothing about business, AI, or SaaS.",2026-12-06,claude-opus-5-5
+naturephysics,ok,none,,0.95,"This is a scientific physics journal account posting research summaries, not B2B, AI-building, or SaaS content.",2026-12-06,claude-opus-5-5
+odobasicharis,ok,b2b,tech,0.88,"GTM advisor to B2B SaaS companies who posts about outbound signals, reply rates, and demand creation plays.",2026-12-06,claude-opus-5-5
+itsaileen_wu,ok,tech,ai,0.75,"Bootstrapped 2x founder with $2M ARR posting about startup building, while building an AI agent that runs live product demos.",2026-12-06,claude-opus-5-5
+tjlarkin23,ok,tech,ai,0.6,"Founder running a network of local publications and building the software behind them, pitching AI for media brands; posts are about growing media companies with Meta ads.",2026-12-06,claude-opus-5-5
+racheldashcs,ok,none,,0.93,"Schwab technical research strategist posting stock market chart analysis (Nasdaq-100 support, RSI), which is market news/investing, not B2B, AI, or SaaS.",2026-12-06,claude-opus-5-5
+rt_com,ok,none,,0.97,"RT is a state news outlet posting sensational news stories, which falls under politics/news, not B2B, AI, or SaaS.",2026-12-06,claude-opus-5-5
+youralphamom,ok,ai,,0.75,"Bio says AI video creator and tools expert, and posts share AI video generation prompts made with Seedance on a partner tool.",2026-12-06,claude-opus-5-5
+thatisdifficult,ok,none,,0.9,"An artist account sharing drawings and talking about growing followers for creator payouts, not B2B, AI, or SaaS.",2026-12-06,claude-opus-5-5
+maxhanet,ok,ai,,0.7,Head of Brand at Giotto AI who posts about the company's AI model launches and benchmarks.,2026-12-06,claude-opus-5-5
+shararratiago,ok,none,,0.75,"Bio is just an electrical engineer sharing personal opinions, and the only post is a vague reply with no B2B, AI, or SaaS focus.",2026-12-06,claude-opus-5-5
+richgel999,ok,none,,0.55,"A graphics/GPU software engineer posting about open source libraries and game development, not about B2B sales, SaaS founding, or building AI tooling as a main focus.",2026-12-06,claude-opus-5-5
+leonardobrtn,ok,none,,0.55,"The bio is a joke about AI and owning the Inter football club, and the only post asks about a book series, so there is no clear B2B, AI or SaaS focus.",2026-12-06,claude-opus-5-5
+benwilson_ai,ok,ai,,0.7,"Bio and posts focus on practical AI tools (like Gemini) for growing businesses, written as an AI news/tips account.",2026-12-06,claude-opus-5-5
+philipereis7,ok,ai,,0.75,Bio says he shares what he builds with Claude Code and AI agents; the posts are casual replies with an agent joke.,2026-12-06,claude-opus-5-5
+pdp,ok,ai,,0.8,"Bio says they build autonomous AI agents, and their post discusses ChatGPT security risks.",2026-12-06,claude-opus-5-5
+spursworld_,ok,none,,0.97,Tottenham Hotspur football fan account posting sports news and match reactions.,2026-12-06,claude-opus-5-5
+yolanda3216,ok,none,,0.95,"Generic lifestyle bio and a suggestive personal photo post with no business, AI, or SaaS content.",2026-12-06,claude-opus-5-5
+dustindeus,ok,tech,ai,0.65,"Bio shows a startup founder (building @leveragecpu, co-founded WunderGraph, ex-OpenCode), and the post is about using an AI coding plan.",2026-12-06,claude-opus-5-5
+iamrgawli,ok,ai,tech,0.5,"Bio says 'Building with AI' and he replies to founders, but there is only one short post, so the evidence is thin.",2026-12-06,claude-opus-5-5
+_catwu,ok,ai,,0.93,"A product leader on Claude Code at Anthropic, now at OpenAI, who posts about AI agents and Claude models.",2026-12-06,claude-opus-5-5
+harrygray,ok,none,,0.6,"Bio mentions a meat-focused podcast and co-founding 'noble' with no posts showing B2B, AI, or SaaS content.",2026-12-06,claude-opus-5-5
+top5gamingx,ok,none,,0.93,"Gaming news account focused on GTA 6, not B2B, AI, or SaaS.",2026-12-06,claude-opus-5-5
+telecomweb3,ok,none,,0.85,"Bio is about Bitcoin and crypto building, and the post promotes a crypto escrow project (TermiX).",2026-12-06,claude-opus-5-5
+0xethtik,ok,none,,0.55,"Bio leads with crypto and DeFi education, with a secondary growth-marketing pitch, and there are no posts to confirm either focus.",2026-12-06,claude-opus-5-5
+jonahkirangi,ok,b2b,,0.72,"Bio says he runs digital marketing and lead generation for home service businesses, which is a B2B lead-gen agency.",2026-12-06,claude-opus-5-5
+energydominant,ok,none,,0.8,"Bio describes an American energy advocate, a political/energy policy topic unrelated to B2B, AI, or SaaS; no posts to suggest otherwise.",2026-12-06,claude-opus-5-5
+brucebuffer,ok,none,,0.85,"UFC announcer selling personalized videos; the single AI-company post looks like a celebrity promo, not AI practitioner content.",2026-12-06,claude-opus-5-5
+jienan321,ok,none,,0.45,"The bio is vague and personal, and the only post is general research on what creators earn, with no clear SaaS, B2B, or AI focus.",2026-12-06,claude-opus-5-5
+edtechceo_,ok,tech,,0.55,"Bio says they are building a startup (Deep24) from Y Combinator W24, but there are no posts to confirm focus.",2026-12-06,claude-opus-5-5
+vincent_maurin,ok,tech,,0.72,"Bio describes growing French startups and building a startup accelerator in Paris, and the post is a startup operator story about SaaS billing (Typeform).",2026-12-06,claude-opus-5-5
+ulyssexbt,ok,ai,tech,0.7,"Bio says obsessed with AI and posts curate AI agent architecture (Anthropic skills, MCP) plus open-source dev tools like Dub and yt-dlp.",2026-12-06,claude-opus-5-5
+growwithviraj,ok,b2b,ai,0.6,"The bio says GTM and AI, and the only post gives cold email deliverability advice (spam filters), which points to B2B outbound.",2026-12-06,claude-opus-5-5
+pravincreates,ok,b2b,ai,0.72,"Bio describes a GTM engineer who builds lead-generation pipelines with Clay, Apollo and n8n automation; no posts are available to confirm this.",2026-12-06,claude-opus-5-5
+crmullins,ok,none,,0.65,"Bio and posts cover Android/ChromeOS security engineering and fitness rather than SaaS founding, B2B selling, or AI building.",2026-12-06,claude-opus-5-5
+adejolaosho1,ok,tech,,0.4,"Bio says founder of FindBroadband, likely a tech/startup product, but the only post is a short congratulatory reply, so evidence is thin.",2026-12-06,claude-opus-5-5
+_jessicasachs,ok,tech,,0.5,"Open-source developer at HeroDevs with past roles at Ionic, Cypress and Vue projects; posts are casual dev chatter, not SaaS business or AI building.",2026-12-06,claude-opus-5-5
+jackson99ai,ok,ai,tech,0.8,"CEO of a company building an AI agent that creates and runs ecommerce ads, and posts about AI changing SaaS.",2026-12-06,claude-opus-5-5
+hasanbuilds,ok,tech,,0.65,"Bio and post are about building and shipping MVPs and startup product advice, typical build-in-public founder content.",2026-12-06,claude-opus-5-5
+eback_4u,ok,ai,,0.6,"A video editor whose top post promotes a Claude skill that automates client work, so the main theme is practical AI workflows, though the evidence is thin.",2026-12-06,claude-opus-5-5
+lkr,ok,tech,,0.8,"Bio says she founded Paperbell (coaching software) and exited MeetEdgar, a SaaS founder, and one post discusses product churn.",2026-12-06,claude-opus-5-5
+iamunwanaudoh,ok,b2b,,0.5,"Founder of a web and brand agency (Brand Boosta) who posts general business advice like unit economics and customer acquisition cost, with thin evidence of a specific focus.",2026-12-06,claude-opus-5-5
+nick_rufa,ok,ai,,0.6,"Bio says he builds AI solutions for healthcare, education and non-profits, but his only visible post is a casual reply, so the evidence is thin.",2026-12-06,claude-opus-5-5
+mdp_sec,ok,ai,,0.75,Bug bounty hunter who built a benchmark ranking AI models on hacking labs and posts about model performance and cost per solve.,2026-12-06,claude-opus-5-5
+jayminsofficial,ok,tech,ai,0.55,"CEO and angel investor posting startup and market commentary (fintech, quick commerce) plus AI agents lowering startup costs, more commentator than practitioner.",2026-12-06,claude-opus-5-5
+heyhenrysnow,ok,none,,0.7,"Founder of a consumer product company (premium pee bottles seen on Shark Tank), not B2B, AI, or SaaS-focused posts.",2026-12-06,claude-opus-5-5
+darachaww,ok,ai,,0.4,"Bio mentions AI-assisted filmmaking and development, but it reads as a creative profile and there are no posts to confirm AI practitioner content.",2026-12-06,claude-opus-5-5
+mwolff,ok,tech,b2b,0.55,"Bio says he is building the startup @sideshift_app and scales UGC and ad campaigns, which fits a startup builder doing paid growth; there is only one post to judge from.",2026-12-06,claude-opus-5-5
+lastfitstanding,ok,ai,tech,0.6,"Bio says they build for AI and are obsessed with AI video, with a founder sale link, and the post discusses using Claude instead of a website builder.",2026-12-06,claude-opus-5-5
+brodieseo,ok,ai,b2b,0.7,"An independent SEO consultant building SEO agents (@serplens) who posts about Google's agentic commerce protocol and AI Mode, and sells SEO services to business clients.",2026-12-06,claude-opus-5-5
+julesoutbound,ok,b2b,,0.6,"The handle 'julesoutbound' and the replies about Overloop (an outbound sales tool) and automated vs human touches point to outbound sales, though the bio says little.",2026-12-06,claude-opus-5-5
+samavery_,ok,none,,0.8,"A college freshman aiming for investment banking, which is career/finance, not B2B, AI, or SaaS; there are no posts to suggest otherwise.",2026-12-06,claude-opus-5-5
+velaricapital,ok,none,,0.55,"Bio mentions building systems for boring businesses, but the posts are general motivation about quitting a salaried job and staying consistent, not B2B, AI, or SaaS content.",2026-12-06,claude-opus-5-5
+leozhang57,ok,ai,,0.55,"Bio says 'AI Addict' and replies discuss MCP context across agents and coding tools, but the account is an HR professional with thin, reply-only evidence.",2026-12-06,claude-opus-5-5
+llmpaglu,ok,ai,,0.5,"Bio says they do business consulting 'the AI way' and the handle references LLMs, but the only post is a brief reply about Perplexity Pro, so evidence is thin.",2026-12-06,claude-opus-5-5
+sullys_blog,ok,b2b,,0.55,"The bio mixes investor portfolio tips with sales insights, but the only post is advice on writing outbound emails, a B2B sales topic.",2026-12-06,claude-opus-5-5
+garrrikkotua,ok,tech,ai,0.8,Engineer at Octolens posting build-in-public product updates (day 8 shipping onboarding) for a social listening SaaS that uses AI to read posts.,2026-12-06,claude-opus-5-5
+og_manausbrasil,ok,none,,0.5,"The bio only gives a joke title and locations (ex-SF, Manaus, Brazil), and there are no posts showing any B2B, AI, or tech focus.",2026-12-06,claude-opus-5-5
+yotamblu,ok,tech,ai,0.6,"Founder building a free Garmin analytics product for athletes and coaches, with a post about connecting Claude to Slack and CRM tools.",2026-12-06,claude-opus-5-5
+cryptofanatiix,ok,none,,0.45,"Handle and bio center on crypto and AI signals, and the posts are just replies about cold email and app building with no clear focus of their own.",2026-12-06,claude-opus-5-5
+acrunedotcom,ok,b2b,,0.55,"Bio describes a marketing agency selling organic marketing to businesses, but there are no posts to confirm.",2026-12-06,claude-opus-5-5
+ayzha_ai,ok,ai,,0.55,"Bio centers on AI and tech trends, and the only post is about running GTM workflows in Claude Code, though the account looks more like a generic growth/sponsorship page than a hands-on builder.",2026-12-06,claude-opus-5-5
+mailankhong,ok,ai,b2b,0.88,"Builds AI content systems in Claude Code and posts about AI workflows, aimed at B2B teams to drive pipeline.",2026-12-06,claude-opus-5-5
+re_zeropr,ok,none,,0.95,"The account promotes a fan-made edit of the Re:ZERO anime, which is entertainment content unrelated to B2B, AI, or SaaS.",2026-12-06,claude-opus-5-5
+iwyryxbt,ok,ai,,0.7,Bio says she learns AI and posts are hype-style guides to Grok AI bots and multi-bot workflows.,2026-12-06,claude-opus-5-5
+realsrajput,ok,none,,0.7,"Bio describes performance/mindset coaching for operators, and the post is about running habits, not B2B, AI, or SaaS.",2026-12-06,claude-opus-5-5
+danielfazio,ok,b2b,tech,0.7,"Bio says he cofounded Client Ascension (agency coaching) and ListKit (a lead-list tool for cold outbound) and offers to help scale with ads, though his top posts are personal anecdotes.",2026-12-06,claude-opus-5-5
+5d_man,ok,none,,0.45,"Bio mixes music business and software development, and the single post is a feature request to an AI Studio lead, which is too little evidence for any segment.",2026-12-06,claude-opus-5-5
+jaketheadnerd,ok,b2b,,0.55,"Bio describes a growth and YouTube ads (paid acquisition) professional at an agency, but there is only one post and it says little.",2026-12-06,claude-opus-5-5
+hey_emmah,ok,tech,,0.5,"Design engineer formerly at a YC startup with a studio and UI library, posting about design careers and AI's impact on product building.",2026-12-06,claude-opus-5-5
+jplindsley,ok,none,,0.95,"Journalist reporting daily news from Ukraine and posting about geopolitics, which is politics/news content.",2026-12-06,claude-opus-5-5
+s4yonnara,ok,ai,,0.8,Bio says AI writer and posts are listicles of GitHub repos for building AI agent/bot teams.,2026-12-06,claude-opus-5-5
+bluetsunamiwins,ok,none,,0.93,"Bio celebrates 'blue wave' political wins and the post is political commentary, not B2B, AI, or SaaS content.",2026-12-06,claude-opus-5-5
+jaybenzo_,ok,none,,0.8,"The bio is only a slang phrase about making money, and there are no posts showing any business, AI, or tech focus.",2026-12-06,claude-opus-5-5
+krapstarr,ok,ai,,0.45,"The bio jokes about being an ""AI agent daycare manager,"" which hints at working with AI agents, but the only post is a betting reply with no AI content.",2026-12-06,claude-opus-5-5
+mickdeboer,ok,none,,0.75,"Posts are personal-development and motivation coaching (habits, overthinking, finding direction), not B2B sales, AI, or SaaS building.",2026-12-06,claude-opus-5-5
+jenslennartsson,ok,b2b,,0.55,"Bio describes a newsletter agency helping founders grow their businesses, a B2B marketing service; there are no posts to confirm this.",2026-12-06,claude-opus-5-5
+jkaplan1,ok,tech,,0.6,"Bio says he cofounded Smooth Media, a platform for knowledge creators, which is creator-economy software; his only post is a brief reply with little signal.",2026-12-06,claude-opus-5-5
+late_bloomer_7,ok,none,,0.7,"Posts are inspirational career stories about IIT alumni and job hunting, not B2B sales, AI building, or SaaS founding.",2026-12-06,claude-opus-5-5
+yettisheep4,ok,none,,0.8,"Coder at a crypto trading exchange (FermiTrade) posting about exchange listings and trading markets, which is crypto/trading rather than B2B, AI, or SaaS.",2026-12-06,claude-opus-5-5
+stepbogoutdinov,ok,b2b,,0.55,"Ghostwriter selling content services to founders to generate client leads, a B2B service focus, but not clearly in sales/GTM tooling.",2026-12-06,claude-opus-5-5
+hanif_kajol,ok,b2b,,0.85,"Bio describes a cold email lead-gen service for B2B companies, citing client sales and booked meetings; no posts were available to confirm.",2026-12-06,claude-opus-5-5
+danpdc,ok,tech,,0.55,"A CTO at a startup who replies to tech and indie SaaS founders (Gergely Orosz, Marc Lou), but has few posts of his own.",2026-12-06,claude-opus-5-5
+sashakaletsky,ok,none,,0.6,"Bio says VC investor in consumer internet/AI, but the visible post is about prediction-market political betting profits, not building SaaS, AI, or B2B GTM.",2026-12-06,claude-opus-5-5
+vic_x_irem,ok,tech,,0.55,"Bio describes a software engineer building backend projects in public and sharing tech content, but the only post is a short reply with little substance.",2026-12-06,claude-opus-5-5
+jantegze,ok,ai,,0.6,"Bio lists authoring 'How to Talk to AI' and the only post compares AI agents (Hermes vs OpenClaw), though he also writes about recruiting.",2026-12-06,claude-opus-5-5
+crumbsofmiu,ok,none,,0.95,"An illustrator who draws creatures and advertises art commissions on VGen; there is no B2B, AI-building, or SaaS content.",2026-12-06,claude-opus-5-5
+alexreibman,ok,ai,tech,0.85,"Works on AgentOps (AI agent tooling) and Cerebral Valley, and posts about Claude Code/Codex workflows and AI-written docs.",2026-12-06,claude-opus-5-5
+marianoilconte,ok,ai,,0.55,"Bio describes a software engineer interested in AI agents and self hosting, but posts give almost no evidence.",2026-12-06,claude-opus-5-5
+huskyaiii,ok,ai,b2b,0.62,"Bio and posts center on AI UGC content work and self-built AI content tools, with a stated focus on building GTM; gaming mentions are just background.",2026-12-06,claude-opus-5-5
+pierreeliottlal,ok,b2b,ai,0.85,"CEO of a YC startup building AI agents that find leads and book sales meetings, posting about ARR growth and lead generation.",2026-12-06,claude-opus-5-5
+treycenweaver,ok,b2b,,0.6,"Founder of a full-service digital marketing agency serving businesses, posting about targeting buyers with content; evidence is limited.",2026-12-06,claude-opus-5-5
+byhrshwrdhn,ok,tech,,0.45,"Bio shows '$0/m' revenue, a build-in-public style marker for an aspiring founder, but the posts give little concrete startup content.",2026-12-06,claude-opus-5-5
+anivgf1,ok,ai,,0.72,"Bio says AI Engineer building trustworthy agents and integrations (Copilot, Epic); the posts give little extra evidence.",2026-12-06,claude-opus-5-5
+metadataio,ok,b2b,ai,0.75,"Metadata.io sells software that automates paid ad campaigns for B2B marketers, a demand-gen/paid acquisition tool; there are no posts to confirm this, so confidence is moderate.",2026-12-06,claude-opus-5-5
+yabarich,ok,none,,0.9,"Bio is entirely about crypto market analysis, a crypto KOL marketing network, and an exchange partnership.",2026-12-06,claude-opus-5-5
+nasimuddin01,ok,tech,,0.55,"Bio says founder of two web products and posts are feedback replies to indie SaaS founder @yongfook about product branding, suggesting a SaaS/indie founder, but evidence is thin.",2026-12-06,claude-opus-5-5

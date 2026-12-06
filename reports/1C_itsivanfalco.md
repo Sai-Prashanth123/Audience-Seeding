@@ -8,7 +8,7 @@
 
 - Median views per post: **859**
 - Median X-weighted score per 1k views: **18.6**
-- Average niche share of engagers (posts with ≥3 captured): **15%**
+- Average niche share of engagers (posts with ≥3 captured): **7%**
 
 ## Best posts (vs own baseline)
 
@@ -31,34 +31,34 @@
 | format | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | thread ⚠ few posts | 1 | 1.76× | 100% | 2,207 | 7.0 | — |
-| long-form post | 28 | 1.10× | 50% | 875 | 22.4 | 18% |
+| long-form post | 28 | 1.10× | 50% | 875 | 22.4 | 9% |
 | article | 8 | 0.90× | 43% | 1,484 | 13.4 | 10% |
-| quote post | 13 | 0.49× | 9% | 389 | 16.9 | 12% |
+| quote post | 13 | 0.49× | 9% | 389 | 16.9 | 0% |
 
 ## Opening line (hook)
 
 | hook | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| giveaway / comment-to-get | 7 | 2.13× | 83% | 1,121 | 28.5 | 18% |
+| giveaway / comment-to-get | 7 | 2.13× | 83% | 1,121 | 28.5 | 9% |
 | story ⚠ few posts | 1 | 1.20× | 100% | 990 | 24.3 | — |
 | how-to / list ⚠ few posts | 3 | 0.98× | 33% | 321 | 45.0 | — |
 | contrarian ⚠ few posts | 1 | 0.68× | 0% | 761 | 20.4 | — |
-| statement | 20 | 0.67× | 35% | 774 | 14.4 | 11% |
+| statement | 20 | 0.67× | 35% | 774 | 14.4 | 5% |
 | number / result | 18 | 0.65× | 29% | 835 | 9.8 | — |
 
 ## Topic cluster
 
 | topic | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| linkedin / ad / ads | 28 | 1.00× | 48% | 774 | 22.4 | 23% |
+| linkedin / ad / ads | 28 | 1.00× | 48% | 774 | 22.4 | 12% |
 | segment / following / reps | 8 | 0.76× | 38% | 1,003 | 13.4 | 20% |
-| ai / asking / claude | 14 | 0.64× | 25% | 1,312 | 12.2 | 7% |
+| ai / asking / claude | 14 | 0.64× | 25% | 1,312 | 12.2 | 0% |
 
 ## Length
 
 | length | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 1,000+ | 30 | 0.99× | 46% | 875 | 22.4 | 21% |
+| 1,000+ | 30 | 0.99× | 46% | 875 | 22.4 | 7% |
 | <100 chars | 9 | 0.76× | 38% | 1,123 | 13.5 | 10% |
 | 281-1,000 | 5 | 0.66× | 25% | 761 | 20.4 | 11% |
 | 100-280 | 6 | 0.36× | 20% | 698 | 9.9 | 0% |
@@ -67,14 +67,14 @@
 
 | hour_block | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 12-17 UTC | 38 | 0.92× | 38% | 811 | 18.6 | 15% |
+| 12-17 UTC | 38 | 0.92× | 38% | 811 | 18.6 | 5% |
 | 18-23 UTC | 12 | 0.89× | 45% | 936 | 19.9 | 12% |
 
 ## Weekday
 
 | weekday | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| Wed | 9 | 1.64× | 62% | 2,074 | 20.3 | 19% |
+| Wed | 9 | 1.64× | 62% | 2,074 | 20.3 | 7% |
 | Tue | 12 | 0.98× | 45% | 992 | 15.8 | 20% |
 | Mon | 10 | 0.97× | 40% | 617 | 25.4 | — |
 | Thu | 9 | 0.72× | 25% | 531 | 21.8 | 0% |
@@ -85,7 +85,7 @@
 
 | day_slot | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 1st post of day | 46 | 0.95× | 44% | 976 | 19.6 | 15% |
+| 1st post of day | 46 | 0.95× | 44% | 976 | 19.6 | 7% |
 | 2nd ⚠ few posts | 4 | 0.34× | 0% | 546 | 14.5 | — |
 
 X's published ranker shows a 2nd post by the same author to a viewer in the same session at ×0.625 and a 3rd at ×0.4375, so later same-day posts are expected to do worse.
