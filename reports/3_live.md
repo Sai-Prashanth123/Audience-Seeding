@@ -9,7 +9,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | ALL | quotes | 149 | 83% | 1.36× |
 | ALL | replies | 149 | 79% | 1.92× |
 | ALL | reposts | 149 | 81% | 2.04× |
-| ALL | views | 149 | 71% | 2.87× |
+| ALL | views | 149 | 71% | 2.86× |
 | ALL | xscore | 149 | 81% | 2.23× |
 | itsalexvacca | bookmarks | 36 | 72% | 4.20× |
 | itsalexvacca | likes | 36 | 75% | 3.21× |
