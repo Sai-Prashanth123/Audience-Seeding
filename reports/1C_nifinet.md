@@ -55,7 +55,7 @@
 | topic | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | outbound / signal based / based | 22 | 3.38× | 81% | 6,956 | 4.6 | 29% |
-| claude / claude code / code | 34 | 2.15× | 63% | 890 | 7.9 | 11% |
+| claude / claude code / code | 34 | 2.15× | 63% | 891 | 7.9 | 11% |
 | email / signals / list | 60 | 1.19× | 55% | 1,312 | 11.1 | 11% |
 | ai / building ai / agent | 35 | 1.05× | 50% | 922 | 7.9 | 0% |
 | chatgpt / elonmusk / intent | 32 | 0.58× | 32% | 174 | 5.7 | 25% |
@@ -111,5 +111,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 22 | 22 | ✓ |
 | likes | 216 | 216 | ✓ |
-| views | 48,907 | 48,907 | ✓ |
+| views | 48,929 | 48,929 | ✓ |
 

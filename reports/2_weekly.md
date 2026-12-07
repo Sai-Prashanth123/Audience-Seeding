@@ -7,9 +7,9 @@ Lists started 07 Nov 2026. Treatment clients get the daily Engage list; control 
 | | before | after | change |
 |---|---:|---:|---:|
 | treatment | 27% | 29% | +1.4% |
-| control | 46% | 27% | -20.0% |
+| control | 46% | 27% | -19.5% |
 
-**Effect: +21.3% points.** 3 vs 3 clients: direction, not proof.
+**Effect: +20.8% points.** 3 vs 3 clients: direction, not proof.
 
 ## Accounts that engaged back within 14 days of a reply
 
@@ -32,7 +32,7 @@ Lists started 07 Nov 2026. Treatment clients get the daily Engage list; control 
 | MichLieben | control | 09 Nov | 44 | 34% |
 | MichLieben | control | 16 Nov | 154 | 14% |
 | MichLieben | control | 23 Nov | 45 | 29% |
-| MichLieben | control | 30 Nov | 34 | 29% |
+| MichLieben | control | 30 Nov | 35 | 31% |
 | Vick_Mucunski | control | 05 Oct | 1 | 100% |
 | Vick_Mucunski | control | 12 Oct | 3 | 0% |
 | Vick_Mucunski | control | 19 Oct | 7 | 29% |
