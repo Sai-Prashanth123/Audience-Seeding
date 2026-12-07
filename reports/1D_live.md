@@ -6,7 +6,7 @@ Each pilot-client post was scored **within its first hours, before its outcome w
 |---|---:|---:|---:|
 | itsalexvacca | 52 | 0.45 | 93% of 15 |
 | kenny_gtm | 50 | 0.47 | 68% of 37 |
-| michlieben | 49 | 0.32 | 64% of 22 |
+| michlieben | 49 | 0.32 | 68% of 22 |
 | nifinet | 5 | 0.21 | 0% of 2 |
 | nikolak47 | 15 | 0.08 | 89% of 9 |
 | pierreherubel | 15 | 0.05 | 54% of 13 |
