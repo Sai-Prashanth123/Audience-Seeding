@@ -1,15 +1,15 @@
-# Phase 1 proof · 08 Dec 2026 11:33 UTC
+# Phase 1 proof · 08 Dec 2026 21:58 UTC
 
 ## Trust checks
 
 - ✅ **Our data matches xplatform post by post (same posts; likes/views within 5%)**: 2026-11, UTC days: itsalexvacca 119 posts, MichLieben 356 posts, nifinet 22 posts, VukConfidential 94 posts, nikolak47 142 posts, Vick_Mucunski 6 posts, Kenny_GTM 95 posts, thejcron 2 posts, pierreherubel 156 posts, nateandorsky 5 posts
 - ✅ **No client data leaks into what we measure**: hold-out map has no clients; 1C and tracking read the hold-out map
-- ✅ **Data is fresh (posts < 36h, daily steps < 36h, weekly < 8 days)**: newest post 0h old; engage 0h ago; content 0h ago; segments 57h ago; seeds 56h ago; backtest 56h ago; live 4h ago; memory 56h ago; forecast-train 56h ago; live-check 0h ago
+- ✅ **Data is fresh (posts < 36h, daily steps < 36h, weekly < 8 days)**: newest post 5h old; engage 10h ago; content 10h ago; segments 67h ago; seeds 67h ago; backtest 66h ago; live 0h ago; memory 66h ago; forecast-train 66h ago; live-check 0h ago
 - ⚠️ **Every claim rests on enough data (weak ones are flagged, not hidden)**: 1A  In-niche vs off-topic accuracy, vs the team's labels (n=1); 1A  Right niche (main or 2nd), vs the team's labels (n=1); 1A  AI reviewer agrees with the team (random audits + disagreements) (n=1); 1B Vick_Mucunski Seed map finds real engagers vs random accounts (lift) (n=14); 1B imrenat Seed map finds real engagers vs random accounts (lift) (n=1); 1B mailankhong Seed map finds real engagers vs random accounts (lift) (n=4); 1B nateandorsky Seed map finds real engagers vs random accounts (lift) (n=2)
 - ✅ **1D test uses only posts after the split date**: earliest test post 15 Oct 2026 (split 2026-10-15)
 - ⚠️ **AI reviewer stays in line with the team (>= 80% agreement)**: only 1 accounts reviewed by both so far; need 30 to judge
-- ✅ **Long-term memory is built and stable**: 17 weeks in memory (12 emerging, 3 fading, 31 habit, 7 forgotten, 9 new); no client's situation changed
-- ✅ **Forecasts are honest (80% ranges hold; frozen before results)**: 166 live posts forecast before their results; live 80% inside (95% range 77%-82%, n=1099)
+- ✅ **Long-term memory is built and stable**: 17 weeks in memory (31 habit, 3 fading, 12 emerging, 7 forgotten, 9 new); no client's situation changed
+- ✅ **Forecasts are honest (80% ranges hold; frozen before results)**: 173 live posts forecast before their results; live 80% inside (95% range 77%-82%, n=1099)
 
 ## Claims with 95% ranges
 
@@ -132,13 +132,13 @@
 | 3 |  | Live forecasts of reposts inside their 80% range | 82% | 75% – 87% | 157 | measured |
 | 3 |  | Live forecasts of views inside their 80% range | 73% | 65% – 79% | 157 | measured |
 | 3 |  | Live forecasts of xscore inside their 80% range | 82% | 75% – 87% | 157 | measured |
-| data | itsalexvacca | Share of replies + quotes X lets us collect | 55% | 53% – 58% | 1269 | measured |
-| data | MichLieben | Share of replies + quotes X lets us collect | 49% | 46% – 52% | 1147 | measured |
+| data | itsalexvacca | Share of replies + quotes X lets us collect | 54% | 51% – 57% | 1299 | measured |
+| data | MichLieben | Share of replies + quotes X lets us collect | 49% | 46% – 52% | 1157 | measured |
 | data | nifinet | Share of replies + quotes X lets us collect | 40% | 31% – 49% | 106 | measured |
-| data | VukConfidential | Share of replies + quotes X lets us collect | 55% | 49% – 61% | 252 | measured |
+| data | VukConfidential | Share of replies + quotes X lets us collect | 54% | 48% – 60% | 259 | measured |
 | data | nikolak47 | Share of replies + quotes X lets us collect | 65% | 62% – 69% | 782 | measured |
 | data | Vick_Mucunski | Share of replies + quotes X lets us collect | 48% | 33% – 65% | 33 | measured |
-| data | Kenny_GTM | Share of replies + quotes X lets us collect | 41% | 36% – 47% | 294 | measured |
+| data | Kenny_GTM | Share of replies + quotes X lets us collect | 40% | 35% – 46% | 303 | measured |
 | data | mailankhong | Share of replies + quotes X lets us collect | 12% | 5% – 26% | 41 | measured |
 | data | pierreherubel | Share of replies + quotes X lets us collect | 56% | 49% – 62% | 216 | measured |
 | data | nateandorsky | Share of replies + quotes X lets us collect | 75% | 30% – 95% | 4 | measured |

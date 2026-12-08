@@ -4,7 +4,7 @@ Each pilot-client post was scored **within its first hours, before its outcome w
 
 | client | posts | Spearman (expected vs actual, vs usual) | predicted above usual → was above usual |
 |---|---:|---:|---:|
-| itsalexvacca | 52 | 0.45 | 93% of 15 |
+| itsalexvacca | 52 | 0.46 | 93% of 15 |
 | kenny_gtm | 51 | 0.47 | 68% of 38 |
 | michlieben | 50 | 0.32 | 65% of 23 |
 | nifinet | 5 | 0.21 | 0% of 2 |
