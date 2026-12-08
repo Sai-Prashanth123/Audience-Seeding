@@ -35,19 +35,19 @@
 | short + media | 33 | 1.07× | 50% | 95 | 21.1 | 9% |
 | long-form post | 51 | 1.00× | 48% | 769 | 12.6 | 13% |
 | short text | 31 | 0.66× | 33% | 52 | 7.8 | — |
-| quote post | 124 | 0.43× | 25% | 216 | 5.2 | 7% |
+| quote post | 124 | 0.43× | 25% | 218 | 5.2 | 7% |
 
 ## Opening line (hook)
 
 | hook | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | announcement ⚠ few posts | 1 | 6.11× | 100% | 8,037 | 14.5 | 13% |
-| giveaway / comment-to-get | 10 | 3.36× | 67% | 2,544 | 10.6 | 2% |
+| giveaway / comment-to-get | 10 | 3.36× | 67% | 2,546 | 10.6 | 2% |
 | how-to / list | 5 | 2.07× | 50% | 146 | 10.3 | — |
 | question | 6 | 1.00× | 0% | 88 | 21.3 | — |
 | statement | 215 | 0.98× | 47% | 386 | 7.2 | 16% |
 | story | 14 | 0.91× | 46% | 520 | 8.2 | 0% |
-| number / result | 32 | 0.89× | 43% | 180 | 12.9 | 25% |
+| number / result | 32 | 0.89× | 43% | 182 | 12.9 | 25% |
 | contrarian | 9 | 0.52× | 0% | 199 | 11.8 | — |
 
 ## Topic cluster
@@ -55,13 +55,13 @@
 | topic | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | outbound / signal based / based | 22 | 3.38× | 81% | 6,956 | 4.6 | 29% |
-| claude / claude code / code | 34 | 2.15× | 63% | 891 | 7.9 | 11% |
+| claude / claude code / code | 34 | 2.15× | 63% | 892 | 7.9 | 11% |
 | email / signals / list | 60 | 1.19× | 55% | 1,312 | 11.1 | 11% |
 | ai / building ai / agent | 35 | 1.05× | 50% | 922 | 7.9 | 0% |
 | chatgpt / elonmusk / intent | 32 | 0.58× | 32% | 174 | 5.7 | 25% |
-| agency / price / le | 47 | 0.54× | 32% | 174 | 10.0 | — |
-| said / screen / great | 46 | 0.41× | 25% | 114 | 8.1 | 13% |
-| german / line wrong / inside days | 16 | 0.10× | 0% | 121 | 2.9 | — |
+| agency / price / le | 47 | 0.54× | 32% | 175 | 10.0 | — |
+| said / screen / great | 46 | 0.41× | 25% | 117 | 8.1 | 13% |
+| german / line wrong / listed | 16 | 0.10× | 0% | 123 | 2.8 | — |
 
 ## Length
 
@@ -70,7 +70,7 @@
 | 281-1,000 | 44 | 1.70× | 63% | 726 | 11.3 | 6% |
 | <100 chars | 117 | 1.00× | 43% | 235 | 5.3 | 17% |
 | 1,000+ | 60 | 0.99× | 49% | 1,410 | 10.4 | 19% |
-| 100-280 | 71 | 0.47× | 33% | 173 | 8.0 | 17% |
+| 100-280 | 71 | 0.47× | 33% | 174 | 8.0 | 17% |
 
 ## Posting time
 
@@ -111,5 +111,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 22 | 22 | ✓ |
 | likes | 216 | 216 | ✓ |
-| views | 48,929 | 48,929 | ✓ |
+| views | 49,005 | 49,005 | ✓ |
 

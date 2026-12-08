@@ -1,14 +1,14 @@
-# Phase 1 proof · 08 Dec 2026 07:41 UTC
+# Phase 1 proof · 08 Dec 2026 11:33 UTC
 
 ## Trust checks
 
 - ✅ **Our data matches xplatform post by post (same posts; likes/views within 5%)**: 2026-11, UTC days: itsalexvacca 119 posts, MichLieben 356 posts, nifinet 22 posts, VukConfidential 94 posts, nikolak47 142 posts, Vick_Mucunski 6 posts, Kenny_GTM 95 posts, thejcron 2 posts, pierreherubel 156 posts, nateandorsky 5 posts
 - ✅ **No client data leaks into what we measure**: hold-out map has no clients; 1C and tracking read the hold-out map
-- ✅ **Data is fresh (posts < 36h, daily steps < 36h, weekly < 8 days)**: newest post 2h old; engage 23h ago; content 23h ago; segments 53h ago; seeds 52h ago; backtest 52h ago; live 0h ago; memory 52h ago; forecast-train 52h ago; live-check 0h ago
+- ✅ **Data is fresh (posts < 36h, daily steps < 36h, weekly < 8 days)**: newest post 0h old; engage 0h ago; content 0h ago; segments 57h ago; seeds 56h ago; backtest 56h ago; live 4h ago; memory 56h ago; forecast-train 56h ago; live-check 0h ago
 - ⚠️ **Every claim rests on enough data (weak ones are flagged, not hidden)**: 1A  In-niche vs off-topic accuracy, vs the team's labels (n=1); 1A  Right niche (main or 2nd), vs the team's labels (n=1); 1A  AI reviewer agrees with the team (random audits + disagreements) (n=1); 1B Vick_Mucunski Seed map finds real engagers vs random accounts (lift) (n=14); 1B imrenat Seed map finds real engagers vs random accounts (lift) (n=1); 1B mailankhong Seed map finds real engagers vs random accounts (lift) (n=4); 1B nateandorsky Seed map finds real engagers vs random accounts (lift) (n=2)
 - ✅ **1D test uses only posts after the split date**: earliest test post 15 Oct 2026 (split 2026-10-15)
 - ⚠️ **AI reviewer stays in line with the team (>= 80% agreement)**: only 1 accounts reviewed by both so far; need 30 to judge
-- ✅ **Long-term memory is built and stable**: 17 weeks in memory (3 fading, 12 emerging, 31 habit, 7 forgotten, 9 new); no client's situation changed
+- ✅ **Long-term memory is built and stable**: 17 weeks in memory (12 emerging, 3 fading, 31 habit, 7 forgotten, 9 new); no client's situation changed
 - ✅ **Forecasts are honest (80% ranges hold; frozen before results)**: 166 live posts forecast before their results; live 80% inside (95% range 77%-82%, n=1099)
 
 ## Claims with 95% ranges
@@ -46,18 +46,21 @@
 | 1B | pierreherubel | Seed map finds real engagers vs random accounts (lift) | 2.88x | 1.44x – 4.59x | 105 | proven |
 | 1B | pierreherubel | Share of real engagers in the seed map (baseline niche share) | 11% | 7% – 19% | 105 | measured |
 | 1C | Kenny_GTM | format = quote post: vs own usual level | 0.56x | 0.32x – 0.90x | 45 | proven worse |
+| 1C | Kenny_GTM | topic = gtm / build gtm / complete: vs own usual level | 1.61x | 1.22x – 3.60x | 24 | proven better |
 | 1C | MichLieben | format = thread: vs own usual level | 1.80x | 1.41x – 2.04x | 38 | proven better |
 | 1C | MichLieben | hook = giveaway / comment-to-get: vs own usual level | 5.23x | 1.40x – 37.22x | 39 | proven better |
+| 1C | MichLieben | topic = list / claude / data: vs own usual level | 1.53x | 1.01x – 1.92x | 91 | proven better |
+| 1C | MichLieben | topic = outbound / ai / agent: vs own usual level | 0.53x | 0.38x – 0.89x | 30 | proven worse |
 | 1C | MichLieben | length = 1,000+: vs own usual level | 1.53x | 1.18x – 1.84x | 131 | proven better |
 | 1C | MichLieben | length = 100-280: vs own usual level | 0.71x | 0.46x – 0.88x | 80 | proven worse |
 | 1C | MichLieben | hour_block = 18-23 UTC: vs own usual level | 0.84x | 0.68x – 1.00x | 180 | proven worse |
 | 1C | MichLieben | weekday = Sun: vs own usual level | 1.44x | 1.01x – 1.92x | 29 | proven better |
-| 1C | MichLieben | day_slot = 1st post of day: vs own usual level | 1.34x | 1.07x – 1.52x | 223 | proven better |
+| 1C | MichLieben | day_slot = 1st post of day: vs own usual level | 1.33x | 1.06x – 1.50x | 224 | proven better |
 | 1C | MichLieben | day_slot = 3rd+: vs own usual level | 0.67x | 0.46x – 0.88x | 98 | proven worse |
 | 1C | Tycho_luijten | hook = statement: vs own usual level | 0.86x | 0.60x – 1.00x | 48 | proven worse |
 | 1C | Tycho_luijten | hour_block = 18-23 UTC: vs own usual level | 0.81x | 0.64x – 1.00x | 28 | proven worse |
 | 1C | VukConfidential | weekday = Mon: vs own usual level | 1.83x | 1.02x – 2.34x | 21 | proven better |
-| 1C | itsalexvacca | hook = giveaway / comment-to-get: vs own usual level | 8.58x | 2.24x – 19.69x | 37 | proven better |
+| 1C | itsalexvacca | hook = giveaway / comment-to-get: vs own usual level | 8.58x | 2.26x – 19.69x | 37 | proven better |
 | 1C | itsalexvacca | hook = number / result: vs own usual level | 0.69x | 0.52x – 0.91x | 77 | proven worse |
 | 1C | itsalexvacca | topic = ai / services / software: vs own usual level | 1.42x | 1.07x – 2.30x | 54 | proven better |
 | 1C | itsalexvacca | length = 1,000+: vs own usual level | 1.33x | 1.07x – 1.66x | 134 | proven better |
@@ -129,13 +132,13 @@
 | 3 |  | Live forecasts of reposts inside their 80% range | 82% | 75% – 87% | 157 | measured |
 | 3 |  | Live forecasts of views inside their 80% range | 73% | 65% – 79% | 157 | measured |
 | 3 |  | Live forecasts of xscore inside their 80% range | 82% | 75% – 87% | 157 | measured |
-| data | itsalexvacca | Share of replies + quotes X lets us collect | 55% | 52% – 58% | 1265 | measured |
+| data | itsalexvacca | Share of replies + quotes X lets us collect | 55% | 53% – 58% | 1269 | measured |
 | data | MichLieben | Share of replies + quotes X lets us collect | 49% | 46% – 52% | 1147 | measured |
 | data | nifinet | Share of replies + quotes X lets us collect | 40% | 31% – 49% | 106 | measured |
-| data | VukConfidential | Share of replies + quotes X lets us collect | 54% | 48% – 60% | 252 | measured |
+| data | VukConfidential | Share of replies + quotes X lets us collect | 55% | 49% – 61% | 252 | measured |
 | data | nikolak47 | Share of replies + quotes X lets us collect | 65% | 62% – 69% | 782 | measured |
 | data | Vick_Mucunski | Share of replies + quotes X lets us collect | 48% | 33% – 65% | 33 | measured |
-| data | Kenny_GTM | Share of replies + quotes X lets us collect | 42% | 36% – 48% | 292 | measured |
+| data | Kenny_GTM | Share of replies + quotes X lets us collect | 41% | 36% – 47% | 294 | measured |
 | data | mailankhong | Share of replies + quotes X lets us collect | 12% | 5% – 26% | 41 | measured |
 | data | pierreherubel | Share of replies + quotes X lets us collect | 56% | 49% – 62% | 216 | measured |
 | data | nateandorsky | Share of replies + quotes X lets us collect | 75% | 30% – 95% | 4 | measured |

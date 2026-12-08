@@ -4,26 +4,26 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 
 | client | action | posts | inside the 80% range | typical miss |
 |---|---|---:|---:|---:|
-| ALL | bookmarks | 157 | 77% | 2.74× |
+| ALL | bookmarks | 157 | 77% | 2.73× |
 | ALL | likes | 157 | 80% | 2.26× |
 | ALL | quotes | 157 | 84% | 1.36× |
 | ALL | replies | 157 | 80% | 1.91× |
-| ALL | reposts | 157 | 82% | 2.03× |
+| ALL | reposts | 157 | 82% | 2.02× |
 | ALL | views | 157 | 73% | 2.82× |
 | ALL | xscore | 157 | 82% | 2.19× |
-| itsalexvacca | bookmarks | 38 | 71% | 4.28× |
+| itsalexvacca | bookmarks | 38 | 71% | 4.27× |
 | itsalexvacca | likes | 38 | 76% | 3.18× |
 | itsalexvacca | quotes | 38 | 71% | 1.64× |
 | itsalexvacca | replies | 38 | 76% | 2.18× |
-| itsalexvacca | reposts | 38 | 71% | 2.75× |
+| itsalexvacca | reposts | 38 | 71% | 2.70× |
 | itsalexvacca | views | 38 | 66% | 3.92× |
 | itsalexvacca | xscore | 38 | 79% | 2.67× |
 | kenny_gtm | bookmarks | 40 | 80% | 2.70× |
-| kenny_gtm | likes | 40 | 80% | 2.09× |
+| kenny_gtm | likes | 40 | 80% | 2.10× |
 | kenny_gtm | quotes | 40 | 92% | 1.27× |
 | kenny_gtm | replies | 40 | 80% | 1.84× |
-| kenny_gtm | reposts | 40 | 85% | 2.05× |
-| kenny_gtm | views | 40 | 75% | 2.88× |
+| kenny_gtm | reposts | 40 | 85% | 2.04× |
+| kenny_gtm | views | 40 | 75% | 2.87× |
 | kenny_gtm | xscore | 40 | 82% | 2.12× |
 | michlieben | bookmarks | 37 | 81% | 2.37× |
 | michlieben | likes | 37 | 81% | 2.15× |
@@ -37,7 +37,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | nifinet | quotes | 3 | 100% | 1.00× |
 | nifinet | replies | 3 | 100% | 1.19× |
 | nifinet | reposts | 3 | 100% | 1.19× |
-| nifinet | views | 3 | 100% | 2.18× |
+| nifinet | views | 3 | 100% | 2.15× |
 | nifinet | xscore | 3 | 67% | 2.53× |
 | nikolak47 | bookmarks | 2 | 100% | 1.70× |
 | nikolak47 | likes | 2 | 100% | 1.32× |
