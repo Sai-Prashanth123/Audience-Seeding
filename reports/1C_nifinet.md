@@ -55,13 +55,13 @@
 | topic | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | outbound / signal based / based | 22 | 3.38× | 81% | 6,956 | 4.6 | 29% |
-| claude / claude code / code | 34 | 2.15× | 63% | 892 | 7.9 | 11% |
+| claude / claude code / code | 34 | 2.15× | 63% | 894 | 7.9 | 11% |
 | email / signals / list | 60 | 1.19× | 55% | 1,312 | 11.1 | 11% |
 | ai / building ai / agent | 35 | 1.05× | 50% | 922 | 7.9 | 0% |
 | chatgpt / elonmusk / intent | 32 | 0.58× | 32% | 174 | 5.7 | 25% |
-| agency / price / le | 47 | 0.54× | 32% | 175 | 10.0 | — |
-| said / screen / great | 46 | 0.41× | 25% | 117 | 8.1 | 13% |
-| german / line wrong / listed | 16 | 0.10× | 0% | 123 | 2.8 | — |
+| agency / price / le | 47 | 0.54× | 32% | 177 | 10.0 | — |
+| said / screen / great | 46 | 0.41× | 25% | 118 | 8.1 | 13% |
+| german / line wrong / inside days | 16 | 0.10× | 0% | 124 | 2.8 | — |
 
 ## Length
 
@@ -78,7 +78,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 12-17 UTC | 111 | 1.41× | 53% | 557 | 9.8 | 8% |
 | 18-23 UTC | 95 | 1.13× | 52% | 1,261 | 7.8 | 17% |
-| 06-11 UTC | 69 | 0.45× | 28% | 134 | 8.9 | 25% |
+| 06-11 UTC | 69 | 0.45× | 28% | 135 | 8.9 | 25% |
 | 00-05 UTC | 17 | 0.00× | 8% | 118 | 0.0 | — |
 
 ## Weekday
@@ -111,5 +111,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 22 | 22 | ✓ |
 | likes | 216 | 216 | ✓ |
-| views | 49,005 | 49,005 | ✓ |
+| views | 49,037 | 49,037 | ✓ |
 

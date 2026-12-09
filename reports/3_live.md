@@ -4,15 +4,15 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 
 | client | action | posts | inside the 80% range | typical miss |
 |---|---|---:|---:|---:|
-| ALL | bookmarks | 157 | 77% | 2.73× |
-| ALL | likes | 157 | 80% | 2.25× |
-| ALL | quotes | 157 | 84% | 1.36× |
-| ALL | replies | 157 | 80% | 1.91× |
-| ALL | reposts | 157 | 82% | 2.02× |
-| ALL | views | 157 | 73% | 2.81× |
-| ALL | xscore | 157 | 82% | 2.19× |
+| ALL | bookmarks | 158 | 77% | 2.72× |
+| ALL | likes | 158 | 80% | 2.24× |
+| ALL | quotes | 158 | 84% | 1.37× |
+| ALL | replies | 158 | 80% | 1.90× |
+| ALL | reposts | 158 | 82% | 2.02× |
+| ALL | views | 158 | 73% | 2.79× |
+| ALL | xscore | 158 | 82% | 2.18× |
 | itsalexvacca | bookmarks | 38 | 71% | 4.26× |
-| itsalexvacca | likes | 38 | 76% | 3.16× |
+| itsalexvacca | likes | 38 | 76% | 3.15× |
 | itsalexvacca | quotes | 38 | 71% | 1.64× |
 | itsalexvacca | replies | 38 | 76% | 2.18× |
 | itsalexvacca | reposts | 38 | 71% | 2.70× |
@@ -25,13 +25,13 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | kenny_gtm | reposts | 40 | 85% | 2.04× |
 | kenny_gtm | views | 40 | 75% | 2.86× |
 | kenny_gtm | xscore | 40 | 82% | 2.12× |
-| michlieben | bookmarks | 37 | 81% | 2.36× |
-| michlieben | likes | 37 | 81% | 2.14× |
-| michlieben | quotes | 37 | 89% | 1.28× |
-| michlieben | replies | 37 | 78% | 1.83× |
-| michlieben | reposts | 37 | 84% | 1.94× |
-| michlieben | views | 37 | 81% | 2.27× |
-| michlieben | xscore | 37 | 89% | 1.93× |
+| michlieben | bookmarks | 38 | 82% | 2.33× |
+| michlieben | likes | 38 | 82% | 2.11× |
+| michlieben | quotes | 38 | 87% | 1.31× |
+| michlieben | replies | 38 | 79% | 1.81× |
+| michlieben | reposts | 38 | 84% | 1.93× |
+| michlieben | views | 38 | 82% | 2.24× |
+| michlieben | xscore | 38 | 89% | 1.90× |
 | nifinet | bookmarks | 3 | 100% | 1.34× |
 | nifinet | likes | 3 | 100% | 1.99× |
 | nifinet | quotes | 3 | 100% | 1.00× |
@@ -72,5 +72,5 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | vukconfidential | quotes | 27 | 78% | 1.33× |
 | vukconfidential | replies | 27 | 78% | 1.90× |
 | vukconfidential | reposts | 27 | 93% | 1.54× |
-| vukconfidential | views | 27 | 81% | 2.10× |
+| vukconfidential | views | 27 | 81% | 2.09× |
 | vukconfidential | xscore | 27 | 85% | 1.91× |

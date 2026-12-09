@@ -6,13 +6,13 @@
 
 ## Headline
 
-- Median views per post: **1,266**
+- Median views per post: **1,268**
 - Median X-weighted score per 1k views: **17.0**
 - Average niche share of engagers (posts with ≥3 captured): **27%**
 
 ## Best posts (vs own baseline)
 
-- **13.9×** · 100,452 views · article, statement · [How to Become a GTM Engineer: The Complete Guide](https://x.com/Kenny_GTM/status/2122396018008609118)
+- **13.9×** · 100,580 views · article, statement · [How to Become a GTM Engineer: The Complete Guide](https://x.com/Kenny_GTM/status/2122396018008609118)
 - **7.3×** · 2,558 views · quote post, statement · [If you're doing GTM, you might want to save this...  (these are the insights we gathered from building GTM systems for 275+ companies)  ICP ](https://x.com/Kenny_GTM/status/2097036167128764813)
 - **6.6×** · 2,862 views · long-form post, contrarian · [Stop calling outbound your GTM.  Outbound is 1 of the 5 systems behind your pipeline, and you need all 5 running. Here they are:  1/ AI sear](https://x.com/Kenny_GTM/status/2118445946413662223)
 - **5.5×** · 14,700 views · thread, number / result · [GTM back in the day (2023):  • Spray and pray • Export the same Apollo list • Pay a VA to research leads • "Hey {first name}, saw you went t](https://x.com/Kenny_GTM/status/2118685602648596897)
@@ -33,8 +33,8 @@
 | thread | 5 | 1.95× | 100% | 1,952 | 10.3 | 75% |
 | article | 37 | 1.48× | 72% | 3,213 | 9.5 | 22% |
 | short + media ⚠ few posts | 1 | 1.35× | 100% | 2,835 | 14.1 | — |
-| long-form post | 30 | 1.06× | 65% | 612 | 29.6 | 16% |
-| quote post | 45 | 0.56× | 27% | 785 | 19.0 | 35% |
+| long-form post | 30 | 1.06× | 65% | 616 | 29.6 | 16% |
+| quote post | 45 | 0.56× | 27% | 789 | 18.9 | 35% |
 
 ## Opening line (hook)
 
@@ -42,8 +42,8 @@
 |---|---:|---:|---:|---:|---:|---:|
 | story ⚠ few posts | 2 | 2.16× | 100% | 466 | 62.5 | — |
 | contrarian ⚠ few posts | 4 | 1.26× | 50% | 1,082 | 33.1 | 30% |
-| statement | 72 | 1.15× | 60% | 2,212 | 13.3 | 26% |
-| number / result | 29 | 0.91× | 46% | 638 | 23.5 | 32% |
+| statement | 72 | 1.18× | 60% | 2,218 | 13.3 | 26% |
+| number / result | 29 | 0.91× | 46% | 647 | 23.5 | 32% |
 | giveaway / comment-to-get | 5 | 0.64× | 40% | 1,059 | 26.5 | 17% |
 | how-to / list | 6 | 0.63× | 17% | 879 | 23.1 | — |
 
@@ -51,50 +51,50 @@
 
 | topic | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| cleans / crm cleans / clay ⚠ few posts | 2 | 1.85× | 100% | 2,628 | 14.8 | — |
-| gtm / build gtm / complete | 24 | 1.61× | 83% | 2,483 | 13.7 | 31% |
-| b2b / free / signal | 39 | 0.90× | 47% | 1,033 | 15.9 | 31% |
-| claude / marketer / runs claude | 7 | 0.80× | 43% | 2,137 | 13.4 | 33% |
-| cold email / cold / email | 17 | 0.80× | 36% | 1,549 | 11.5 | 25% |
+| crm cleans / cleans / clay ⚠ few posts | 2 | 1.85× | 100% | 2,632 | 14.8 | — |
+| gtm / build gtm / complete | 24 | 1.61× | 83% | 2,485 | 13.6 | 31% |
+| b2b / free / signal | 39 | 0.90× | 47% | 1,033 | 15.8 | 31% |
+| claude / marketer / runs claude | 7 | 0.80× | 43% | 2,149 | 13.3 | 33% |
+| cold email / cold / email | 17 | 0.80× | 36% | 1,549 | 11.3 | 25% |
 | agent / claude / file | 22 | 0.76× | 48% | 502 | 27.4 | 0% |
-| linkedin / likes / post | 7 | 0.64× | 43% | 1,062 | 8.5 | — |
+| linkedin / likes / post | 7 | 0.64× | 43% | 1,062 | 8.4 | — |
 
 ## Length
 
 | length | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| <100 chars | 51 | 1.15× | 58% | 2,486 | 10.7 | 22% |
-| 100-280 | 8 | 1.04× | 62% | 1,158 | 15.4 | 38% |
-| 1,000+ | 44 | 0.96× | 50% | 636 | 28.1 | 24% |
-| 281-1,000 | 15 | 0.94× | 46% | 1,039 | 17.0 | 42% |
+| <100 chars | 51 | 1.18× | 58% | 2,588 | 10.7 | 22% |
+| 100-280 | 8 | 1.04× | 62% | 1,164 | 15.4 | 38% |
+| 1,000+ | 44 | 0.96× | 50% | 640 | 28.1 | 24% |
+| 281-1,000 | 15 | 0.93× | 46% | 1,044 | 17.0 | 42% |
 
 ## Posting time
 
 | hour_block | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 12-17 UTC | 73 | 1.06× | 59% | 1,433 | 14.7 | 26% |
+| 12-17 UTC | 73 | 1.09× | 59% | 1,435 | 14.6 | 26% |
 | 06-11 UTC | 13 | 1.04× | 62% | 1,257 | 23.7 | 37% |
-| 18-23 UTC | 32 | 0.85× | 41% | 1,168 | 16.9 | 18% |
+| 18-23 UTC | 32 | 0.85× | 41% | 1,170 | 16.9 | 18% |
 
 ## Weekday
 
 | weekday | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | Sun ⚠ few posts | 3 | 1.35× | 67% | 2,835 | 13.8 | 33% |
-| Mon | 23 | 1.25× | 55% | 2,104 | 23.5 | 30% |
+| Mon | 23 | 1.25× | 55% | 2,108 | 23.5 | 30% |
 | Thu | 22 | 1.22× | 67% | 1,780 | 15.5 | 16% |
-| Fri | 17 | 1.13× | 62% | 1,016 | 11.7 | 38% |
-| Sat ⚠ few posts | 3 | 1.12× | 67% | 3,306 | 15.9 | — |
+| Fri | 17 | 1.20× | 62% | 1,016 | 11.7 | 38% |
+| Sat ⚠ few posts | 3 | 1.12× | 67% | 3,349 | 15.7 | — |
 | Wed | 26 | 1.04× | 56% | 952 | 18.2 | 23% |
-| Tue | 24 | 0.62× | 30% | 924 | 17.5 | 29% |
+| Tue | 24 | 0.62× | 30% | 926 | 17.5 | 29% |
 
 ## Same-day position
 
 | day_slot | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 1st post of day | 80 | 1.05× | 59% | 1,036 | 17.1 | 25% |
-| 3rd+ | 13 | 0.90× | 38% | 1,438 | 11.5 | 42% |
-| 2nd | 25 | 0.81× | 48% | 2,137 | 17.2 | 23% |
+| 1st post of day | 80 | 1.06× | 59% | 1,038 | 17.1 | 25% |
+| 3rd+ | 13 | 0.90× | 38% | 1,443 | 11.5 | 42% |
+| 2nd | 25 | 0.81× | 48% | 2,149 | 17.2 | 23% |
 
 X's published ranker shows a 2nd post by the same author to a viewer in the same session at ×0.625 and a 3rd at ×0.4375, so later same-day posts are expected to do worse.
 
@@ -106,5 +106,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 95 | 95 | ✓ |
 | likes | 1,879 | 1,879 | ✓ |
-| views | 292,902 | 292,902 | ✓ |
+| views | 293,297 | 293,297 | ✓ |
 
