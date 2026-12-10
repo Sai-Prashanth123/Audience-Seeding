@@ -42,7 +42,7 @@
 | hook | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | announcement ⚠ few posts | 1 | 6.11× | 100% | 8,037 | 14.5 | 13% |
-| giveaway / comment-to-get | 10 | 3.36× | 67% | 2,546 | 10.6 | 2% |
+| giveaway / comment-to-get | 10 | 3.36× | 67% | 2,548 | 10.6 | 2% |
 | how-to / list | 5 | 2.07× | 50% | 146 | 10.3 | — |
 | question | 6 | 1.00× | 0% | 88 | 21.3 | — |
 | statement | 215 | 0.98× | 47% | 386 | 7.2 | 16% |
@@ -60,8 +60,8 @@
 | ai / building ai / agent | 35 | 1.05× | 50% | 922 | 7.9 | 0% |
 | chatgpt / elonmusk / intent | 32 | 0.58× | 32% | 174 | 5.7 | 25% |
 | agency / price / le | 47 | 0.54× | 32% | 177 | 10.0 | — |
-| said / screen / great | 46 | 0.41× | 25% | 118 | 8.1 | 13% |
-| german / line wrong / inside days | 16 | 0.10× | 0% | 124 | 2.8 | — |
+| said / screen / great | 46 | 0.41× | 25% | 119 | 8.1 | 13% |
+| german / line wrong / inside days | 16 | 0.10× | 0% | 125 | 2.8 | — |
 
 ## Length
 
@@ -78,7 +78,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 12-17 UTC | 111 | 1.41× | 53% | 557 | 9.8 | 8% |
 | 18-23 UTC | 95 | 1.13× | 52% | 1,261 | 7.8 | 17% |
-| 06-11 UTC | 69 | 0.45× | 28% | 135 | 8.9 | 25% |
+| 06-11 UTC | 69 | 0.45× | 28% | 137 | 8.9 | 25% |
 | 00-05 UTC | 17 | 0.00× | 8% | 118 | 0.0 | — |
 
 ## Weekday
@@ -111,5 +111,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 22 | 22 | ✓ |
 | likes | 216 | 216 | ✓ |
-| views | 49,037 | 49,037 | ✓ |
+| views | 49,061 | 49,061 | ✓ |
 
