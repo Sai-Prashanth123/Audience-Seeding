@@ -60,15 +60,15 @@
 | ai / building ai / agent | 35 | 1.05× | 50% | 922 | 7.9 | 0% |
 | chatgpt / elonmusk / intent | 32 | 0.58× | 32% | 174 | 5.7 | 25% |
 | agency / price / le | 47 | 0.54× | 32% | 177 | 10.0 | — |
-| said / screen / great | 46 | 0.41× | 25% | 119 | 8.1 | 13% |
-| german / line wrong / inside days | 16 | 0.10× | 0% | 125 | 2.8 | — |
+| said / screen / great | 46 | 0.41× | 25% | 120 | 8.1 | 13% |
+| german / line wrong / listed | 16 | 0.10× | 0% | 126 | 2.8 | — |
 
 ## Length
 
 | length | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | 281-1,000 | 44 | 1.70× | 63% | 726 | 11.3 | 6% |
-| <100 chars | 117 | 1.00× | 43% | 235 | 5.3 | 17% |
+| <100 chars | 117 | 1.00× | 43% | 237 | 5.3 | 17% |
 | 1,000+ | 60 | 0.99× | 49% | 1,410 | 10.4 | 19% |
 | 100-280 | 71 | 0.47× | 33% | 174 | 8.0 | 17% |
 
@@ -110,6 +110,6 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 | measure | xplatform (raw posts) | this store | match |
 |---|---:|---:|---|
 | posts (excl. retweets) | 22 | 22 | ✓ |
-| likes | 216 | 216 | ✓ |
-| views | 49,061 | 49,061 | ✓ |
+| likes | 215 | 215 | ✓ |
+| views | 49,071 | 49,071 | ✓ |
 
