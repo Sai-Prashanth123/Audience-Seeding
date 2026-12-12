@@ -22,7 +22,7 @@
 
 - **0.1×** · 51 views · long-form post, statement · [Discounts have a role in retention but not for the reason you think. When an account is on the fence about churning, the reason is rarely th](https://x.com/Vick_Mucunski/status/2071987401736826922)
 - **0.1×** · 100 views · long-form post, how-to / list · [How to reverse a revenue leak in your SaaS:  I took over retention at @heyreach_io earlier this year with 9% churn on the door. About ninety](https://x.com/Vick_Mucunski/status/2073071175484498325)
-- **0.2×** · 60 views · quote post, story · [I'm definitely excited for it - go on and make sure you're there guys!](https://x.com/Vick_Mucunski/status/2125630061571424601)
+- **0.2×** · 61 views · quote post, story · [I'm definitely excited for it - go on and make sure you're there guys!](https://x.com/Vick_Mucunski/status/2125630061571424601)
 - **0.2×** · 144 views · long-form post, number / result · [Warren Buffett wrote a 1-line test for moats back in 2007, and distribution fails it.  In June, @lennysan posted "distribution is the new mo](https://x.com/Vick_Mucunski/status/2114787722892357916)
 - **0.2×** · 121 views · long-form post, number / result · [A couple of years back, CrowdStrike pushed an update that took 8.5M machines down. Worst outage in IT history. The first thing I wondered wa](https://x.com/Vick_Mucunski/status/2083198516076454061)
 
@@ -106,5 +106,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 6 | 6 | ✓ |
 | likes | 16 | 16 | ✓ |
-| views | 268 | 268 | ✓ |
+| views | 269 | 269 | ✓ |
 

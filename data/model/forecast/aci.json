@@ -1,108 +1,108 @@
 {
  "bookmarks": {
-  "alpha": 0.118,
-  "judged": 184,
-  "inside": 0.7717391304347826
+  "alpha": 0.114,
+  "judged": 188,
+  "inside": 0.7712765957446809
  },
  "likes": {
-  "alpha": 0.236,
-  "judged": 184,
-  "inside": 0.8097826086956522
+  "alpha": 0.252,
+  "judged": 188,
+  "inside": 0.8138297872340425
  },
  "quotes": {
-  "alpha": 0.296,
-  "judged": 184,
-  "inside": 0.8260869565217391
+  "alpha": 0.312,
+  "judged": 188,
+  "inside": 0.8297872340425532
  },
  "replies": {
-  "alpha": 0.276,
-  "judged": 184,
-  "inside": 0.8206521739130435
+  "alpha": 0.272,
+  "judged": 188,
+  "inside": 0.8191489361702128
  },
  "reposts": {
-  "alpha": 0.336,
-  "judged": 184,
-  "inside": 0.8369565217391305
+  "alpha": 0.352,
+  "judged": 188,
+  "inside": 0.8404255319148937
  },
  "views": {
-  "alpha": 0.078,
-  "judged": 184,
-  "inside": 0.7663043478260869
+  "alpha": 0.054,
+  "judged": 188,
+  "inside": 0.7606382978723404
  },
  "xscore": {
-  "alpha": 0.336,
-  "judged": 184,
-  "inside": 0.8369565217391305
+  "alpha": 0.292,
+  "judged": 188,
+  "inside": 0.824468085106383
  },
  "itsalexvacca|bookmarks": {
-  "alpha": 0.018,
-  "judged": 46,
-  "inside": 0.6956521739130435
+  "alpha": 0.026,
+  "judged": 47,
+  "inside": 0.7021276595744681
  },
  "itsalexvacca|likes": {
-  "alpha": 0.128,
-  "judged": 46,
-  "inside": 0.7608695652173914
+  "alpha": 0.136,
+  "judged": 47,
+  "inside": 0.7659574468085106
  },
  "itsalexvacca|quotes": {
-  "alpha": 0.088,
-  "judged": 46,
-  "inside": 0.7391304347826086
+  "alpha": 0.096,
+  "judged": 47,
+  "inside": 0.7446808510638298
  },
  "itsalexvacca|replies": {
-  "alpha": 0.208,
-  "judged": 46,
-  "inside": 0.8043478260869565
+  "alpha": 0.216,
+  "judged": 47,
+  "inside": 0.8085106382978723
  },
  "itsalexvacca|reposts": {
-  "alpha": 0.128,
-  "judged": 46,
-  "inside": 0.7608695652173914
+  "alpha": 0.136,
+  "judged": 47,
+  "inside": 0.7659574468085106
  },
  "itsalexvacca|views": {
-  "alpha": 0.128,
-  "judged": 46,
-  "inside": 0.7608695652173914
+  "alpha": 0.136,
+  "judged": 47,
+  "inside": 0.7659574468085106
  },
  "itsalexvacca|xscore": {
-  "alpha": 0.168,
-  "judged": 46,
-  "inside": 0.782608695652174
+  "alpha": 0.136,
+  "judged": 47,
+  "inside": 0.7659574468085106
  },
  "kenny_gtm|bookmarks": {
-  "alpha": 0.256,
-  "judged": 47,
-  "inside": 0.8297872340425532
+  "alpha": 0.264,
+  "judged": 48,
+  "inside": 0.8333333333333334
  },
  "kenny_gtm|likes": {
-  "alpha": 0.256,
-  "judged": 47,
-  "inside": 0.8297872340425532
+  "alpha": 0.264,
+  "judged": 48,
+  "inside": 0.8333333333333334
  },
  "kenny_gtm|quotes": {
-  "alpha": 0.416,
-  "judged": 47,
-  "inside": 0.9148936170212766
+  "alpha": 0.424,
+  "judged": 48,
+  "inside": 0.9166666666666666
  },
  "kenny_gtm|replies": {
-  "alpha": 0.216,
-  "judged": 47,
-  "inside": 0.8085106382978723
+  "alpha": 0.224,
+  "judged": 48,
+  "inside": 0.8125
  },
  "kenny_gtm|reposts": {
-  "alpha": 0.296,
-  "judged": 47,
-  "inside": 0.851063829787234
+  "alpha": 0.304,
+  "judged": 48,
+  "inside": 0.8541666666666666
  },
  "kenny_gtm|views": {
-  "alpha": 0.216,
-  "judged": 47,
-  "inside": 0.8085106382978723
+  "alpha": 0.224,
+  "judged": 48,
+  "inside": 0.8125
  },
  "kenny_gtm|xscore": {
-  "alpha": 0.296,
-  "judged": 47,
-  "inside": 0.851063829787234
+  "alpha": 0.304,
+  "judged": 48,
+  "inside": 0.8541666666666666
  },
  "michlieben|bookmarks": {
   "alpha": 0.2,
@@ -140,38 +140,38 @@
   "inside": 0.9111111111111111
  },
  "vukconfidential|bookmarks": {
-  "alpha": 0.12,
-  "judged": 30,
-  "inside": 0.7333333333333333
+  "alpha": 0.088,
+  "judged": 31,
+  "inside": 0.7096774193548387
  },
  "vukconfidential|likes": {
-  "alpha": 0.28,
-  "judged": 30,
-  "inside": 0.8666666666666667
+  "alpha": 0.288,
+  "judged": 31,
+  "inside": 0.8709677419354839
  },
  "vukconfidential|quotes": {
-  "alpha": 0.2,
-  "judged": 30,
-  "inside": 0.8
+  "alpha": 0.208,
+  "judged": 31,
+  "inside": 0.8064516129032258
  },
  "vukconfidential|replies": {
-  "alpha": 0.2,
-  "judged": 30,
-  "inside": 0.8
+  "alpha": 0.168,
+  "judged": 31,
+  "inside": 0.7741935483870968
  },
  "vukconfidential|reposts": {
-  "alpha": 0.36,
-  "judged": 30,
-  "inside": 0.9333333333333333
+  "alpha": 0.368,
+  "judged": 31,
+  "inside": 0.9354838709677419
  },
  "vukconfidential|views": {
-  "alpha": 0.24,
-  "judged": 30,
-  "inside": 0.8333333333333334
+  "alpha": 0.208,
+  "judged": 31,
+  "inside": 0.8064516129032258
  },
  "vukconfidential|xscore": {
-  "alpha": 0.28,
-  "judged": 30,
-  "inside": 0.8666666666666667
+  "alpha": 0.248,
+  "judged": 31,
+  "inside": 0.8387096774193549
  }
 }
