@@ -76,7 +76,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 12-17 UTC | 75 | 1.10× | 58% | 619 | 19.5 | 17% |
 | 18-23 UTC | 27 | 1.08× | 52% | 355 | 22.1 | 0% |
-| 06-11 UTC ⚠ few posts | 3 | 0.58× | 0% | 90 | 83.0 | — |
+| 06-11 UTC ⚠ few posts | 3 | 0.58× | 0% | 90 | 82.4 | — |
 
 ## Weekday
 
@@ -106,5 +106,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 6 | 6 | ✓ |
 | likes | 16 | 16 | ✓ |
-| views | 269 | 269 | ✓ |
+| views | 270 | 270 | ✓ |
 
