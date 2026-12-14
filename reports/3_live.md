@@ -4,27 +4,27 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 
 | client | action | posts | inside the 80% range | typical miss |
 |---|---|---:|---:|---:|
-| ALL | bookmarks | 202 | 77% | 2.72× |
-| ALL | likes | 202 | 80% | 2.24× |
-| ALL | quotes | 202 | 84% | 1.36× |
-| ALL | replies | 202 | 82% | 1.86× |
-| ALL | reposts | 202 | 82% | 1.99× |
-| ALL | views | 202 | 75% | 2.76× |
-| ALL | xscore | 202 | 80% | 2.16× |
+| ALL | bookmarks | 203 | 77% | 2.71× |
+| ALL | likes | 203 | 80% | 2.24× |
+| ALL | quotes | 203 | 84% | 1.36× |
+| ALL | replies | 203 | 82% | 1.86× |
+| ALL | reposts | 203 | 82% | 1.99× |
+| ALL | views | 203 | 75% | 2.74× |
+| ALL | xscore | 203 | 80% | 2.15× |
 | imrenat | bookmarks | 3 | 100% | 1.19× |
 | imrenat | likes | 3 | 100% | 2.21× |
 | imrenat | quotes | 3 | 100% | 1.01× |
 | imrenat | replies | 3 | 100% | 1.10× |
 | imrenat | reposts | 3 | 100% | 1.04× |
-| imrenat | views | 3 | 67% | 6.45× |
+| imrenat | views | 3 | 67% | 6.16× |
 | imrenat | xscore | 3 | 33% | 3.47× |
-| itsalexvacca | bookmarks | 50 | 72% | 4.11× |
-| itsalexvacca | likes | 50 | 76% | 3.10× |
-| itsalexvacca | quotes | 50 | 76% | 1.64× |
-| itsalexvacca | replies | 50 | 82% | 2.07× |
-| itsalexvacca | reposts | 50 | 76% | 2.76× |
-| itsalexvacca | views | 50 | 74% | 3.65× |
-| itsalexvacca | xscore | 50 | 76% | 2.59× |
+| itsalexvacca | bookmarks | 51 | 73% | 4.02× |
+| itsalexvacca | likes | 51 | 76% | 3.06× |
+| itsalexvacca | quotes | 51 | 76% | 1.63× |
+| itsalexvacca | replies | 51 | 82% | 2.05× |
+| itsalexvacca | reposts | 51 | 76% | 2.77× |
+| itsalexvacca | views | 51 | 75% | 3.57× |
+| itsalexvacca | xscore | 51 | 76% | 2.55× |
 | kenny_gtm | bookmarks | 51 | 82% | 2.61× |
 | kenny_gtm | likes | 51 | 82% | 2.06× |
 | kenny_gtm | quotes | 51 | 92% | 1.27× |
@@ -37,7 +37,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | michlieben | quotes | 50 | 80% | 1.31× |
 | michlieben | replies | 50 | 80% | 1.79× |
 | michlieben | reposts | 50 | 80% | 1.88× |
-| michlieben | views | 50 | 76% | 2.37× |
+| michlieben | views | 50 | 76% | 2.35× |
 | michlieben | xscore | 50 | 84% | 2.01× |
 | nifinet | bookmarks | 4 | 100% | 1.55× |
 | nifinet | likes | 4 | 100% | 1.86× |
@@ -72,7 +72,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | vick_mucunski | quotes | 2 | 100% | 1.01× |
 | vick_mucunski | replies | 2 | 100% | 1.50× |
 | vick_mucunski | reposts | 2 | 100% | 1.26× |
-| vick_mucunski | views | 2 | 0% | 4.53× |
+| vick_mucunski | views | 2 | 0% | 4.49× |
 | vick_mucunski | xscore | 2 | 100% | 1.71× |
 | vukconfidential | bookmarks | 32 | 72% | 2.04× |
 | vukconfidential | likes | 32 | 88% | 1.67× |

@@ -1,73 +1,73 @@
 {
  "bookmarks": {
-  "alpha": 0.09,
-  "judged": 202,
-  "inside": 0.7673267326732673
+  "alpha": 0.094,
+  "judged": 203,
+  "inside": 0.7684729064039408
  },
  "likes": {
-  "alpha": 0.208,
-  "judged": 202,
-  "inside": 0.801980198019802
+  "alpha": 0.212,
+  "judged": 203,
+  "inside": 0.8029556650246306
  },
  "quotes": {
-  "alpha": 0.348,
-  "judged": 202,
-  "inside": 0.8366336633663366
+  "alpha": 0.352,
+  "judged": 203,
+  "inside": 0.8374384236453202
  },
  "replies": {
-  "alpha": 0.288,
-  "judged": 202,
-  "inside": 0.8217821782178217
+  "alpha": 0.292,
+  "judged": 203,
+  "inside": 0.8226600985221675
  },
  "reposts": {
-  "alpha": 0.288,
-  "judged": 202,
-  "inside": 0.8217821782178217
+  "alpha": 0.292,
+  "judged": 203,
+  "inside": 0.8226600985221675
  },
  "views": {
-  "alpha": 0.01,
-  "judged": 202,
-  "inside": 0.7524752475247525
+  "alpha": 0.014,
+  "judged": 203,
+  "inside": 0.7536945812807881
  },
  "xscore": {
-  "alpha": 0.208,
-  "judged": 202,
-  "inside": 0.801980198019802
+  "alpha": 0.212,
+  "judged": 203,
+  "inside": 0.8029556650246306
  },
  "itsalexvacca|bookmarks": {
-  "alpha": 0.05,
-  "judged": 50,
-  "inside": 0.72
+  "alpha": 0.058,
+  "judged": 51,
+  "inside": 0.7254901960784313
  },
  "itsalexvacca|likes": {
-  "alpha": 0.12,
-  "judged": 50,
-  "inside": 0.76
+  "alpha": 0.128,
+  "judged": 51,
+  "inside": 0.7647058823529411
  },
  "itsalexvacca|quotes": {
-  "alpha": 0.12,
-  "judged": 50,
-  "inside": 0.76
+  "alpha": 0.128,
+  "judged": 51,
+  "inside": 0.7647058823529411
  },
  "itsalexvacca|replies": {
-  "alpha": 0.24,
-  "judged": 50,
-  "inside": 0.82
+  "alpha": 0.248,
+  "judged": 51,
+  "inside": 0.8235294117647058
  },
  "itsalexvacca|reposts": {
-  "alpha": 0.12,
-  "judged": 50,
-  "inside": 0.76
+  "alpha": 0.128,
+  "judged": 51,
+  "inside": 0.7647058823529411
  },
  "itsalexvacca|views": {
-  "alpha": 0.08,
-  "judged": 50,
-  "inside": 0.74
+  "alpha": 0.088,
+  "judged": 51,
+  "inside": 0.7450980392156863
  },
  "itsalexvacca|xscore": {
-  "alpha": 0.12,
-  "judged": 50,
-  "inside": 0.76
+  "alpha": 0.128,
+  "judged": 51,
+  "inside": 0.7647058823529411
  },
  "kenny_gtm|bookmarks": {
   "alpha": 0.248,
