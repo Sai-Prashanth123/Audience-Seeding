@@ -1,13 +1,13 @@
 # 1C · What worked for @itsalexvacca
 
-488 original posts from the last 365 days, each at least 48h old (09 Mar 2026 – 11 Dec 2026). 483 have enough earlier posts to compare against.
+489 original posts from the last 365 days, each at least 48h old (09 Mar 2026 – 12 Dec 2026). 484 have enough earlier posts to compare against.
 
 **How to read this.** *Median vs own baseline* compares each post's X-weighted score (replies ×5, quotes ×5, reposts ×1, likes ×0.708) with the median of the client's previous 20 posts: 1.5× means the post did 50% better than usual *for this account at that time*. *Niche share* is the share of the post's captured repliers/quoters who are in the client's seed map. Groups with ⚠ have too few posts to trust. These are associations in past data, not proof of cause.
 
 ## Headline
 
-- Median views per post: **6,054**
-- Median X-weighted score per 1k views: **8.7**
+- Median views per post: **6,057**
+- Median X-weighted score per 1k views: **8.6**
 - Average niche share of engagers (posts with ≥3 captured): **26%**
 
 ## Best posts (vs own baseline)
@@ -15,7 +15,7 @@
 - **309.8×** · 56,627 views · long-form post, giveaway / comment-to-get · [We built 12 Claude Skill files that run our entire GTM operation inside Clay (and I'm giving it all away)  Prompts give you generic output. ](https://x.com/itsalexvacca/status/2032102154685874178)
 - **264.7×** · 207,162 views · long-form post, giveaway / comment-to-get · [We built 12 Claude Code skills that run our entire paid media ops across Google, Meta, and LinkedIn at ColdIQ (and we're giving the whole pa](https://x.com/itsalexvacca/status/2054909238586323442)
 - **59.2×** · 27,346 views · long-form post, giveaway / comment-to-get · [Giving away the exact Custom Skills Folder we use inside Claude Code to write our cold email sequences at ColdIQ.  Trained on the same email](https://x.com/itsalexvacca/status/2044421372764647844)
-- **52.1×** · 452,918 views · short + media, how-to / list · [Y Combinator on how to get your first 100 customers ](https://x.com/itsalexvacca/status/2125696384003371454)
+- **51.6×** · 453,362 views · short + media, how-to / list · [Y Combinator on how to get your first 100 customers ](https://x.com/itsalexvacca/status/2125696384003371454)
 - **50.5×** · 269,678 views · article, statement · [Outbound Alone Won't Cut It in 2026. Here's the New GTM Playbook.](https://x.com/itsalexvacca/status/2032124171560583250)
 
 ## Weakest posts (vs own baseline)
@@ -31,36 +31,36 @@
 | format | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | long-form post | 96 | 1.26× | 57% | 2,602 | 20.4 | 22% |
-| article | 158 | 1.11× | 53% | 9,482 | 5.9 | 30% |
+| article | 158 | 1.11× | 53% | 9,482 | 6.1 | 30% |
 | quote post | 205 | 0.98× | 49% | 5,533 | 7.0 | 24% |
-| thread | 10 | 0.84× | 44% | 2,280 | 25.7 | 37% |
-| short + media | 14 | 0.80× | 29% | 6,814 | 9.4 | 18% |
+| short + media | 15 | 0.86× | 33% | 7,234 | 8.9 | 18% |
+| thread | 10 | 0.83× | 44% | 2,280 | 25.7 | 37% |
 | short text | 5 | 0.67× | 40% | 1,006 | 7.3 | 0% |
 
 ## Opening line (hook)
 
 | hook | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| giveaway / comment-to-get | 37 | 8.58× | 89% | 12,055 | 43.0 | 17% |
+| giveaway / comment-to-get | 37 | 8.58× | 89% | 12,082 | 43.0 | 17% |
 | contrarian | 22 | 1.53× | 68% | 4,031 | 12.3 | 35% |
 | story | 9 | 1.33× | 56% | 6,883 | 11.0 | 35% |
 | how-to / list | 36 | 1.24× | 61% | 5,597 | 10.2 | 13% |
-| statement | 301 | 0.99× | 49% | 7,587 | 6.6 | 30% |
+| statement | 302 | 0.98× | 49% | 7,594 | 6.6 | 30% |
 | question ⚠ few posts | 4 | 0.95× | 50% | 2,617 | 21.9 | 20% |
-| number / result | 79 | 0.70× | 32% | 2,851 | 12.0 | 22% |
+| number / result | 79 | 0.70× | 32% | 2,855 | 12.0 | 22% |
 
 ## Topic cluster
 
 | topic | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| customers / services / services software | 70 | 1.41× | 62% | 8,624 | 8.6 | 27% |
-| gtm / build gtm / gtm playbook | 64 | 1.37× | 59% | 9,371 | 7.8 | 25% |
-| account / clay / ads | 73 | 1.28× | 62% | 2,830 | 19.0 | 27% |
-| claude / claude code / code | 37 | 1.18× | 54% | 12,874 | 4.9 | 27% |
-| ai / software / agency | 73 | 1.18× | 59% | 7,532 | 6.9 | 10% |
-| cold / email / cold email | 63 | 0.86× | 46% | 4,781 | 8.7 | 36% |
-| linkedin / post / tier | 47 | 0.69× | 36% | 3,675 | 11.8 | 32% |
-| pov / free / sauce | 61 | 0.50× | 25% | 5,560 | 4.2 | 35% |
+| gtm / build gtm / claude | 69 | 1.33× | 61% | 9,285 | 8.2 | 25% |
+| account / clay / ads | 84 | 1.32× | 67% | 3,190 | 17.3 | 26% |
+| ai / ai sales / team | 44 | 1.31× | 60% | 7,816 | 7.2 | 4% |
+| services / software / services software | 49 | 1.21× | 60% | 10,513 | 6.3 | 24% |
+| claude / claude code / code | 33 | 1.17× | 52% | 12,874 | 4.8 | 24% |
+| email / cold / cold email | 71 | 0.86× | 43% | 4,395 | 9.0 | 36% |
+| linkedin / post / tier | 47 | 0.69× | 36% | 3,831 | 11.8 | 31% |
+| pov / finding / customers | 92 | 0.67× | 36% | 6,574 | 5.9 | 33% |
 
 ## Length
 
@@ -68,14 +68,14 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 1,000+ | 137 | 1.33× | 62% | 3,706 | 19.0 | 25% |
 | 281-1,000 | 66 | 1.19× | 54% | 3,300 | 14.0 | 27% |
-| <100 chars | 209 | 1.02× | 51% | 9,558 | 5.8 | 28% |
-| 100-280 | 76 | 0.61× | 32% | 6,069 | 4.5 | 16% |
+| <100 chars | 210 | 1.03× | 51% | 9,588 | 5.8 | 28% |
+| 100-280 | 76 | 0.62× | 32% | 6,069 | 4.5 | 16% |
 
 ## Posting time
 
 | hour_block | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 12-17 UTC | 268 | 1.23× | 57% | 6,777 | 9.7 | 26% |
+| 12-17 UTC | 269 | 1.23× | 57% | 6,784 | 9.6 | 26% |
 | 06-11 UTC | 29 | 1.19× | 59% | 3,114 | 13.4 | 35% |
 | 00-05 UTC | 5 | 1.06× | 60% | 10,127 | 3.4 | 25% |
 | 18-23 UTC | 186 | 0.77× | 42% | 5,692 | 6.2 | 22% |
@@ -85,9 +85,9 @@
 | weekday | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | Sun | 31 | 1.34× | 74% | 10,093 | 6.9 | 20% |
-| Sat | 9 | 1.29× | 67% | 5,140 | 10.3 | 19% |
+| Sat | 10 | 1.26× | 70% | 7,643 | 9.4 | 19% |
 | Mon | 100 | 1.18× | 55% | 6,002 | 8.7 | 25% |
-| Wed | 97 | 1.09× | 54% | 5,749 | 8.6 | 25% |
+| Wed | 97 | 1.08× | 54% | 5,749 | 8.6 | 25% |
 | Fri | 59 | 0.95× | 47% | 7,234 | 7.6 | 34% |
 | Tue | 99 | 0.89× | 45% | 5,740 | 9.0 | 26% |
 | Thu | 93 | 0.84× | 45% | 5,694 | 10.0 | 24% |
@@ -96,7 +96,7 @@
 
 | day_slot | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 1st post of day | 230 | 1.30× | 60% | 6,083 | 11.5 | 28% |
+| 1st post of day | 231 | 1.30× | 60% | 6,168 | 11.5 | 28% |
 | 2nd | 156 | 1.03× | 52% | 7,234 | 7.8 | 23% |
 | 3rd+ | 102 | 0.58× | 31% | 4,641 | 4.4 | 20% |
 
@@ -110,5 +110,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 119 | 119 | ✓ |
 | likes | 8,611 | 8,611 | ✓ |
-| views | 993,401 | 993,401 | ✓ |
+| views | 994,364 | 994,364 | ✓ |
 
