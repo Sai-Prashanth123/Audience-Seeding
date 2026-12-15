@@ -5,9 +5,9 @@
   "inside": 0.7684729064039408
  },
  "likes": {
-  "alpha": 0.212,
+  "alpha": 0.232,
   "judged": 203,
-  "inside": 0.8029556650246306
+  "inside": 0.8078817733990148
  },
  "quotes": {
   "alpha": 0.352,
@@ -25,9 +25,9 @@
   "inside": 0.8226600985221675
  },
  "views": {
-  "alpha": 0.014,
+  "alpha": 0.054,
   "judged": 203,
-  "inside": 0.7536945812807881
+  "inside": 0.7635467980295566
  },
  "xscore": {
   "alpha": 0.212,
@@ -60,9 +60,9 @@
   "inside": 0.7647058823529411
  },
  "itsalexvacca|views": {
-  "alpha": 0.088,
+  "alpha": 0.128,
   "judged": 51,
-  "inside": 0.7450980392156863
+  "inside": 0.7647058823529411
  },
  "itsalexvacca|xscore": {
   "alpha": 0.128,
@@ -110,9 +110,9 @@
   "inside": 0.76
  },
  "michlieben|likes": {
-  "alpha": 0.12,
+  "alpha": 0.16,
   "judged": 50,
-  "inside": 0.76
+  "inside": 0.78
  },
  "michlieben|quotes": {
   "alpha": 0.2,
@@ -130,9 +130,9 @@
   "inside": 0.8
  },
  "michlieben|views": {
-  "alpha": 0.12,
+  "alpha": 0.16,
   "judged": 50,
-  "inside": 0.76
+  "inside": 0.78
  },
  "michlieben|xscore": {
   "alpha": 0.28,
