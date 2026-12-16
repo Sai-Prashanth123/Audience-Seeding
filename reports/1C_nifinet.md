@@ -61,7 +61,7 @@
 | said / cook / gift | 21 | 1.00× | 27% | 98 | 14.4 | 25% |
 | role / signal / account | 39 | 0.93× | 47% | 1,183 | 10.5 | 27% |
 | chatgpt / plan / started | 63 | 0.30× | 20% | 183 | 6.0 | 1% |
-| german / line wrong / partner | 16 | 0.10× | 0% | 127 | 2.8 | — |
+| german / line wrong / listed | 16 | 0.10× | 0% | 127 | 2.8 | — |
 
 ## Length
 
@@ -111,5 +111,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 22 | 22 | ✓ |
 | likes | 215 | 215 | ✓ |
-| views | 49,114 | 49,114 | ✓ |
+| views | 49,121 | 49,121 | ✓ |
 

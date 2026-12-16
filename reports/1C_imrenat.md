@@ -21,7 +21,7 @@
 ## Weakest posts (vs own baseline)
 
 - **0.0×** · 232 views · quote post, statement · [They brought back Scarlett's voice. Finally!](https://x.com/imrenat/status/2058641911641223377)
-- **0.0×** · 94 views · short + media, statement · [DJI now has an AI robot vacuum cleaner.   And it's pretty bad ass - as if Apple made one.   It's not sold or advertised in the U.S. just lik](https://x.com/imrenat/status/2131170806826926481)
+- **0.0×** · 96 views · short + media, statement · [DJI now has an AI robot vacuum cleaner.   And it's pretty bad ass - as if Apple made one.   It's not sold or advertised in the U.S. just lik](https://x.com/imrenat/status/2131170806826926481)
 - **0.0×** · 22 views · short + media, statement · [can't crack this CAPTCHA... ](https://x.com/imrenat/status/2130984864921043196)
 - **0.1×** · 323 views · quote post, how-to / list · [I've launched 100+ startups, hit millions of views, real funding, and real users. here's the full checklist to pull off a viral launch:  > p](https://x.com/imrenat/status/2053973475027808318)
 - **0.1×** · 316 views · quote post, statement · [you let AI install a package &gt; the package installed malware in the AI &gt; now the AI runs the malware every time you use the AI ](https://x.com/imrenat/status/2054335943130362205)
@@ -60,7 +60,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | <100 chars | 6 | 0.44× | 25% | 118 | 16.0 | — |
 | 281-1,000 ⚠ few posts | 2 | 0.18× | 0% | 1,334 | 6.4 | — |
-| 100-280 | 8 | 0.13× | 33% | 293 | 5.6 | — |
+| 100-280 | 8 | 0.13× | 33% | 293 | 5.5 | — |
 | 1,000+ ⚠ few posts | 1 | 0.06× | 0% | 323 | 2.2 | — |
 
 ## Posting time
@@ -68,7 +68,7 @@
 | hour_block | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | 12-17 UTC | 5 | 2.81× | 50% | 2,373 | 10.7 | — |
-| 06-11 UTC | 5 | 0.13× | 0% | 114 | 7.9 | — |
+| 06-11 UTC | 5 | 0.13× | 0% | 114 | 7.8 | — |
 | 18-23 UTC | 7 | 0.06× | 29% | 270 | 2.2 | — |
 
 ## Weekday
@@ -76,10 +76,10 @@
 | weekday | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | Tue ⚠ few posts | 4 | 1.16× | 50% | 1,344 | 4.4 | — |
-| Wed ⚠ few posts | 4 | 0.98× | 50% | 172 | 10.8 | — |
+| Wed ⚠ few posts | 4 | 0.98× | 50% | 172 | 10.7 | — |
 | Mon ⚠ few posts | 4 | 0.88× | 33% | 232 | 27.3 | — |
 | Fri ⚠ few posts | 2 | 0.15× | 0% | 282 | 4.9 | — |
-| Thu ⚠ few posts | 2 | 0.00× | 0% | 58 | 0.0 | — |
+| Thu ⚠ few posts | 2 | 0.00× | 0% | 59 | 0.0 | — |
 | Sun ⚠ few posts | 1 | 0.00× | 0% | 232 | 0.0 | — |
 
 ## Same-day position
