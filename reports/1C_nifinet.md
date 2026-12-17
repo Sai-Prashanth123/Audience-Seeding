@@ -57,11 +57,11 @@
 | outbound / signal based / based | 24 | 2.76× | 75% | 6,956 | 3.9 | 29% |
 | claude / claude code / code | 37 | 2.14× | 62% | 408 | 8.2 | 11% |
 | email / bot / cold email | 33 | 1.51× | 64% | 2,062 | 8.4 | 6% |
-| ai / agencies / agency | 60 | 1.00× | 47% | 202 | 8.1 | 0% |
+| ai / agencies / agency | 60 | 1.00× | 47% | 204 | 8.1 | 0% |
 | said / cook / gift | 21 | 1.00× | 27% | 98 | 14.4 | 25% |
 | role / signal / account | 39 | 0.93× | 47% | 1,183 | 10.5 | 27% |
 | chatgpt / plan / started | 63 | 0.30× | 20% | 183 | 6.0 | 1% |
-| german / line wrong / listed | 16 | 0.10× | 0% | 127 | 2.8 | — |
+| german / line wrong / listed | 16 | 0.10× | 0% | 127 | 2.7 | — |
 
 ## Length
 
@@ -111,5 +111,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 22 | 22 | ✓ |
 | likes | 215 | 215 | ✓ |
-| views | 49,121 | 49,121 | ✓ |
+| views | 49,123 | 49,123 | ✓ |
 

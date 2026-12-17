@@ -15,9 +15,9 @@
   "inside": 0.8450704225352113
  },
  "replies": {
-  "alpha": 0.272,
+  "alpha": 0.252,
   "judged": 213,
-  "inside": 0.8169014084507042
+  "inside": 0.812206572769953
  },
  "reposts": {
   "alpha": 0.312,
@@ -85,9 +85,9 @@
   "inside": 0.9245283018867925
  },
  "kenny_gtm|replies": {
-  "alpha": 0.224,
+  "alpha": 0.184,
   "judged": 53,
-  "inside": 0.8113207547169812
+  "inside": 0.7924528301886793
  },
  "kenny_gtm|reposts": {
   "alpha": 0.304,
