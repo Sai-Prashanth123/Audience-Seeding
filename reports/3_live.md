@@ -44,7 +44,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | nifinet | quotes | 4 | 100% | 1.00× |
 | nifinet | replies | 4 | 100% | 1.33× |
 | nifinet | reposts | 4 | 100% | 1.17× |
-| nifinet | views | 4 | 100% | 1.84× |
+| nifinet | views | 4 | 100% | 1.83× |
 | nifinet | xscore | 4 | 75% | 2.27× |
 | nikolak47 | bookmarks | 2 | 100% | 1.70× |
 | nikolak47 | likes | 2 | 100% | 1.32× |
@@ -75,7 +75,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | vick_mucunski | views | 2 | 0% | 4.27× |
 | vick_mucunski | xscore | 2 | 100% | 1.71× |
 | vukconfidential | bookmarks | 33 | 73% | 2.04× |
-| vukconfidential | likes | 33 | 88% | 1.64× |
+| vukconfidential | likes | 33 | 88% | 1.65× |
 | vukconfidential | quotes | 33 | 82% | 1.31× |
 | vukconfidential | replies | 33 | 79% | 1.84× |
 | vukconfidential | reposts | 33 | 94% | 1.49× |

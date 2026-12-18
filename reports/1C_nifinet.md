@@ -57,11 +57,11 @@
 | outbound / signal based / based | 24 | 2.76× | 75% | 6,956 | 3.9 | 29% |
 | claude / claude code / code | 37 | 2.14× | 62% | 408 | 8.2 | 11% |
 | email / bot / cold email | 33 | 1.51× | 64% | 2,062 | 8.4 | 6% |
-| ai / agencies / agency | 60 | 1.00× | 47% | 204 | 8.1 | 0% |
+| ai / agencies / agency | 60 | 1.00× | 47% | 206 | 8.1 | 0% |
 | said / cook / gift | 21 | 1.00× | 27% | 98 | 14.4 | 25% |
 | role / signal / account | 39 | 0.93× | 47% | 1,183 | 10.5 | 27% |
 | chatgpt / plan / started | 63 | 0.30× | 20% | 183 | 6.0 | 1% |
-| german / line wrong / listed | 16 | 0.10× | 0% | 127 | 2.7 | — |
+| german / line wrong / listed | 16 | 0.10× | 0% | 128 | 2.7 | — |
 
 ## Length
 
@@ -78,7 +78,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 12-17 UTC | 111 | 1.41× | 53% | 557 | 9.8 | 8% |
 | 18-23 UTC | 95 | 1.13× | 52% | 1,261 | 7.8 | 17% |
-| 06-11 UTC | 70 | 0.46× | 29% | 138 | 9.0 | 25% |
+| 06-11 UTC | 70 | 0.46× | 29% | 139 | 9.0 | 25% |
 | 00-05 UTC | 17 | 0.00× | 8% | 118 | 0.0 | — |
 
 ## Weekday
@@ -111,5 +111,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 22 | 22 | ✓ |
 | likes | 215 | 215 | ✓ |
-| views | 49,123 | 49,123 | ✓ |
+| views | 49,125 | 49,125 | ✓ |
 
