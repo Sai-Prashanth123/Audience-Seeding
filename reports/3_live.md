@@ -4,13 +4,13 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 
 | client | action | posts | inside the 80% range | typical miss |
 |---|---|---:|---:|---:|
-| ALL | bookmarks | 225 | 78% | 2.67× |
-| ALL | likes | 225 | 82% | 2.20× |
-| ALL | quotes | 225 | 85% | 1.34× |
-| ALL | replies | 225 | 81% | 1.83× |
-| ALL | reposts | 225 | 84% | 1.93× |
-| ALL | views | 225 | 78% | 2.69× |
-| ALL | xscore | 225 | 82% | 2.12× |
+| ALL | bookmarks | 226 | 78% | 2.66× |
+| ALL | likes | 226 | 82% | 2.20× |
+| ALL | quotes | 226 | 85% | 1.34× |
+| ALL | replies | 226 | 81% | 1.83× |
+| ALL | reposts | 226 | 83% | 1.93× |
+| ALL | views | 226 | 78% | 2.68× |
+| ALL | xscore | 226 | 82% | 2.12× |
 | imrenat | bookmarks | 7 | 100% | 1.19× |
 | imrenat | likes | 7 | 86% | 2.04× |
 | imrenat | quotes | 7 | 100% | 1.01× |
@@ -18,15 +18,15 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | imrenat | reposts | 7 | 100% | 1.04× |
 | imrenat | views | 7 | 71% | 6.23× |
 | imrenat | xscore | 7 | 71% | 3.22× |
-| itsalexvacca | bookmarks | 57 | 74% | 3.93× |
-| itsalexvacca | likes | 57 | 77% | 2.99× |
-| itsalexvacca | quotes | 57 | 79% | 1.59× |
-| itsalexvacca | replies | 57 | 84% | 2.00× |
-| itsalexvacca | reposts | 57 | 77% | 2.56× |
-| itsalexvacca | views | 57 | 79% | 3.38× |
-| itsalexvacca | xscore | 57 | 79% | 2.43× |
+| itsalexvacca | bookmarks | 58 | 74% | 3.86× |
+| itsalexvacca | likes | 58 | 78% | 2.96× |
+| itsalexvacca | quotes | 58 | 79% | 1.59× |
+| itsalexvacca | replies | 58 | 84% | 1.98× |
+| itsalexvacca | reposts | 58 | 76% | 2.56× |
+| itsalexvacca | views | 58 | 79% | 3.33× |
+| itsalexvacca | xscore | 58 | 79% | 2.42× |
 | kenny_gtm | bookmarks | 56 | 80% | 2.67× |
-| kenny_gtm | likes | 56 | 84% | 2.02× |
+| kenny_gtm | likes | 56 | 84% | 2.03× |
 | kenny_gtm | quotes | 56 | 93% | 1.26× |
 | kenny_gtm | replies | 56 | 80% | 1.84× |
 | kenny_gtm | reposts | 56 | 86% | 1.94× |
@@ -44,7 +44,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | nifinet | quotes | 4 | 100% | 1.00× |
 | nifinet | replies | 4 | 100% | 1.33× |
 | nifinet | reposts | 4 | 100% | 1.17× |
-| nifinet | views | 4 | 100% | 1.83× |
+| nifinet | views | 4 | 100% | 1.81× |
 | nifinet | xscore | 4 | 75% | 2.27× |
 | nikolak47 | bookmarks | 2 | 100% | 1.70× |
 | nikolak47 | likes | 2 | 100% | 1.32× |
