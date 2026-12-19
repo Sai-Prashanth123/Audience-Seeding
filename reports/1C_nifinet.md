@@ -61,7 +61,7 @@
 | said / cook / gift | 21 | 1.00× | 27% | 98 | 14.4 | 25% |
 | role / signal / account | 39 | 0.93× | 47% | 1,183 | 10.5 | 27% |
 | chatgpt / plan / started | 63 | 0.30× | 20% | 183 | 6.0 | 1% |
-| german / line wrong / listed | 16 | 0.10× | 0% | 128 | 2.7 | — |
+| german / line wrong / listed | 16 | 0.10× | 0% | 129 | 2.7 | — |
 
 ## Length
 
@@ -78,7 +78,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 12-17 UTC | 111 | 1.41× | 53% | 557 | 9.8 | 8% |
 | 18-23 UTC | 95 | 1.13× | 52% | 1,261 | 7.8 | 17% |
-| 06-11 UTC | 70 | 0.46× | 29% | 139 | 9.0 | 25% |
+| 06-11 UTC | 70 | 0.46× | 29% | 140 | 9.0 | 25% |
 | 00-05 UTC | 17 | 0.00× | 8% | 118 | 0.0 | — |
 
 ## Weekday
@@ -110,6 +110,6 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 | measure | xplatform (raw posts) | this store | match |
 |---|---:|---:|---|
 | posts (excl. retweets) | 22 | 22 | ✓ |
-| likes | 215 | 215 | ✓ |
-| views | 49,125 | 49,125 | ✓ |
+| likes | 214 | 214 | ✓ |
+| views | 49,143 | 49,143 | ✓ |
 
