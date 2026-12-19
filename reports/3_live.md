@@ -4,20 +4,20 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 
 | client | action | posts | inside the 80% range | typical miss |
 |---|---|---:|---:|---:|
-| ALL | bookmarks | 235 | 78% | 2.70× |
-| ALL | likes | 235 | 82% | 2.22× |
-| ALL | quotes | 235 | 86% | 1.34× |
-| ALL | replies | 235 | 81% | 1.82× |
-| ALL | reposts | 235 | 82% | 1.95× |
-| ALL | views | 235 | 77% | 2.70× |
-| ALL | xscore | 235 | 83% | 2.11× |
-| imrenat | bookmarks | 8 | 100% | 1.17× |
-| imrenat | likes | 8 | 88% | 2.10× |
-| imrenat | quotes | 8 | 100% | 1.01× |
-| imrenat | replies | 8 | 38% | 1.31× |
-| imrenat | reposts | 8 | 88% | 1.12× |
-| imrenat | views | 8 | 75% | 5.69× |
-| imrenat | xscore | 8 | 75% | 2.97× |
+| ALL | bookmarks | 236 | 78% | 2.69× |
+| ALL | likes | 236 | 82% | 2.22× |
+| ALL | quotes | 236 | 86% | 1.34× |
+| ALL | replies | 236 | 81% | 1.81× |
+| ALL | reposts | 236 | 81% | 1.95× |
+| ALL | views | 236 | 78% | 2.71× |
+| ALL | xscore | 236 | 83% | 2.11× |
+| imrenat | bookmarks | 9 | 100% | 1.25× |
+| imrenat | likes | 9 | 89% | 2.03× |
+| imrenat | quotes | 9 | 100% | 1.01× |
+| imrenat | replies | 9 | 33% | 1.31× |
+| imrenat | reposts | 9 | 78% | 1.19× |
+| imrenat | views | 9 | 78% | 5.68× |
+| imrenat | xscore | 9 | 78% | 2.65× |
 | itsalexvacca | bookmarks | 60 | 75% | 3.93× |
 | itsalexvacca | likes | 60 | 78% | 2.97× |
 | itsalexvacca | quotes | 60 | 78% | 1.57× |
@@ -35,7 +35,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | michlieben | bookmarks | 59 | 76% | 2.61× |
 | michlieben | likes | 59 | 78% | 2.19× |
 | michlieben | quotes | 59 | 83% | 1.30× |
-| michlieben | replies | 59 | 81% | 1.78× |
+| michlieben | replies | 59 | 81% | 1.79× |
 | michlieben | reposts | 59 | 80% | 1.95× |
 | michlieben | views | 59 | 76% | 2.40× |
 | michlieben | xscore | 59 | 85% | 2.01× |
@@ -79,5 +79,5 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | vukconfidential | quotes | 34 | 82% | 1.30× |
 | vukconfidential | replies | 34 | 79% | 1.81× |
 | vukconfidential | reposts | 34 | 91% | 1.50× |
-| vukconfidential | views | 34 | 82% | 2.00× |
+| vukconfidential | views | 34 | 82% | 1.99× |
 | vukconfidential | xscore | 34 | 85% | 1.82× |
