@@ -4,27 +4,27 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 
 | client | action | posts | inside the 80% range | typical miss |
 |---|---|---:|---:|---:|
-| ALL | bookmarks | 247 | 78% | 2.72× |
-| ALL | likes | 247 | 82% | 2.22× |
-| ALL | quotes | 247 | 85% | 1.34× |
-| ALL | replies | 247 | 81% | 1.83× |
-| ALL | reposts | 247 | 81% | 1.95× |
-| ALL | views | 247 | 78% | 2.70× |
-| ALL | xscore | 247 | 83% | 2.13× |
+| ALL | bookmarks | 248 | 78% | 2.72× |
+| ALL | likes | 248 | 82% | 2.22× |
+| ALL | quotes | 248 | 85% | 1.34× |
+| ALL | replies | 248 | 81% | 1.83× |
+| ALL | reposts | 248 | 81% | 1.95× |
+| ALL | views | 248 | 78% | 2.70× |
+| ALL | xscore | 248 | 83% | 2.12× |
 | imrenat | bookmarks | 10 | 100% | 1.22× |
 | imrenat | likes | 10 | 90% | 2.07× |
 | imrenat | quotes | 10 | 100% | 1.01× |
 | imrenat | replies | 10 | 30% | 1.33× |
 | imrenat | reposts | 10 | 80% | 1.17× |
-| imrenat | views | 10 | 80% | 5.33× |
+| imrenat | views | 10 | 80% | 5.32× |
 | imrenat | xscore | 10 | 80% | 2.73× |
-| itsalexvacca | bookmarks | 62 | 76% | 3.95× |
-| itsalexvacca | likes | 62 | 79% | 2.94× |
-| itsalexvacca | quotes | 62 | 77% | 1.56× |
-| itsalexvacca | replies | 62 | 85% | 1.95× |
-| itsalexvacca | reposts | 62 | 76% | 2.58× |
-| itsalexvacca | views | 62 | 79% | 3.29× |
-| itsalexvacca | xscore | 62 | 81% | 2.37× |
+| itsalexvacca | bookmarks | 63 | 76% | 3.95× |
+| itsalexvacca | likes | 63 | 79% | 2.93× |
+| itsalexvacca | quotes | 63 | 76% | 1.55× |
+| itsalexvacca | replies | 63 | 86% | 1.94× |
+| itsalexvacca | reposts | 63 | 76% | 2.55× |
+| itsalexvacca | views | 63 | 79% | 3.26× |
+| itsalexvacca | xscore | 63 | 81% | 2.34× |
 | kenny_gtm | bookmarks | 62 | 79% | 2.83× |
 | kenny_gtm | likes | 62 | 84% | 2.12× |
 | kenny_gtm | quotes | 62 | 92% | 1.28× |
@@ -37,7 +37,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | michlieben | quotes | 62 | 84% | 1.29× |
 | michlieben | replies | 62 | 82% | 1.79× |
 | michlieben | reposts | 62 | 81% | 1.92× |
-| michlieben | views | 62 | 77% | 2.32× |
+| michlieben | views | 62 | 77% | 2.33× |
 | michlieben | xscore | 62 | 85% | 1.98× |
 | nifinet | bookmarks | 4 | 100% | 1.55× |
 | nifinet | likes | 4 | 100% | 1.86× |
