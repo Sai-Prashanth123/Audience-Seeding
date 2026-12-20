@@ -13,38 +13,38 @@
 ## Best posts (vs own baseline)
 
 - **41.3×** · 9,971 views · long-form post, number / result · [Infographics got me 30,000+ LinkedIn followers in 3 months and 1.9M impressions on a single post.  I've created over 1,000 since June 2023, ](https://x.com/PierreHerubel/status/2115888997335748927)
-- **5.2×** · 9,635 views · article, statement · [How to Write Educational Content (for growing pipeline)](https://x.com/PierreHerubel/status/2117292131878584544)
+- **5.2×** · 9,637 views · article, statement · [How to Write Educational Content (for growing pipeline)](https://x.com/PierreHerubel/status/2117292131878584544)
 - **4.5×** · 3,313 views · long-form post, statement · [Hot take: there has never been a better time to do B2B content.  There's so much AI slop everywhere that the bar is on the floor, and most b](https://x.com/PierreHerubel/status/2118077982149628113)
 - **4.1×** · 2,793 views · quote post, statement · [Your expertise is invisible on LinkedIn until you build distribution around it.  I've watched founders with world-class knowledge post for 1](https://x.com/PierreHerubel/status/2119126962161733707)
-- **3.2×** · 10,553 views · thread, how-to / list · [I've reached 175,000 followers on LinkedIn with one content framework.  Here's how it works, in 9 minutes: ](https://x.com/PierreHerubel/status/2122367991895761149)
+- **3.2×** · 10,558 views · thread, how-to / list · [I've reached 175,000 followers on LinkedIn with one content framework.  Here's how it works, in 9 minutes: ](https://x.com/PierreHerubel/status/2122367991895761149)
 
 ## Weakest posts (vs own baseline)
 
 - **0.0×** · 1 views · long-form post, number / result · [I've created over 1,000 since June 2023, and I put 500+ of them in one library.  (2026 marketing strategies and tactics, explained visually)](https://x.com/PierreHerubel/status/2115886595593449654)
-- **0.0×** · 136 views · short + media, statement · [Do you feel the same? ](https://x.com/PierreHerubel/status/2122953519716254088)
+- **0.0×** · 137 views · short + media, statement · [Do you feel the same? ](https://x.com/PierreHerubel/status/2122953519716254088)
 - **0.2×** · 414 views · quote post, giveaway / comment-to-get · [should be illegal to give away this much for free ](https://x.com/PierreHerubel/status/2117382243073364091)
-- **0.2×** · 438 views · thread, statement · [Your newsletter should make you money.  Mine does.  Over 36,000 subscribers, and a real profit center for my business. Here are the 9 rules ](https://x.com/PierreHerubel/status/2123498764501680293)
-- **0.3×** · 477 views · thread, number / result · [I've reached 175,000 followers on LinkedIn and built two 7-figure businesses with content.  If I had to start from zero again, here's exactl](https://x.com/PierreHerubel/status/2123061374595305850)
+- **0.2×** · 441 views · thread, statement · [Your newsletter should make you money.  Mine does.  Over 36,000 subscribers, and a real profit center for my business. Here are the 9 rules ](https://x.com/PierreHerubel/status/2123498764501680293)
+- **0.3×** · 478 views · thread, number / result · [I've reached 175,000 followers on LinkedIn and built two 7-figure businesses with content.  If I had to start from zero again, here's exactl](https://x.com/PierreHerubel/status/2123061374595305850)
 
 ## Format
 
 | format | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| thread | 6 | 1.65× | 60% | 2,414 | 17.1 | 14% |
+| thread | 6 | 1.65× | 60% | 2,416 | 17.1 | 14% |
 | article | 9 | 1.64× | 71% | 6,738 | 5.5 | 17% |
-| long-form post | 6 | 1.20× | 50% | 1,851 | 21.5 | 21% |
-| quote post | 13 | 0.59× | 45% | 2,242 | 16.1 | 70% |
-| short + media ⚠ few posts | 3 | 0.53× | 33% | 254 | 10.4 | — |
+| long-form post | 6 | 1.20× | 50% | 1,852 | 21.5 | 21% |
+| quote post | 13 | 0.59× | 45% | 2,243 | 16.1 | 70% |
+| short + media ⚠ few posts | 3 | 0.53× | 33% | 254 | 10.3 | — |
 
 ## Opening line (hook)
 
 | hook | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| contrarian ⚠ few posts | 1 | 3.08× | 100% | 7,764 | 7.7 | — |
+| contrarian ⚠ few posts | 1 | 3.08× | 100% | 7,766 | 7.7 | — |
 | how-to / list ⚠ few posts | 3 | 1.84× | 50% | 4,420 | 4.2 | 29% |
 | statement | 19 | 1.50× | 56% | 2,793 | 13.8 | 31% |
 | number / result | 11 | 1.41× | 60% | 1,609 | 17.8 | 14% |
-| story ⚠ few posts | 1 | 0.82× | 0% | 2,093 | 11.0 | — |
+| story ⚠ few posts | 1 | 0.82× | 0% | 2,094 | 11.0 | — |
 | giveaway / comment-to-get ⚠ few posts | 2 | 0.32× | 0% | 396 | 14.7 | — |
 
 ## Topic cluster
@@ -52,42 +52,42 @@
 | topic | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | linkedin / views / followers | 15 | 1.65× | 75% | 2,793 | 16.1 | 28% |
-| b2b / clients / messaging | 22 | 0.62× | 40% | 2,690 | 11.9 | 18% |
+| b2b / clients / messaging | 22 | 0.62× | 40% | 2,691 | 11.9 | 18% |
 
 ## Length
 
 | length | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 281-1,000 ⚠ few posts | 2 | 2.06× | 100% | 6,176 | 11.4 | 0% |
-| <100 chars | 13 | 1.49× | 55% | 4,067 | 7.5 | 17% |
-| 100-280 | 7 | 1.25× | 57% | 3,382 | 16.4 | 29% |
+| 281-1,000 ⚠ few posts | 2 | 2.06× | 100% | 6,177 | 11.4 | 0% |
+| <100 chars | 13 | 1.49× | 55% | 4,068 | 7.5 | 17% |
+| 100-280 | 7 | 1.25× | 57% | 3,384 | 16.3 | 29% |
 | 1,000+ | 15 | 0.73× | 42% | 1,609 | 21.8 | 33% |
 
 ## Posting time
 
 | hour_block | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 12-17 UTC | 26 | 1.64× | 67% | 3,724 | 10.8 | 28% |
-| 18-23 UTC | 9 | 0.59× | 33% | 438 | 31.0 | 18% |
-| 06-11 UTC ⚠ few posts | 2 | 0.28× | 0% | 262 | 28.2 | — |
+| 12-17 UTC | 26 | 1.64× | 67% | 3,726 | 10.8 | 28% |
+| 18-23 UTC | 9 | 0.59× | 33% | 441 | 31.0 | 18% |
+| 06-11 UTC ⚠ few posts | 2 | 0.28× | 0% | 263 | 28.1 | — |
 
 ## Weekday
 
 | weekday | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | Sat ⚠ few posts | 2 | 2.29× | 50% | 1,524 | 30.9 | 70% |
-| Thu | 8 | 1.49× | 57% | 2,228 | 16.0 | 12% |
+| Thu | 8 | 1.49× | 57% | 2,230 | 16.0 | 12% |
 | Wed | 8 | 1.25× | 57% | 2,616 | 12.2 | 20% |
-| Tue | 7 | 1.18× | 50% | 4,067 | 9.0 | — |
-| Fri | 5 | 1.09× | 50% | 637 | 16.4 | — |
+| Tue | 7 | 1.18× | 50% | 4,068 | 9.0 | — |
+| Fri | 5 | 1.09× | 50% | 637 | 16.3 | — |
 | Mon | 7 | 1.08× | 50% | 7,103 | 7.5 | 23% |
 
 ## Same-day position
 
 | day_slot | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 1st post of day | 25 | 1.53× | 55% | 3,138 | 10.4 | 29% |
-| 2nd | 12 | 0.95× | 50% | 1,408 | 23.6 | 11% |
+| 1st post of day | 25 | 1.53× | 55% | 3,139 | 10.3 | 29% |
+| 2nd | 12 | 0.95× | 50% | 1,408 | 23.5 | 11% |
 
 X's published ranker shows a 2nd post by the same author to a viewer in the same session at ×0.625 and a 3rd at ×0.4375, so later same-day posts are expected to do worse.
 
@@ -99,5 +99,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 156 | 156 | ✓ |
 | likes | 766 | 766 | ✓ |
-| views | 80,681 | 80,666 | -0.0% |
+| views | 80,704 | 80,704 | ✓ |
 

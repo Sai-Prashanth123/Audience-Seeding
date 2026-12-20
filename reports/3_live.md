@@ -32,12 +32,12 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | kenny_gtm | reposts | 62 | 85% | 1.97× |
 | kenny_gtm | views | 62 | 81% | 2.67× |
 | kenny_gtm | xscore | 62 | 85% | 2.06× |
-| michlieben | bookmarks | 62 | 77% | 2.58× |
+| michlieben | bookmarks | 62 | 77% | 2.57× |
 | michlieben | likes | 62 | 79% | 2.14× |
 | michlieben | quotes | 62 | 84% | 1.29× |
 | michlieben | replies | 62 | 82% | 1.79× |
 | michlieben | reposts | 62 | 81% | 1.92× |
-| michlieben | views | 62 | 77% | 2.33× |
+| michlieben | views | 62 | 77% | 2.34× |
 | michlieben | xscore | 62 | 85% | 1.98× |
 | nifinet | bookmarks | 4 | 100% | 1.55× |
 | nifinet | likes | 4 | 100% | 1.86× |

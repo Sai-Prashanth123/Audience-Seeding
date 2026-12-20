@@ -35,14 +35,14 @@
 | short + media | 33 | 1.07× | 50% | 95 | 21.1 | 9% |
 | long-form post | 51 | 1.00× | 48% | 769 | 12.6 | 13% |
 | short text | 31 | 0.66× | 33% | 52 | 7.8 | — |
-| quote post | 125 | 0.46× | 25% | 215 | 5.2 | 7% |
+| quote post | 125 | 0.46× | 25% | 219 | 5.2 | 7% |
 
 ## Opening line (hook)
 
 | hook | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | announcement ⚠ few posts | 1 | 6.11× | 100% | 8,037 | 14.5 | 13% |
-| giveaway / comment-to-get | 10 | 3.36× | 67% | 2,549 | 10.6 | 2% |
+| giveaway / comment-to-get | 10 | 3.36× | 67% | 2,550 | 10.6 | 2% |
 | how-to / list | 5 | 2.07× | 50% | 146 | 10.3 | — |
 | number / result | 33 | 1.00× | 45% | 185 | 14.7 | 25% |
 | question | 6 | 1.00× | 0% | 88 | 21.3 | — |
@@ -61,7 +61,7 @@
 | said / cook / gift | 21 | 1.00× | 27% | 98 | 14.4 | 25% |
 | role / signal / account | 39 | 0.93× | 47% | 1,183 | 10.5 | 27% |
 | chatgpt / plan / started | 63 | 0.30× | 20% | 183 | 6.0 | 1% |
-| german / line wrong / listed | 16 | 0.10× | 0% | 129 | 2.7 | — |
+| german / line wrong / partner | 16 | 0.10× | 0% | 129 | 2.7 | — |
 
 ## Length
 
@@ -111,5 +111,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 22 | 22 | ✓ |
 | likes | 214 | 214 | ✓ |
-| views | 49,143 | 49,143 | ✓ |
+| views | 49,159 | 49,159 | ✓ |
 
