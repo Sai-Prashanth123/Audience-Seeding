@@ -1,14 +1,14 @@
-# Phase 1 proof · 21 Dec 2026 07:09 UTC
+# Phase 1 proof · 21 Dec 2026 08:51 UTC
 
 ## Trust checks
 
 - ✅ **Our data matches xplatform post by post (same posts; likes/views within 5%)**: 2026-11, UTC days: itsalexvacca 119 posts, MichLieben 356 posts, nifinet 22 posts, VukConfidential 94 posts, nikolak47 142 posts, Vick_Mucunski 6 posts, Kenny_GTM 95 posts, thejcron 2 posts, pierreherubel 156 posts, nateandorsky 5 posts
 - ✅ **No client data leaks into what we measure**: hold-out map has no clients; 1C and tracking read the hold-out map
-- ❌ **Data is fresh (posts < 36h, daily steps < 36h, weekly < 8 days)**: segments 364h ago; seeds 364h ago; backtest 364h ago; memory 364h ago; forecast-train 364h ago; newest post 0h old; engage 0h ago; content 0h ago; live 6h ago; live-check 0h ago
+- ❌ **Data is fresh (posts < 36h, daily steps < 36h, weekly < 8 days)**: segments 366h ago; seeds 365h ago; backtest 365h ago; memory 365h ago; forecast-train 365h ago; newest post 2h old; engage 2h ago; content 2h ago; live 0h ago; live-check 0h ago
 - ⚠️ **Every claim rests on enough data (weak ones are flagged, not hidden)**: 1A  In-niche vs off-topic accuracy, vs the team's labels (n=1); 1A  Right niche (main or 2nd), vs the team's labels (n=1); 1A  AI reviewer agrees with the team (random audits + disagreements) (n=1); 1B Vick_Mucunski Seed map finds real engagers vs random accounts (lift) (n=14); 1B imrenat Seed map finds real engagers vs random accounts (lift) (n=1); 1B mailankhong Seed map finds real engagers vs random accounts (lift) (n=4); 1B nateandorsky Seed map finds real engagers vs random accounts (lift) (n=2)
 - ✅ **1D test uses only posts after the split date**: earliest test post 15 Oct 2026 (split 2026-10-15)
 - ⚠️ **AI reviewer stays in line with the team (>= 80% agreement)**: only 1 accounts reviewed by both so far; need 30 to judge
-- ✅ **Long-term memory is built and stable**: 17 weeks in memory (31 habit, 3 fading, 12 emerging, 7 forgotten, 9 new); no client's situation changed
+- ✅ **Long-term memory is built and stable**: 17 weeks in memory (31 habit, 7 forgotten, 9 new, 3 fading, 12 emerging); no client's situation changed
 - ✅ **Forecasts are honest (80% ranges hold; frozen before results)**: 263 live posts forecast before their results; live correction views on: tested on 242 live posts: typical miss 2.72x without, 2.68x with; live 81% inside (95% range 80%-83%, n=1820)
 
 ## Claims with 95% ranges
@@ -137,4 +137,4 @@
 | data | Kenny_GTM | Share of replies + quotes X lets us collect | 34% | 30% – 39% | 387 | measured |
 | data | pierreherubel | Share of replies + quotes X lets us collect | 56% | 49% – 63% | 209 | measured |
 | data | nateandorsky | Share of replies + quotes X lets us collect | 50% | 9% – 91% | 2 | measured |
-| data | imrenat | Share of replies + quotes X lets us collect | 40% | 12% – 77% | 5 | measured |
+| data | imrenat | Share of replies + quotes X lets us collect | 33% | 10% – 70% | 6 | measured |

@@ -5,7 +5,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | client | action | posts | inside the 80% range | typical miss |
 |---|---|---:|---:|---:|
 | ALL | bookmarks | 260 | 79% | 2.67× |
-| ALL | likes | 260 | 82% | 2.19× |
+| ALL | likes | 260 | 82% | 2.18× |
 | ALL | quotes | 260 | 85% | 1.33× |
 | ALL | replies | 260 | 82% | 1.80× |
 | ALL | reposts | 260 | 82% | 1.92× |
@@ -61,12 +61,12 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | pierreherubel | views | 7 | 43% | 3.39× |
 | pierreherubel | xscore | 7 | 57% | 2.77× |
 | thejcron | bookmarks | 1 | 0% | 2.33× |
-| thejcron | likes | 1 | 100% | 3.22× |
+| thejcron | likes | 1 | 100% | 2.41× |
 | thejcron | quotes | 1 | 100% | 1.05× |
 | thejcron | replies | 1 | 100% | 2.07× |
 | thejcron | reposts | 1 | 100% | 1.90× |
 | thejcron | views | 1 | 0% | 20.36× |
-| thejcron | xscore | 1 | 0% | 7.08× |
+| thejcron | xscore | 1 | 0% | 5.48× |
 | vick_mucunski | bookmarks | 2 | 100% | 1.32× |
 | vick_mucunski | likes | 2 | 100% | 1.34× |
 | vick_mucunski | quotes | 2 | 100% | 1.01× |
