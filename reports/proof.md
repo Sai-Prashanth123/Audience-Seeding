@@ -1,15 +1,15 @@
-# Phase 1 proof · 20 Dec 2026 21:34 UTC
+# Phase 1 proof · 21 Dec 2026 01:15 UTC
 
 ## Trust checks
 
 - ✅ **Our data matches xplatform post by post (same posts; likes/views within 5%)**: 2026-11, UTC days: itsalexvacca 119 posts, MichLieben 356 posts, nifinet 22 posts, VukConfidential 94 posts, nikolak47 142 posts, Vick_Mucunski 6 posts, Kenny_GTM 95 posts, thejcron 2 posts, pierreherubel 156 posts, nateandorsky 5 posts
 - ✅ **No client data leaks into what we measure**: hold-out map has no clients; 1C and tracking read the hold-out map
-- ❌ **Data is fresh (posts < 36h, daily steps < 36h, weekly < 8 days)**: segments 355h ago; seeds 354h ago; backtest 354h ago; memory 354h ago; forecast-train 354h ago; newest post 4h old; engage 15h ago; content 15h ago; live 0h ago; live-check 0h ago
+- ❌ **Data is fresh (posts < 36h, daily steps < 36h, weekly < 8 days)**: segments 359h ago; seeds 358h ago; backtest 358h ago; memory 358h ago; forecast-train 358h ago; newest post 3h old; engage 19h ago; content 19h ago; live 0h ago; live-check 0h ago
 - ⚠️ **Every claim rests on enough data (weak ones are flagged, not hidden)**: 1A  In-niche vs off-topic accuracy, vs the team's labels (n=1); 1A  Right niche (main or 2nd), vs the team's labels (n=1); 1A  AI reviewer agrees with the team (random audits + disagreements) (n=1); 1B Vick_Mucunski Seed map finds real engagers vs random accounts (lift) (n=14); 1B imrenat Seed map finds real engagers vs random accounts (lift) (n=1); 1B mailankhong Seed map finds real engagers vs random accounts (lift) (n=4); 1B nateandorsky Seed map finds real engagers vs random accounts (lift) (n=2)
 - ✅ **1D test uses only posts after the split date**: earliest test post 15 Oct 2026 (split 2026-10-15)
 - ⚠️ **AI reviewer stays in line with the team (>= 80% agreement)**: only 1 accounts reviewed by both so far; need 30 to judge
-- ✅ **Long-term memory is built and stable**: 17 weeks in memory (12 emerging, 31 habit, 3 fading, 7 forgotten, 9 new); no client's situation changed
-- ✅ **Forecasts are honest (80% ranges hold; frozen before results)**: 263 live posts forecast before their results; live correction views on: tested on 240 live posts: typical miss 2.69x without, 2.67x with; live 81% inside (95% range 79%-83%, n=1806)
+- ✅ **Long-term memory is built and stable**: 17 weeks in memory (3 fading, 31 habit, 12 emerging, 7 forgotten, 9 new); no client's situation changed
+- ✅ **Forecasts are honest (80% ranges hold; frozen before results)**: 263 live posts forecast before their results; live correction views on: tested on 242 live posts: typical miss 2.72x without, 2.68x with; live 81% inside (95% range 80%-83%, n=1820)
 
 ## Claims with 95% ranges
 
@@ -124,21 +124,20 @@
 | memory | nikolak47 | habit: topic = saas / saas arr / arr (better, own evidence) | 1.93x | 0.91x – 4.22x | 23 | habit since 2026-10-18 |
 | 1D |  | Model ranks an account's posts (within-author Spearman) | 0.20 | 0.19 – 0.22 | 1053 | measured |
 | 1D |  | Model beats the best simple baseline (difference in ranking) | 0.16 | 0.14 – 0.17 | 1053 | proven |
-| 3 |  | Live forecasts of bookmarks inside their 80% range | 79% | 74% – 84% | 258 | measured |
-| 3 |  | Live forecasts of likes inside their 80% range | 82% | 77% – 86% | 258 | measured |
-| 3 |  | Live forecasts of quotes inside their 80% range | 85% | 80% – 89% | 258 | measured |
-| 3 |  | Live forecasts of replies inside their 80% range | 82% | 77% – 86% | 258 | measured |
-| 3 |  | Live forecasts of reposts inside their 80% range | 82% | 77% – 86% | 258 | measured |
-| 3 |  | Live forecasts of views inside their 80% range | 78% | 72% – 82% | 258 | measured |
-| 3 |  | Live forecasts of xscore inside their 80% range | 83% | 77% – 87% | 258 | measured |
-| data | itsalexvacca | Share of replies + quotes X lets us collect | 50% | 47% – 53% | 1177 | measured |
-| data | MichLieben | Share of replies + quotes X lets us collect | 43% | 40% – 46% | 1168 | measured |
-| data | nifinet | Share of replies + quotes X lets us collect | 40% | 29% – 53% | 62 | measured |
-| data | VukConfidential | Share of replies + quotes X lets us collect | 50% | 44% – 56% | 273 | measured |
-| data | nikolak47 | Share of replies + quotes X lets us collect | 68% | 64% – 72% | 551 | measured |
-| data | Vick_Mucunski | Share of replies + quotes X lets us collect | 50% | 30% – 70% | 20 | measured |
-| data | Kenny_GTM | Share of replies + quotes X lets us collect | 34% | 29% – 39% | 388 | measured |
-| data | mailankhong | Share of replies + quotes X lets us collect | 0% | 0% – 56% | 3 | measured |
-| data | pierreherubel | Share of replies + quotes X lets us collect | 56% | 49% – 62% | 210 | measured |
+| 3 |  | Live forecasts of bookmarks inside their 80% range | 79% | 74% – 84% | 260 | measured |
+| 3 |  | Live forecasts of likes inside their 80% range | 82% | 77% – 86% | 260 | measured |
+| 3 |  | Live forecasts of quotes inside their 80% range | 85% | 80% – 89% | 260 | measured |
+| 3 |  | Live forecasts of replies inside their 80% range | 82% | 77% – 86% | 260 | measured |
+| 3 |  | Live forecasts of reposts inside their 80% range | 82% | 77% – 86% | 260 | measured |
+| 3 |  | Live forecasts of views inside their 80% range | 77% | 72% – 82% | 260 | measured |
+| 3 |  | Live forecasts of xscore inside their 80% range | 83% | 78% – 87% | 260 | measured |
+| data | itsalexvacca | Share of replies + quotes X lets us collect | 49% | 46% – 52% | 1134 | measured |
+| data | MichLieben | Share of replies + quotes X lets us collect | 43% | 40% – 46% | 1146 | measured |
+| data | nifinet | Share of replies + quotes X lets us collect | 38% | 27% – 51% | 60 | measured |
+| data | VukConfidential | Share of replies + quotes X lets us collect | 47% | 41% – 53% | 259 | measured |
+| data | nikolak47 | Share of replies + quotes X lets us collect | 68% | 64% – 72% | 546 | measured |
+| data | Vick_Mucunski | Share of replies + quotes X lets us collect | 41% | 22% – 64% | 17 | measured |
+| data | Kenny_GTM | Share of replies + quotes X lets us collect | 34% | 30% – 39% | 387 | measured |
+| data | pierreherubel | Share of replies + quotes X lets us collect | 56% | 49% – 63% | 209 | measured |
 | data | nateandorsky | Share of replies + quotes X lets us collect | 50% | 9% – 91% | 2 | measured |
 | data | imrenat | Share of replies + quotes X lets us collect | 40% | 12% – 77% | 5 | measured |

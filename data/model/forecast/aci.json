@@ -1,73 +1,73 @@
 {
  "bookmarks": {
-  "alpha": 0.174,
-  "judged": 258,
-  "inside": 0.7906976744186046
+  "alpha": 0.182,
+  "judged": 260,
+  "inside": 0.7923076923076923
  },
  "likes": {
-  "alpha": 0.292,
-  "judged": 258,
-  "inside": 0.8178294573643411
+  "alpha": 0.3,
+  "judged": 260,
+  "inside": 0.8192307692307692
  },
  "quotes": {
-  "alpha": 0.452,
-  "judged": 258,
-  "inside": 0.8488372093023255
+  "alpha": 0.46,
+  "judged": 260,
+  "inside": 0.85
  },
  "replies": {
-  "alpha": 0.292,
-  "judged": 258,
-  "inside": 0.8178294573643411
+  "alpha": 0.3,
+  "judged": 260,
+  "inside": 0.8192307692307692
  },
  "reposts": {
-  "alpha": 0.292,
-  "judged": 258,
-  "inside": 0.8178294573643411
+  "alpha": 0.3,
+  "judged": 260,
+  "inside": 0.8192307692307692
  },
  "views": {
-  "alpha": 0.074,
-  "judged": 258,
-  "inside": 0.7751937984496124
+  "alpha": 0.062,
+  "judged": 260,
+  "inside": 0.7730769230769231
  },
  "xscore": {
-  "alpha": 0.332,
-  "judged": 258,
-  "inside": 0.8255813953488372
+  "alpha": 0.34,
+  "judged": 260,
+  "inside": 0.8269230769230769
  },
  "imrenat|bookmarks": {
-  "alpha": 0.296,
-  "judged": 12,
+  "alpha": 0.312,
+  "judged": 14,
   "inside": 1.0
  },
  "imrenat|likes": {
-  "alpha": 0.176,
-  "judged": 12,
-  "inside": 0.75
+  "alpha": 0.192,
+  "judged": 14,
+  "inside": 0.7857142857142857
  },
  "imrenat|quotes": {
-  "alpha": 0.296,
-  "judged": 12,
+  "alpha": 0.312,
+  "judged": 14,
   "inside": 1.0
  },
  "imrenat|replies": {
-  "alpha": 0.026,
-  "judged": 12,
-  "inside": 0.4166666666666667
+  "alpha": 0.042,
+  "judged": 14,
+  "inside": 0.5
  },
  "imrenat|reposts": {
-  "alpha": 0.216,
-  "judged": 12,
-  "inside": 0.8333333333333334
+  "alpha": 0.232,
+  "judged": 14,
+  "inside": 0.8571428571428571
  },
  "imrenat|views": {
-  "alpha": 0.136,
-  "judged": 12,
-  "inside": 0.6666666666666666
+  "alpha": 0.112,
+  "judged": 14,
+  "inside": 0.6428571428571429
  },
  "imrenat|xscore": {
-  "alpha": 0.136,
-  "judged": 12,
-  "inside": 0.6666666666666666
+  "alpha": 0.152,
+  "judged": 14,
+  "inside": 0.7142857142857143
  },
  "itsalexvacca|bookmarks": {
   "alpha": 0.122,
