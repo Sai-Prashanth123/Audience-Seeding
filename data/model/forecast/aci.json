@@ -1,38 +1,38 @@
 {
  "bookmarks": {
-  "alpha": 0.19,
-  "judged": 262,
-  "inside": 0.7938931297709924
+  "alpha": 0.174,
+  "judged": 263,
+  "inside": 0.7908745247148289
  },
  "likes": {
-  "alpha": 0.288,
-  "judged": 262,
-  "inside": 0.816793893129771
+  "alpha": 0.292,
+  "judged": 263,
+  "inside": 0.8174904942965779
  },
  "quotes": {
-  "alpha": 0.468,
-  "judged": 262,
-  "inside": 0.851145038167939
+  "alpha": 0.472,
+  "judged": 263,
+  "inside": 0.8517110266159695
  },
  "replies": {
-  "alpha": 0.308,
-  "judged": 262,
-  "inside": 0.8206106870229007
+  "alpha": 0.312,
+  "judged": 263,
+  "inside": 0.8212927756653993
  },
  "reposts": {
-  "alpha": 0.268,
-  "judged": 262,
-  "inside": 0.8129770992366412
+  "alpha": 0.272,
+  "judged": 263,
+  "inside": 0.8136882129277566
  },
  "views": {
-  "alpha": 0.07,
-  "judged": 262,
-  "inside": 0.7748091603053435
+  "alpha": 0.074,
+  "judged": 263,
+  "inside": 0.7756653992395437
  },
  "xscore": {
-  "alpha": 0.388,
-  "judged": 262,
-  "inside": 0.8358778625954199
+  "alpha": 0.392,
+  "judged": 263,
+  "inside": 0.8365019011406845
  },
  "imrenat|bookmarks": {
   "alpha": 0.312,
@@ -140,39 +140,39 @@
   "inside": 0.8615384615384616
  },
  "michlieben|bookmarks": {
-  "alpha": 0.168,
-  "judged": 66,
-  "inside": 0.7878787878787878
+  "alpha": 0.136,
+  "judged": 67,
+  "inside": 0.7761194029850746
  },
  "michlieben|likes": {
-  "alpha": 0.168,
-  "judged": 66,
-  "inside": 0.7878787878787878
+  "alpha": 0.176,
+  "judged": 67,
+  "inside": 0.7910447761194029
  },
  "michlieben|quotes": {
-  "alpha": 0.328,
-  "judged": 66,
-  "inside": 0.8484848484848485
+  "alpha": 0.336,
+  "judged": 67,
+  "inside": 0.8507462686567164
  },
  "michlieben|replies": {
-  "alpha": 0.288,
-  "judged": 66,
-  "inside": 0.8333333333333334
+  "alpha": 0.296,
+  "judged": 67,
+  "inside": 0.835820895522388
  },
  "michlieben|reposts": {
-  "alpha": 0.208,
-  "judged": 66,
-  "inside": 0.803030303030303
+  "alpha": 0.216,
+  "judged": 67,
+  "inside": 0.8059701492537313
  },
  "michlieben|views": {
-  "alpha": 0.168,
-  "judged": 66,
-  "inside": 0.7878787878787878
+  "alpha": 0.176,
+  "judged": 67,
+  "inside": 0.7910447761194029
  },
  "michlieben|xscore": {
-  "alpha": 0.368,
-  "judged": 66,
-  "inside": 0.8636363636363636
+  "alpha": 0.376,
+  "judged": 67,
+  "inside": 0.8656716417910447
  },
  "vukconfidential|bookmarks": {
   "alpha": 0.128,
