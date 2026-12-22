@@ -10,7 +10,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | ALL | replies | 262 | 82% | 1.80× |
 | ALL | reposts | 262 | 81% | 1.94× |
 | ALL | views | 262 | 77% | 2.72× |
-| ALL | xscore | 262 | 83% | 2.10× |
+| ALL | xscore | 262 | 84% | 2.09× |
 | imrenat | bookmarks | 14 | 100% | 1.29× |
 | imrenat | likes | 14 | 79% | 2.01× |
 | imrenat | quotes | 14 | 100% | 1.01× |
@@ -19,7 +19,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | imrenat | views | 14 | 64% | 6.57× |
 | imrenat | xscore | 14 | 71% | 2.78× |
 | itsalexvacca | bookmarks | 65 | 77% | 3.95× |
-| itsalexvacca | likes | 65 | 78% | 2.96× |
+| itsalexvacca | likes | 65 | 78% | 2.95× |
 | itsalexvacca | quotes | 65 | 75% | 1.55× |
 | itsalexvacca | replies | 65 | 86% | 1.95× |
 | itsalexvacca | reposts | 65 | 75% | 2.55× |
@@ -30,7 +30,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | kenny_gtm | quotes | 65 | 91% | 1.28× |
 | kenny_gtm | replies | 65 | 82% | 1.87× |
 | kenny_gtm | reposts | 65 | 86% | 1.94× |
-| kenny_gtm | views | 65 | 82% | 2.61× |
+| kenny_gtm | views | 65 | 82% | 2.60× |
 | kenny_gtm | xscore | 65 | 86% | 2.00× |
 | michlieben | bookmarks | 66 | 79% | 2.59× |
 | michlieben | likes | 66 | 79% | 2.15× |
@@ -63,10 +63,10 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | thejcron | bookmarks | 1 | 0% | 2.33× |
 | thejcron | likes | 1 | 100% | 2.41× |
 | thejcron | quotes | 1 | 100% | 1.05× |
-| thejcron | replies | 1 | 100% | 2.07× |
+| thejcron | replies | 1 | 100% | 1.04× |
 | thejcron | reposts | 1 | 100% | 1.90× |
-| thejcron | views | 1 | 0% | 20.36× |
-| thejcron | xscore | 1 | 0% | 5.48× |
+| thejcron | views | 1 | 0% | 20.16× |
+| thejcron | xscore | 1 | 100% | 2.11× |
 | vick_mucunski | bookmarks | 2 | 100% | 1.32× |
 | vick_mucunski | likes | 2 | 100% | 1.34× |
 | vick_mucunski | quotes | 2 | 100% | 1.01× |
