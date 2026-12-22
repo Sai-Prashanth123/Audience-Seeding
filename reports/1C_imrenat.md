@@ -1,84 +1,84 @@
 # 1C · What worked for @imrenat
 
-28 original posts from the last 365 days, each at least 48h old (22 Dec 2025 – 18 Dec 2026). 23 have enough earlier posts to compare against.
+27 original posts from the last 365 days, each at least 48h old (10 Feb 2026 – 18 Dec 2026). 22 have enough earlier posts to compare against.
 
 **How to read this.** *Median vs own baseline* compares each post's X-weighted score (replies ×5, quotes ×5, reposts ×1, likes ×0.708) with the median of the client's previous 20 posts: 1.5× means the post did 50% better than usual *for this account at that time*. *Niche share* is the share of the post's captured repliers/quoters who are in the client's seed map. Groups with ⚠ have too few posts to trust. These are associations in past data, not proof of cause.
 
 ## Headline
 
-- Median views per post: **102**
-- Median X-weighted score per 1k views: **6.4**
+- Median views per post: **100**
+- Median X-weighted score per 1k views: **5.5**
 - Niche share: not enough captured engagers
 
 ## Best posts (vs own baseline)
 
 - **16.1×** · 50 views · short text, statement · [As AI-generated video gets better, I think we'll become increasingly interested in seeing the actual people building the products we're bein](https://x.com/imrenat/status/2132974012573880437)
+- **8.5×** · 4,526 views · short + media, how-to / list · [how to pull off a viral saas launch (from someone who's launched 100+ startups): ](https://x.com/imrenat/status/2053846258096472429)
 - **6.4×** · 78 views · short text, how-to / list · [Some AI founders have figured out how to acquire investors before figuring out how to acquire customers.  What a time to be alive.](https://x.com/imrenat/status/2133223137424896239)
-- **5.4×** · 4,526 views · short + media, how-to / list · [how to pull off a viral saas launch (from someone who's launched 100+ startups): ](https://x.com/imrenat/status/2053846258096472429)
 - **5.4×** · 77 views · long-form post, statement · [Before you launch your AI startup, give five people the link to your launch post and watch them try to become paying customers.  Don't expla](https://x.com/imrenat/status/2133328824565903776)
-- **2.3×** · 6,164 views · thread, number / result · [After shipping 100+ SaaS launch videos and studying another 500, I keep landing on the same conclusion:  Only 3 formats actually work 🧵:  #1](https://x.com/imrenat/status/2054270406966841635)
+- **3.5×** · 6,164 views · thread, number / result · [After shipping 100+ SaaS launch videos and studying another 500, I keep landing on the same conclusion:  Only 3 formats actually work 🧵:  #1](https://x.com/imrenat/status/2054270406966841635)
 
 ## Weakest posts (vs own baseline)
 
 - **0.0×** · 232 views · quote post, statement · [They brought back Scarlett's voice. Finally!](https://x.com/imrenat/status/2058641911641223377)
-- **0.0×** · 28 views · short text, statement · [The Bardeen YouTube channel started with me uploading Loom recordings.  It eventually reached 15K subscribers and 100K+ monthly views.  If y](https://x.com/imrenat/status/2132853439025791424)
-- **0.0×** · 25 views · short + media, statement · [can't crack this CAPTCHA... ](https://x.com/imrenat/status/2130984864921043196)
-- **0.0×** · 104 views · short + media, statement · [DJI now has an AI robot vacuum cleaner.   And it's pretty bad ass - as if Apple made one.   It's not sold or advertised in the U.S. just lik](https://x.com/imrenat/status/2131170806826926481)
 - **0.0×** · 43 views · short text, statement · [The lifespan of a successful AI marketing tactic is getting ridiculously short.  Someone discovers it, someone publishes a breakdown of it, ](https://x.com/imrenat/status/2132491060203147677)
+- **0.0×** · 104 views · short + media, statement · [DJI now has an AI robot vacuum cleaner.   And it's pretty bad ass - as if Apple made one.   It's not sold or advertised in the U.S. just lik](https://x.com/imrenat/status/2131170806826926481)
+- **0.0×** · 25 views · short + media, statement · [can't crack this CAPTCHA... ](https://x.com/imrenat/status/2130984864921043196)
+- **0.0×** · 28 views · short text, statement · [The Bardeen YouTube channel started with me uploading Loom recordings.  It eventually reached 15K subscribers and 100K+ monthly views.  If y](https://x.com/imrenat/status/2132853439025791424)
 
 ## Format
 
 | format | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| thread ⚠ few posts | 2 | 2.26× | 100% | 4,480 | 8.5 | — |
+| thread ⚠ few posts | 2 | 3.53× | 100% | 4,480 | 8.5 | — |
+| short text | 8 | 1.00× | 29% | 53 | 13.9 | — |
 | long-form post | 5 | 0.50× | 25% | 23 | 5.5 | — |
-| short text | 9 | 0.50× | 29% | 56 | 18.6 | — |
-| short + media | 5 | 0.12× | 20% | 114 | 2.6 | — |
-| quote post | 7 | 0.10× | 17% | 232 | 2.2 | — |
+| short + media | 5 | 0.18× | 40% | 114 | 2.6 | — |
+| quote post | 7 | 0.08× | 20% | 232 | 2.2 | — |
 
 ## Opening line (hook)
 
 | hook | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| how-to / list ⚠ few posts | 4 | 3.22× | 50% | 200 | 34.5 | — |
-| story ⚠ few posts | 2 | 1.82× | 100% | 1,508 | 22.9 | — |
-| number / result | 6 | 0.50× | 20% | 172 | 4.4 | — |
-| question ⚠ few posts | 3 | 0.44× | 0% | 114 | 0.0 | — |
-| contrarian ⚠ few posts | 1 | 0.18× | 0% | 295 | 7.2 | — |
-| statement | 12 | 0.00× | 20% | 85 | 1.1 | — |
+| how-to / list ⚠ few posts | 4 | 3.71× | 50% | 200 | 34.5 | — |
+| story ⚠ few posts | 2 | 3.35× | 100% | 1,508 | 22.9 | — |
+| number / result | 6 | 1.00× | 20% | 172 | 4.4 | — |
+| question ⚠ few posts | 3 | 0.64× | 50% | 114 | 0.0 | — |
+| statement | 11 | 0.00× | 20% | 77 | 0.0 | — |
+| contrarian ⚠ few posts | 1 | — | — | 295 | 7.2 | — |
 
 ## Topic cluster
 
 | topic | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| launch / video / product | 21 | 0.15× | 28% | 78 | 7.2 | — |
-| save / ai marketing / team | 7 | 0.12× | 20% | 123 | 2.6 | — |
+| launch / video / save | 17 | 0.59× | 33% | 100 | 7.2 | — |
+| ai / ai marketing / marketing | 10 | 0.04× | 30% | 91 | 1.1 | — |
 
 ## Length
 
 | length | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| <100 chars | 6 | 0.44× | 25% | 118 | 16.0 | — |
-| 281-1,000 | 6 | 0.18× | 20% | 50 | 6.4 | — |
-| 100-280 | 15 | 0.13× | 31% | 93 | 7.6 | — |
-| 1,000+ ⚠ few posts | 1 | 0.06× | 0% | 323 | 2.2 | — |
+| <100 chars | 6 | 0.64× | 50% | 118 | 16.0 | — |
+| 281-1,000 | 6 | 0.50× | 25% | 50 | 6.4 | — |
+| 100-280 | 14 | 0.18× | 31% | 86 | 5.4 | — |
+| 1,000+ ⚠ few posts | 1 | 0.08× | 0% | 323 | 2.2 | — |
 
 ## Posting time
 
 | hour_block | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 18-23 UTC | 12 | 0.75× | 33% | 163 | 6.4 | — |
-| 06-11 UTC | 5 | 0.13× | 0% | 114 | 7.6 | — |
-| 12-17 UTC | 11 | 0.00× | 25% | 78 | 5.5 | — |
+| 18-23 UTC | 12 | 1.00× | 33% | 163 | 6.4 | — |
+| 06-11 UTC ⚠ few posts | 4 | 0.14× | 33% | 104 | 3.8 | — |
+| 12-17 UTC | 11 | 0.00× | 29% | 78 | 5.5 | — |
 
 ## Weekday
 
 | weekday | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| Wed | 6 | 3.62× | 75% | 108 | 22.9 | — |
-| Tue | 6 | 1.16× | 50% | 208 | 4.4 | — |
-| Mon | 6 | 0.50× | 20% | 128 | 10.1 | — |
-| Fri | 6 | 0.15× | 0% | 30 | 4.9 | — |
+| Wed | 6 | 4.38× | 75% | 108 | 22.9 | — |
+| Tue | 6 | 1.80× | 50% | 208 | 4.4 | — |
+| Mon | 5 | 1.00× | 40% | 114 | 9.6 | — |
+| Fri | 6 | 0.18× | 0% | 31 | 4.9 | — |
 | Thu ⚠ few posts | 3 | 0.00× | 0% | 56 | 0.0 | — |
 | Sun ⚠ few posts | 1 | 0.00× | 0% | 232 | 0.0 | — |
 
@@ -86,9 +86,9 @@
 
 | day_slot | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 3rd+ ⚠ few posts | 2 | 1.00× | 0% | 24 | 44.7 | — |
-| 1st post of day | 18 | 0.13× | 29% | 118 | 4.4 | — |
-| 2nd | 8 | 0.06× | 29% | 90 | 5.9 | — |
+| 3rd+ ⚠ few posts | 2 | 1.00× | 0% | 25 | 41.3 | — |
+| 1st post of day | 17 | 0.14× | 38% | 114 | 3.3 | — |
+| 2nd | 8 | 0.08× | 29% | 90 | 5.9 | — |
 
 X's published ranker shows a 2nd post by the same author to a viewer in the same session at ×0.625 and a 3rd at ×0.4375, so later same-day posts are expected to do worse.
 

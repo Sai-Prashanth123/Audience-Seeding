@@ -21,10 +21,10 @@
 ## Weakest posts (vs own baseline)
 
 - **0.1×** · 99 views · short text, statement · [@elonmusk any auto-park updates coming? would be epic if I could choose to have it prefer spots next to a curb or areas where there's only o](https://x.com/thejcron/status/2098828417991139695)
-- **0.1×** · 99 views · short text, statement · [RIP Lemon Squeezy 🍋  If you sell courses, coaching, memberships or digital products there, this is your sign to stop renting a checkout and ](https://x.com/thejcron/status/2122397789820682589)
 - **0.6×** · 3,221 views · quote post, statement · [Experts pay for help with basic things. They just don't want to be seen doing it.  A clinical psychologist on @Kajabi sells a six-week group](https://x.com/thejcron/status/2100712791309242714)
 - **0.6×** · 3,742 views · quote post, statement · [If you sell what you know through a course, coaching, or a membership, you might have 2 things on offer.  Free content, and 1 big program th](https://x.com/thejcron/status/2102136678521725439)
 - **0.6×** · 4,223 views · article, statement · [What Replaces the College Degree?](https://x.com/thejcron/status/2094903577005228269)
+- **0.7×** · 3,502 views · quote post, statement · [You can sell a course before you build any of it. Who you ask decides whether it works.  A stylist (who later enrolled on @Kajabi)  already ](https://x.com/thejcron/status/2097444114384195801)
 
 ## Format
 
@@ -33,7 +33,7 @@
 | long-form post | 9 | 2.01× | 67% | 2,459 | 5.4 | — |
 | article | 10 | 1.27× | 80% | 5,628 | 2.3 | — |
 | quote post | 10 | 0.87× | 30% | 3,362 | 2.4 | — |
-| short text ⚠ few posts | 3 | 0.14× | 0% | 99 | 14.3 | — |
+| short text ⚠ few posts | 3 | 0.43× | 0% | 99 | 14.3 | — |
 | thread ⚠ few posts | 1 | — | — | 446 | 21.4 | — |
 
 ## Opening line (hook)
@@ -59,7 +59,7 @@
 | <100 chars | 10 | 1.27× | 80% | 5,628 | 2.3 | — |
 | 281-1,000 | 12 | 0.96× | 44% | 2,656 | 5.1 | — |
 | 1,000+ | 7 | 0.84× | 43% | 3,502 | 2.1 | — |
-| 100-280 ⚠ few posts | 4 | 0.14× | 0% | 99 | 14.3 | — |
+| 100-280 ⚠ few posts | 4 | 0.43× | 0% | 100 | 17.8 | — |
 
 ## Posting time
 
@@ -95,6 +95,6 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 | measure | xplatform (raw posts) | this store | match |
 |---|---:|---:|---|
 | posts (excl. retweets) | 2 | 2 | ✓ |
-| likes | 3 | 3 | ✓ |
-| views | 123 | 123 | ✓ |
+| likes | 4 | 4 | ✓ |
+| views | 124 | 124 | ✓ |
 

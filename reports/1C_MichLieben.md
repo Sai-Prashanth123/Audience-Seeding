@@ -1,12 +1,12 @@
 # 1C · What worked for @MichLieben
 
-514 original posts from the last 365 days, each at least 48h old (09 Mar 2026 – 18 Dec 2026). 509 have enough earlier posts to compare against.
+515 original posts from the last 365 days, each at least 48h old (09 Mar 2026 – 19 Dec 2026). 510 have enough earlier posts to compare against.
 
 **How to read this.** *Median vs own baseline* compares each post's X-weighted score (replies ×5, quotes ×5, reposts ×1, likes ×0.708) with the median of the client's previous 20 posts: 1.5× means the post did 50% better than usual *for this account at that time*. *Niche share* is the share of the post's captured repliers/quoters who are in the client's seed map. Groups with ⚠ have too few posts to trust. These are associations in past data, not proof of cause.
 
 ## Headline
 
-- Median views per post: **4,240**
+- Median views per post: **4,267**
 - Median X-weighted score per 1k views: **9.3**
 - Average niche share of engagers (posts with ≥3 captured): **37%**
 
@@ -32,7 +32,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | thread | 42 | 1.77× | 78% | 3,166 | 19.7 | 39% |
 | long-form post | 95 | 1.23× | 62% | 2,181 | 18.0 | 27% |
-| quote post | 191 | 0.95× | 48% | 3,923 | 8.5 | 36% |
+| quote post | 192 | 0.95× | 48% | 3,958 | 8.5 | 36% |
 | article | 167 | 0.94× | 45% | 6,472 | 5.2 | 44% |
 | short + media | 12 | 0.39× | 33% | 1,350 | 10.8 | 33% |
 | short text | 7 | 0.37× | 14% | 701 | 14.2 | — |
@@ -41,12 +41,12 @@
 
 | hook | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| giveaway / comment-to-get | 40 | 4.64× | 85% | 5,901 | 46.1 | 27% |
-| number / result | 108 | 1.23× | 59% | 3,070 | 12.2 | 29% |
+| giveaway / comment-to-get | 41 | 4.20× | 85% | 6,564 | 44.4 | 27% |
+| number / result | 108 | 1.23× | 59% | 3,072 | 12.2 | 29% |
 | story | 15 | 1.09× | 53% | 2,268 | 12.9 | 38% |
 | how-to / list | 35 | 1.07× | 54% | 4,096 | 9.2 | 39% |
 | statement | 290 | 0.94× | 45% | 5,048 | 6.8 | 42% |
-| question | 6 | 0.88× | 40% | 3,525 | 14.5 | 33% |
+| question | 6 | 0.88× | 40% | 3,528 | 14.5 | 33% |
 | contrarian | 18 | 0.62× | 28% | 2,390 | 10.2 | 42% |
 | announcement ⚠ few posts | 2 | 0.58× | 0% | 6,044 | 6.9 | — |
 
@@ -54,20 +54,20 @@
 
 | topic | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| ai / agent / stack | 78 | 1.56× | 63% | 3,754 | 17.2 | 33% |
-| gtm / api / build gtm | 52 | 1.25× | 59% | 5,418 | 8.9 | 48% |
-| company / list / emails | 52 | 1.14× | 57% | 2,202 | 18.8 | 33% |
-| linkedin / post / posts | 105 | 1.01× | 50% | 5,079 | 8.3 | 28% |
-| playbook / b2b / channel | 61 | 1.01× | 53% | 3,310 | 7.6 | 36% |
-| claude code / code / claude | 41 | 0.97× | 49% | 6,687 | 6.6 | 33% |
-| cold email / cold / email | 70 | 0.92× | 42% | 5,194 | 8.2 | 43% |
-| pov / free / just | 55 | 0.68× | 35% | 3,750 | 6.0 | 39% |
+| gtm / api / entire gtm | 67 | 1.35× | 62% | 6,450 | 9.0 | 45% |
+| list / tier / company | 92 | 1.35× | 66% | 2,876 | 17.0 | 32% |
+| email / cold / cold email | 63 | 1.07× | 51% | 3,158 | 9.4 | 43% |
+| claude / claude code / code | 48 | 1.02× | 52% | 5,734 | 7.5 | 29% |
+| linkedin / post / posts | 90 | 0.93× | 48% | 4,728 | 7.4 | 29% |
+| pov / free / founders | 82 | 0.87× | 42% | 3,638 | 7.4 | 44% |
+| cold email / cold / email | 34 | 0.84× | 41% | 5,684 | 6.1 | 39% |
+| ai / agent / outbound | 39 | 0.60× | 33% | 3,743 | 6.9 | 29% |
 
 ## Length
 
 | length | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 1,000+ | 137 | 1.52× | 68% | 3,026 | 16.8 | 32% |
+| 1,000+ | 138 | 1.53× | 68% | 3,034 | 16.8 | 32% |
 | 281-1,000 | 85 | 1.18× | 54% | 2,439 | 14.3 | 34% |
 | <100 chars | 207 | 0.96× | 46% | 6,545 | 5.2 | 40% |
 | 100-280 | 85 | 0.72× | 33% | 3,741 | 6.8 | 49% |
@@ -77,8 +77,8 @@
 | hour_block | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | 00-05 UTC ⚠ few posts | 4 | 3.97× | 100% | 31,080 | 2.7 | — |
-| 06-11 UTC | 33 | 1.32× | 64% | 2,154 | 18.0 | 39% |
-| 12-17 UTC | 284 | 1.16× | 55% | 4,990 | 9.1 | 37% |
+| 06-11 UTC | 33 | 1.32× | 64% | 2,154 | 17.9 | 39% |
+| 12-17 UTC | 285 | 1.17× | 56% | 4,993 | 9.2 | 37% |
 | 18-23 UTC | 193 | 0.85× | 42% | 3,715 | 8.3 | 35% |
 
 ## Weekday
@@ -86,9 +86,9 @@
 | weekday | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | Sun | 29 | 1.44× | 72% | 4,180 | 10.2 | 35% |
-| Sat | 10 | 1.22× | 60% | 4,594 | 8.8 | 50% |
+| Sat | 11 | 1.25× | 64% | 6,966 | 8.9 | 50% |
 | Fri | 67 | 1.09× | 55% | 5,530 | 7.6 | 42% |
-| Tue | 91 | 1.03× | 52% | 4,639 | 10.1 | 27% |
+| Tue | 91 | 1.03× | 52% | 4,646 | 10.1 | 27% |
 | Wed | 104 | 1.00× | 50% | 4,278 | 9.0 | 33% |
 | Thu | 104 | 0.96× | 48% | 3,688 | 9.8 | 40% |
 | Mon | 109 | 0.93× | 45% | 4,042 | 8.6 | 37% |
@@ -97,7 +97,7 @@
 
 | day_slot | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 1st post of day | 236 | 1.25× | 60% | 4,202 | 11.4 | 38% |
+| 1st post of day | 237 | 1.25× | 60% | 4,223 | 11.4 | 38% |
 | 2nd | 171 | 1.02× | 51% | 5,338 | 6.3 | 31% |
 | 3rd+ | 107 | 0.67× | 31% | 2,552 | 9.3 | 40% |
 
@@ -110,6 +110,6 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 | measure | xplatform (raw posts) | this store | match |
 |---|---:|---:|---|
 | posts (excl. retweets) | 356 | 356 | ✓ |
-| likes | 2,310 | 2,310 | ✓ |
-| views | 335,470 | 335,470 | ✓ |
+| likes | 2,309 | 2,309 | ✓ |
+| views | 335,583 | 335,583 | ✓ |
 
