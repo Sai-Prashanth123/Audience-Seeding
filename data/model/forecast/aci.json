@@ -15,9 +15,9 @@
   "inside": 0.8517110266159695
  },
  "replies": {
-  "alpha": 0.312,
+  "alpha": 0.292,
   "judged": 263,
-  "inside": 0.8212927756653993
+  "inside": 0.8174904942965779
  },
  "reposts": {
   "alpha": 0.272,
@@ -155,9 +155,9 @@
   "inside": 0.8507462686567164
  },
  "michlieben|replies": {
-  "alpha": 0.296,
+  "alpha": 0.256,
   "judged": 67,
-  "inside": 0.835820895522388
+  "inside": 0.8208955223880597
  },
  "michlieben|reposts": {
   "alpha": 0.216,

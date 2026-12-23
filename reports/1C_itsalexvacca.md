@@ -7,7 +7,7 @@
 ## Headline
 
 - Median views per post: **6,040**
-- Median X-weighted score per 1k views: **8.7**
+- Median X-weighted score per 1k views: **8.6**
 - Average niche share of engagers (posts with ≥3 captured): **26%**
 
 ## Best posts (vs own baseline)
@@ -33,7 +33,7 @@
 | long-form post | 96 | 1.26× | 57% | 2,624 | 20.4 | 22% |
 | article | 162 | 1.11× | 53% | 9,388 | 6.2 | 30% |
 | quote post | 212 | 0.98× | 50% | 5,506 | 7.0 | 24% |
-| thread | 12 | 0.92× | 45% | 1,890 | 31.4 | 40% |
+| thread | 12 | 0.93× | 45% | 1,905 | 31.4 | 40% |
 | short + media | 16 | 0.86× | 38% | 7,884 | 9.4 | 18% |
 | short text | 5 | 0.67× | 40% | 1,006 | 7.3 | 0% |
 
@@ -58,9 +58,9 @@
 | claude / claude code / code | 48 | 1.29× | 62% | 12,886 | 5.3 | 18% |
 | account / clay / ads | 83 | 1.25× | 61% | 2,937 | 17.3 | 27% |
 | outbound / outbound playbook / playbook | 42 | 0.89× | 46% | 8,730 | 4.5 | 42% |
-| email / cold / cold email | 71 | 0.86× | 43% | 4,303 | 8.7 | 40% |
+| cold / email / cold email | 71 | 0.86× | 43% | 4,303 | 8.7 | 40% |
 | pov / customers / finding | 90 | 0.80× | 41% | 5,728 | 7.7 | 27% |
-| linkedin / post / tier | 50 | 0.80× | 38% | 3,967 | 11.7 | 31% |
+| linkedin / post / tier | 50 | 0.80× | 38% | 3,974 | 11.6 | 31% |
 
 ## Length
 
@@ -77,7 +77,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 12-17 UTC | 274 | 1.21× | 57% | 6,777 | 9.6 | 26% |
 | 00-05 UTC | 6 | 1.16× | 67% | 11,882 | 4.0 | 25% |
-| 06-11 UTC | 32 | 1.14× | 56% | 2,746 | 14.2 | 35% |
+| 06-11 UTC | 32 | 1.14× | 56% | 2,767 | 14.2 | 35% |
 | 18-23 UTC | 191 | 0.79× | 43% | 5,706 | 6.3 | 22% |
 
 ## Weekday
@@ -110,5 +110,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 119 | 119 | ✓ |
 | likes | 8,615 | 8,615 | ✓ |
-| views | 997,039 | 997,039 | ✓ |
+| views | 997,098 | 997,098 | ✓ |
 

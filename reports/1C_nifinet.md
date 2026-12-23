@@ -61,7 +61,7 @@
 | did ship / cook / yep | 12 | 0.50× | 14% | 118 | 3.2 | — |
 | push / plan / views | 44 | 0.50× | 24% | 260 | 5.6 | 25% |
 | said / great / gift | 41 | 0.50× | 31% | 128 | 9.0 | 13% |
-| german / line wrong / listed | 14 | 0.10× | 0% | 130 | 2.7 | — |
+| german / line wrong / partner | 14 | 0.10× | 0% | 130 | 2.7 | — |
 
 ## Length
 
@@ -111,5 +111,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 22 | 22 | ✓ |
 | likes | 214 | 214 | ✓ |
-| views | 49,177 | 49,177 | ✓ |
+| views | 49,182 | 49,182 | ✓ |
 
