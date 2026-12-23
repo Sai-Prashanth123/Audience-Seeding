@@ -65,7 +65,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | thejcron | quotes | 1 | 100% | 1.05× |
 | thejcron | replies | 1 | 100% | 1.04× |
 | thejcron | reposts | 1 | 100% | 1.90× |
-| thejcron | views | 1 | 0% | 20.16× |
+| thejcron | views | 1 | 0% | 19.58× |
 | thejcron | xscore | 1 | 100% | 2.11× |
 | vick_mucunski | bookmarks | 2 | 100% | 1.32× |
 | vick_mucunski | likes | 2 | 100% | 1.34× |

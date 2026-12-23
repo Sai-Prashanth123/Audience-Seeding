@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T20:26:17.267129+00:00",
+ "updated_at": "2026-12-23T02:17:55.070327+00:00",
  "actions": {
   "bookmarks": {
    "enabled": false,
@@ -109,22 +109,22 @@
   "views": {
    "enabled": true,
    "tested_posts": 245,
-   "miss_raw": 2.7031675611293835,
-   "miss_adj": 2.6666269947004912,
+   "miss_raw": 2.702578872032895,
+   "miss_adj": 2.6662326691489633,
    "why": "tested on 245 live posts: typical miss 2.70x without, 2.67x with",
    "judged": 263,
    "adj": {
-    "all": -0.2591350287460365,
+    "all": -0.25763522052482285,
     "imrenat": -0.6931471805599453,
-    "itsalexvacca": -0.12112015493018047,
-    "kenny_gtm": -0.24940923354641292,
-    "michlieben": -0.13465420459794541,
-    "nifinet": -0.3499739120968969,
-    "nikolak47": -0.2984009256137962,
-    "pierreherubel": -0.4091229294771037,
-    "thejcron": -0.45256446999647687,
-    "vick_mucunski": -0.4928526960518889,
-    "vukconfidential": 0.08792733737747505
+    "itsalexvacca": -0.12022865301912114,
+    "kenny_gtm": -0.2480120739349959,
+    "michlieben": -0.13358099952403757,
+    "nifinet": -0.34824994734390213,
+    "nikolak47": -0.29719563614289235,
+    "pierreherubel": -0.40826809249185547,
+    "thejcron": -0.45123130713317583,
+    "vick_mucunski": -0.49164740658098505,
+    "vukconfidential": 0.08913495043817232
    }
   },
   "xscore": {
