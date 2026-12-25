@@ -1,14 +1,14 @@
 # 1C · What worked for @VukConfidential
 
-141 original posts from the last 365 days, each at least 48h old (26 Mar 2026 – 21 Dec 2026). 136 have enough earlier posts to compare against.
+143 original posts from the last 365 days, each at least 48h old (26 Mar 2026 – 22 Dec 2026). 138 have enough earlier posts to compare against.
 
 **How to read this.** *Median vs own baseline* compares each post's X-weighted score (replies ×5, quotes ×5, reposts ×1, likes ×0.708) with the median of the client's previous 20 posts: 1.5× means the post did 50% better than usual *for this account at that time*. *Niche share* is the share of the post's captured repliers/quoters who are in the client's seed map. Groups with ⚠ have too few posts to trust. These are associations in past data, not proof of cause.
 
 ## Headline
 
-- Median views per post: **776**
-- Median X-weighted score per 1k views: **23.4**
-- Average niche share of engagers (posts with ≥3 captured): **25%**
+- Median views per post: **756**
+- Median X-weighted score per 1k views: **24.3**
+- Average niche share of engagers (posts with ≥3 captured): **26%**
 
 ## Best posts (vs own baseline)
 
@@ -20,21 +20,21 @@
 
 ## Weakest posts (vs own baseline)
 
+- **0.1×** · 137 views · quote post, statement · [@loopsterGTM is a fun ride, must say.](https://x.com/VukConfidential/status/2135410402842587560)
 - **0.2×** · 123 views · long-form post, story · [I can buy the exact same list as my competitor, from the same vendor, on the same afternoon. That stopped being an edge a long time ago.  @j](https://x.com/VukConfidential/status/2083198592110719437)
 - **0.2×** · 424 views · article, statement · [How to Get Customers by Giving Away Your Best Work: The Playbook I've Run at 2 SaaS Tools Past $10M](https://x.com/VukConfidential/status/2116209256932487345)
 - **0.2×** · 194 views · long-form post, story · [My BS detector for every marketer (me included): talk-to-execution ratio.  Someone tells me they're "obsessed with brand building".  Great. ](https://x.com/VukConfidential/status/2123770471649022203)
 - **0.2×** · 123 views · long-form post, number / result · [Our Done-For-You lead booked one client 40 meetings in a single month, from 4,000 cold messages. The client had to hire more salespeople to ](https://x.com/VukConfidential/status/2107874275890000010)
-- **0.2×** · 784 views · quote post, statement · [Claude Code + LinkedIn to grow your pipeline:  Setup, once:  1. Ask Claude in the browser how to install Claude Code. Paste the command into](https://x.com/VukConfidential/status/2095966787208970417)
 
 ## Format
 
 | format | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | article | 19 | 1.97× | 74% | 2,895 | 10.3 | 18% |
-| quote post | 21 | 1.33× | 62% | 2,198 | 11.6 | 18% |
+| quote post | 22 | 1.26× | 59% | 1,628 | 11.6 | 18% |
 | thread | 13 | 1.07× | 50% | 447 | 40.2 | 38% |
 | long-form post | 78 | 0.98× | 47% | 666 | 29.9 | 24% |
-| short text | 5 | 0.66× | 0% | 223 | 50.9 | — |
+| short text | 6 | 0.63× | 0% | 244 | 49.0 | 33% |
 | short + media | 5 | 0.47× | 20% | 315 | 41.1 | 25% |
 
 ## Opening line (hook)
@@ -44,50 +44,50 @@
 | giveaway / comment-to-get | 14 | 2.34× | 64% | 865 | 31.4 | 22% |
 | number / result | 37 | 1.20× | 60% | 860 | 20.6 | 29% |
 | contrarian ⚠ few posts | 2 | 1.04× | 50% | 1,466 | 31.9 | 33% |
-| statement | 61 | 0.98× | 47% | 815 | 22.1 | 26% |
 | how-to / list | 9 | 0.98× | 44% | 739 | 13.3 | 33% |
+| statement | 62 | 0.96× | 47% | 800 | 22.1 | 26% |
 | story | 17 | 0.82× | 44% | 415 | 30.1 | 19% |
-| question ⚠ few posts | 1 | 0.26× | 0% | 184 | 19.2 | — |
+| question ⚠ few posts | 2 | 0.44× | 0% | 372 | 33.2 | 33% |
 
 ## Topic cluster
 
 | topic | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| gtm / job / funny | 14 | 1.99× | 77% | 1,158 | 28.2 | 35% |
-| reply / campaigns / accepted | 14 | 1.40× | 57% | 1,114 | 20.7 | 8% |
-| market / cold / cold email | 23 | 1.17× | 59% | 1,884 | 13.3 | 34% |
-| channel / mouth / word mouth | 36 | 1.04× | 51% | 614 | 21.0 | 15% |
-| outreach / claude / meetings | 29 | 1.00× | 50% | 784 | 34.5 | 28% |
-| saas / arr saas / saas runs | 7 | 0.81× | 29% | 1,049 | 11.7 | 33% |
-| linkedin / creators / posting | 15 | 0.73× | 29% | 315 | 39.1 | 31% |
-| happens / content / rank ⚠ few posts | 3 | 0.47× | 33% | 484 | 25.3 | — |
+| gtm / loopstergtm / signals | 13 | 1.73× | 62% | 711 | 30.5 | 33% |
+| reply / rate / acceptance | 20 | 1.40× | 58% | 806 | 22.7 | 8% |
+| arr / marketing / lost | 22 | 1.30× | 67% | 946 | 21.4 | 39% |
+| email / cold email / cold | 16 | 1.20× | 53% | 853 | 14.6 | 29% |
+| word mouth / mouth / word | 41 | 0.98× | 48% | 733 | 19.2 | 21% |
+| linkedin / linkedin outreach / outreach | 19 | 0.84× | 39% | 378 | 37.9 | 17% |
+| saas / saas runs / arr saas ⚠ few posts | 3 | 0.74× | 33% | 2,895 | 6.0 | — |
+| list / true / step | 9 | 0.58× | 22% | 179 | 37.3 | — |
 
 ## Length
 
 | length | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| <100 chars | 23 | 1.79× | 61% | 2,270 | 12.4 | 18% |
+| <100 chars | 24 | 1.49× | 58% | 2,166 | 13.0 | 18% |
 | 281-1,000 | 42 | 1.07× | 50% | 595 | 34.6 | 24% |
 | 1,000+ | 68 | 1.01× | 52% | 766 | 20.6 | 28% |
-| 100-280 | 8 | 0.49× | 0% | 264 | 43.2 | — |
+| 100-280 | 9 | 0.51× | 0% | 305 | 45.2 | 33% |
 
 ## Posting time
 
 | hour_block | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | 06-11 UTC | 11 | 1.32× | 50% | 308 | 41.1 | 39% |
-| 18-23 UTC | 28 | 1.16× | 57% | 1,386 | 13.1 | 39% |
-| 12-17 UTC | 102 | 1.00× | 50% | 758 | 24.8 | 21% |
+| 18-23 UTC | 29 | 1.02× | 55% | 860 | 13.3 | 38% |
+| 12-17 UTC | 103 | 1.00× | 50% | 739 | 25.3 | 21% |
 
 ## Weekday
 
 | weekday | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| Mon | 23 | 1.77× | 70% | 1,005 | 22.1 | 35% |
+| Mon | 23 | 1.77× | 70% | 1,019 | 22.1 | 35% |
 | Sun ⚠ few posts | 3 | 1.64× | 100% | 3,776 | 7.7 | — |
 | Wed | 29 | 1.17× | 54% | 711 | 28.4 | 19% |
-| Tue | 30 | 0.95× | 39% | 853 | 20.9 | 30% |
-| Fri | 24 | 0.90× | 50% | 554 | 19.5 | 27% |
+| Tue | 32 | 0.92× | 37% | 833 | 21.8 | 30% |
+| Fri | 24 | 0.90× | 50% | 556 | 19.5 | 27% |
 | Thu | 31 | 0.86× | 45% | 479 | 33.2 | 17% |
 | Sat ⚠ few posts | 1 | 0.76× | 0% | 355 | 48.1 | — |
 
@@ -95,8 +95,8 @@
 
 | day_slot | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 2nd | 11 | 1.14× | 55% | 447 | 52.6 | 35% |
-| 1st post of day | 127 | 1.01× | 52% | 813 | 20.5 | 25% |
+| 1st post of day | 128 | 1.01× | 51% | 806 | 20.6 | 25% |
+| 2nd | 12 | 1.01× | 50% | 503 | 50.7 | 35% |
 | 3rd+ ⚠ few posts | 3 | 0.62× | 33% | 378 | 40.2 | 17% |
 
 X's published ranker shows a 2nd post by the same author to a viewer in the same session at ×0.625 and a 3rd at ×0.4375, so later same-day posts are expected to do worse.
