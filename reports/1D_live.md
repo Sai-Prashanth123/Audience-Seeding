@@ -7,13 +7,13 @@ Each pilot-client post was scored **within its first hours, before its outcome w
 | imrenat | 26 | — | 36% of 14 |
 | itsalexvacca | 87 | 0.32 | 81% of 26 |
 | kenny_gtm | 84 | 0.46 | 63% of 60 |
-| michlieben | 90 | 0.30 | 61% of 44 |
+| michlieben | 91 | 0.31 | 62% of 45 |
 | nifinet | 7 | 0.38 | 33% of 3 |
 | nikolak47 | 15 | 0.13 | 100% of 9 |
 | pierreherubel | 15 | 0.03 | 54% of 13 |
 | thejcron | 1 | — | 0% of 1 |
 | vick_mucunski | 3 | — | — |
-| vukconfidential | 41 | 0.22 | 62% of 26 |
+| vukconfidential | 42 | 0.27 | 62% of 26 |
 
-369 posts evaluated so far (06 Nov – 24 Dec). The plan runs this for two weeks before judging it.
+371 posts evaluated so far (06 Nov – 24 Dec). The plan runs this for two weeks before judging it.
 
