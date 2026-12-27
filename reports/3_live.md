@@ -4,13 +4,13 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 
 | client | action | posts | inside the 80% range | typical miss |
 |---|---|---:|---:|---:|
-| ALL | bookmarks | 323 | 79% | 2.59× |
-| ALL | likes | 323 | 83% | 2.13× |
-| ALL | quotes | 323 | 85% | 1.30× |
-| ALL | replies | 323 | 80% | 1.78× |
-| ALL | reposts | 323 | 83% | 1.88× |
-| ALL | views | 323 | 79% | 2.56× |
-| ALL | xscore | 323 | 82% | 2.06× |
+| ALL | bookmarks | 324 | 79% | 2.59× |
+| ALL | likes | 324 | 83% | 2.13× |
+| ALL | quotes | 324 | 85% | 1.30× |
+| ALL | replies | 324 | 80% | 1.78× |
+| ALL | reposts | 324 | 83% | 1.87× |
+| ALL | views | 324 | 79% | 2.56× |
+| ALL | xscore | 324 | 82% | 2.06× |
 | imrenat | bookmarks | 29 | 90% | 1.15× |
 | imrenat | likes | 29 | 90% | 1.73× |
 | imrenat | quotes | 29 | 100% | 1.01× |
@@ -74,10 +74,10 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | vick_mucunski | reposts | 3 | 100% | 1.27× |
 | vick_mucunski | views | 3 | 33% | 3.98× |
 | vick_mucunski | xscore | 3 | 100% | 1.66× |
-| vukconfidential | bookmarks | 41 | 78% | 2.14× |
-| vukconfidential | likes | 41 | 85% | 1.63× |
-| vukconfidential | quotes | 41 | 85% | 1.28× |
-| vukconfidential | replies | 41 | 78% | 1.78× |
-| vukconfidential | reposts | 41 | 88% | 1.58× |
-| vukconfidential | views | 41 | 78% | 2.21× |
-| vukconfidential | xscore | 41 | 83% | 1.90× |
+| vukconfidential | bookmarks | 42 | 79% | 2.13× |
+| vukconfidential | likes | 42 | 83% | 1.66× |
+| vukconfidential | quotes | 42 | 86% | 1.28× |
+| vukconfidential | replies | 42 | 79% | 1.77× |
+| vukconfidential | reposts | 42 | 88% | 1.58× |
+| vukconfidential | views | 42 | 76% | 2.24× |
+| vukconfidential | xscore | 42 | 81% | 1.93× |
