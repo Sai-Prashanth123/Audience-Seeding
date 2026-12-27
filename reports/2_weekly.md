@@ -15,10 +15,10 @@ Lists started 07 Nov 2026. Treatment clients get the daily Engage list; control 
 
 | | before | after | change |
 |---|---:|---:|---:|
-| treatment | 18% | 16% | -1.3% |
+| treatment | 18% | 16% | -1.8% |
 | control | 14% | 2% | -11.5% |
 
-**Effect: +10.2% points.** 3 vs 3 clients: direction, not proof.
+**Effect: +9.7% points.** 3 vs 3 clients: direction, not proof.
 
 ## Engagers per client and week
 

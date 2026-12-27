@@ -1,25 +1,25 @@
 {
- "updated_at": "2026-12-27T01:30:00.736145+00:00",
+ "updated_at": "2026-12-27T06:43:15.014559+00:00",
  "actions": {
   "bookmarks": {
    "enabled": false,
    "tested_posts": 300,
-   "miss_raw": 2.552401715196515,
-   "miss_adj": 2.5773444052434624,
+   "miss_raw": 2.552139923175168,
+   "miss_adj": 2.577080054926841,
    "why": "tested on 300 live posts: typical miss 2.55x without, 2.58x with",
    "judged": 318,
    "adj": {
-    "all": -0.2846652771771004,
-    "imrenat": -0.15385781246200356,
-    "itsalexvacca": -0.05028624743299684,
-    "kenny_gtm": -0.2717686060244889,
-    "michlieben": -0.49093833043590096,
-    "nifinet": -0.3050595169150533,
-    "nikolak47": -0.2804028809962295,
-    "pierreherubel": -0.46106678158135805,
-    "thejcron": -0.34716413449512173,
-    "vick_mucunski": -0.1915438663426226,
-    "vukconfidential": -0.20352522822619623
+    "all": -0.28426016728361947,
+    "imrenat": -0.15372318072146934,
+    "itsalexvacca": -0.05017620907583925,
+    "kenny_gtm": -0.2707490185251277,
+    "michlieben": -0.4908288228836962,
+    "nifinet": -0.30481697341302144,
+    "nikolak47": -0.28007732291335913,
+    "pierreherubel": -0.4608372561215336,
+    "thejcron": -0.34680403681202765,
+    "vick_mucunski": -0.19124562311502377,
+    "vukconfidential": -0.2034043642167797
    }
   },
   "likes": {
@@ -109,22 +109,22 @@
   "views": {
    "enabled": true,
    "tested_posts": 300,
-   "miss_raw": 2.5805105621045583,
-   "miss_adj": 2.532875078967039,
+   "miss_raw": 2.5798131833771114,
+   "miss_adj": 2.5323219865159006,
    "why": "tested on 300 live posts: typical miss 2.58x without, 2.53x with",
    "judged": 318,
    "adj": {
-    "all": -0.342238650522604,
+    "all": -0.3408347700196941,
     "imrenat": -0.6931471805599453,
-    "itsalexvacca": -0.07889634695949393,
-    "kenny_gtm": -0.19417952431386756,
-    "michlieben": -0.3458609676412723,
-    "nifinet": -0.34659315888616976,
-    "nikolak47": -0.27118719340625075,
-    "pierreherubel": -0.45604693383127864,
-    "thejcron": -0.5264343560200924,
-    "vick_mucunski": -0.659541161229398,
-    "vukconfidential": -0.22482162829186475
+    "itsalexvacca": -0.07788819313012402,
+    "kenny_gtm": -0.19342239650931797,
+    "michlieben": -0.3438833797318918,
+    "nifinet": -0.34575264104375364,
+    "nikolak47": -0.27005899423742946,
+    "pierreherubel": -0.45485232664771985,
+    "thejcron": -0.5251864622397281,
+    "vick_mucunski": -0.6585076198148617,
+    "vukconfidential": -0.2241613659505401
    }
   },
   "xscore": {
