@@ -1,38 +1,38 @@
 {
  "bookmarks": {
-  "alpha": 0.114,
-  "judged": 318,
-  "inside": 0.7830188679245284
+  "alpha": 0.118,
+  "judged": 319,
+  "inside": 0.7836990595611285
  },
  "likes": {
-  "alpha": 0.392,
-  "judged": 318,
-  "inside": 0.8301886792452831
+  "alpha": 0.376,
+  "judged": 319,
+  "inside": 0.8275862068965517
  },
  "quotes": {
-  "alpha": 0.492,
-  "judged": 318,
-  "inside": 0.8459119496855346
+  "alpha": 0.496,
+  "judged": 319,
+  "inside": 0.8463949843260188
  },
  "replies": {
-  "alpha": 0.212,
-  "judged": 318,
-  "inside": 0.8018867924528302
+  "alpha": 0.216,
+  "judged": 319,
+  "inside": 0.8025078369905956
  },
  "reposts": {
-  "alpha": 0.392,
-  "judged": 318,
-  "inside": 0.8301886792452831
+  "alpha": 0.396,
+  "judged": 319,
+  "inside": 0.8307210031347962
  },
  "views": {
-  "alpha": 0.132,
-  "judged": 318,
-  "inside": 0.789308176100629
+  "alpha": 0.136,
+  "judged": 319,
+  "inside": 0.7899686520376176
  },
  "xscore": {
-  "alpha": 0.372,
-  "judged": 318,
-  "inside": 0.8270440251572327
+  "alpha": 0.376,
+  "judged": 319,
+  "inside": 0.8275862068965517
  },
  "imrenat|bookmarks": {
   "alpha": 0.304,

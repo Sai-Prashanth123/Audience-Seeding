@@ -4,19 +4,19 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 
 | client | action | posts | inside the 80% range | typical miss |
 |---|---|---:|---:|---:|
-| ALL | bookmarks | 318 | 78% | 2.60× |
-| ALL | likes | 318 | 83% | 2.13× |
-| ALL | quotes | 318 | 85% | 1.30× |
-| ALL | replies | 318 | 80% | 1.77× |
-| ALL | reposts | 318 | 83% | 1.88× |
-| ALL | views | 318 | 79% | 2.56× |
-| ALL | xscore | 318 | 83% | 2.05× |
+| ALL | bookmarks | 319 | 78% | 2.60× |
+| ALL | likes | 319 | 83% | 2.13× |
+| ALL | quotes | 319 | 85% | 1.30× |
+| ALL | replies | 319 | 80% | 1.77× |
+| ALL | reposts | 319 | 83% | 1.87× |
+| ALL | views | 319 | 79% | 2.56× |
+| ALL | xscore | 319 | 83% | 2.05× |
 | imrenat | bookmarks | 28 | 89% | 1.15× |
 | imrenat | likes | 28 | 89% | 1.75× |
 | imrenat | quotes | 28 | 100% | 1.01× |
 | imrenat | replies | 28 | 75% | 1.25× |
 | imrenat | reposts | 28 | 93% | 1.08× |
-| imrenat | views | 28 | 82% | 2.87× |
+| imrenat | views | 28 | 82% | 2.86× |
 | imrenat | xscore | 28 | 82% | 2.27× |
 | itsalexvacca | bookmarks | 75 | 77% | 3.73× |
 | itsalexvacca | likes | 75 | 80% | 2.83× |
@@ -35,17 +35,17 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | michlieben | bookmarks | 80 | 78% | 2.67× |
 | michlieben | likes | 80 | 84% | 2.10× |
 | michlieben | quotes | 80 | 80% | 1.29× |
-| michlieben | replies | 80 | 80% | 1.77× |
+| michlieben | replies | 80 | 80% | 1.78× |
 | michlieben | reposts | 80 | 82% | 1.93× |
-| michlieben | views | 80 | 80% | 2.26× |
+| michlieben | views | 80 | 80% | 2.25× |
 | michlieben | xscore | 80 | 84% | 1.87× |
-| nifinet | bookmarks | 6 | 100% | 1.40× |
-| nifinet | likes | 6 | 83% | 1.93× |
-| nifinet | quotes | 6 | 100% | 1.01× |
-| nifinet | replies | 6 | 100% | 1.38× |
-| nifinet | reposts | 6 | 100% | 1.12× |
-| nifinet | views | 6 | 100% | 1.58× |
-| nifinet | xscore | 6 | 83% | 2.22× |
+| nifinet | bookmarks | 7 | 100% | 1.57× |
+| nifinet | likes | 7 | 71% | 2.04× |
+| nifinet | quotes | 7 | 100% | 1.01× |
+| nifinet | replies | 7 | 100% | 1.34× |
+| nifinet | reposts | 7 | 100% | 1.10× |
+| nifinet | views | 7 | 100% | 1.85× |
+| nifinet | xscore | 7 | 86% | 2.05× |
 | nikolak47 | bookmarks | 2 | 100% | 1.30× |
 | nikolak47 | likes | 2 | 100% | 1.03× |
 | nikolak47 | quotes | 2 | 100% | 1.46× |
