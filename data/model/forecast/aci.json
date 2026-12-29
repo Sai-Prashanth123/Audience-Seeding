@@ -25,9 +25,9 @@
   "inside": 0.8368580060422961
  },
  "views": {
-  "alpha": 0.124,
+  "alpha": 0.144,
   "judged": 331,
-  "inside": 0.7885196374622356
+  "inside": 0.7915407854984894
  },
  "xscore": {
   "alpha": 0.344,
@@ -200,9 +200,9 @@
   "inside": 0.8809523809523809
  },
  "vukconfidential|views": {
-  "alpha": 0.136,
+  "alpha": 0.176,
   "judged": 42,
-  "inside": 0.7619047619047619
+  "inside": 0.7857142857142857
  },
  "vukconfidential|xscore": {
   "alpha": 0.216,

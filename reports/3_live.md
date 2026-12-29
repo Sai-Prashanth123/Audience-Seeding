@@ -4,7 +4,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 
 | client | action | posts | inside the 80% range | typical miss |
 |---|---|---:|---:|---:|
-| ALL | bookmarks | 331 | 78% | 2.56× |
+| ALL | bookmarks | 331 | 78% | 2.55× |
 | ALL | likes | 331 | 82% | 2.10× |
 | ALL | quotes | 331 | 85% | 1.30× |
 | ALL | replies | 331 | 80% | 1.77× |
@@ -28,9 +28,9 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | kenny_gtm | bookmarks | 77 | 75% | 2.84× |
 | kenny_gtm | likes | 77 | 83% | 2.05× |
 | kenny_gtm | quotes | 77 | 90% | 1.28× |
-| kenny_gtm | replies | 77 | 79% | 1.88× |
+| kenny_gtm | replies | 77 | 79% | 1.89× |
 | kenny_gtm | reposts | 77 | 84% | 1.93× |
-| kenny_gtm | views | 77 | 82% | 2.53× |
+| kenny_gtm | views | 77 | 82% | 2.52× |
 | kenny_gtm | xscore | 77 | 83% | 2.05× |
 | michlieben | bookmarks | 82 | 78% | 2.60× |
 | michlieben | likes | 82 | 84% | 2.07× |
@@ -79,5 +79,5 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | vukconfidential | quotes | 42 | 86% | 1.28× |
 | vukconfidential | replies | 42 | 79% | 1.77× |
 | vukconfidential | reposts | 42 | 88% | 1.58× |
-| vukconfidential | views | 42 | 76% | 2.16× |
+| vukconfidential | views | 42 | 79% | 2.16× |
 | vukconfidential | xscore | 42 | 81% | 1.92× |

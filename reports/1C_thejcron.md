@@ -96,5 +96,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 2 | 2 | ✓ |
 | likes | 4 | 4 | ✓ |
-| views | 128 | 128 | ✓ |
+| views | 129 | 129 | ✓ |
 
