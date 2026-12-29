@@ -4,7 +4,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 
 | client | action | posts | inside the 80% range | typical miss |
 |---|---|---:|---:|---:|
-| ALL | bookmarks | 331 | 78% | 2.55× |
+| ALL | bookmarks | 331 | 79% | 2.55× |
 | ALL | likes | 331 | 82% | 2.10× |
 | ALL | quotes | 331 | 85% | 1.30× |
 | ALL | replies | 331 | 80% | 1.77× |
@@ -16,7 +16,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | imrenat | quotes | 32 | 100% | 1.01× |
 | imrenat | replies | 32 | 78% | 1.24× |
 | imrenat | reposts | 32 | 94% | 1.07× |
-| imrenat | views | 32 | 84% | 2.64× |
+| imrenat | views | 32 | 84% | 2.65× |
 | imrenat | xscore | 32 | 84% | 2.12× |
 | itsalexvacca | bookmarks | 77 | 78% | 3.75× |
 | itsalexvacca | likes | 77 | 81% | 2.83× |
@@ -32,7 +32,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | kenny_gtm | reposts | 77 | 84% | 1.93× |
 | kenny_gtm | views | 77 | 82% | 2.52× |
 | kenny_gtm | xscore | 77 | 83% | 2.05× |
-| michlieben | bookmarks | 82 | 78% | 2.60× |
+| michlieben | bookmarks | 82 | 79% | 2.59× |
 | michlieben | likes | 82 | 84% | 2.07× |
 | michlieben | quotes | 82 | 80% | 1.28× |
 | michlieben | replies | 82 | 79% | 1.81× |
@@ -44,7 +44,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | nifinet | quotes | 8 | 100% | 1.01× |
 | nifinet | replies | 8 | 100% | 1.32× |
 | nifinet | reposts | 8 | 100% | 1.09× |
-| nifinet | views | 8 | 100% | 1.78× |
+| nifinet | views | 8 | 100% | 1.80× |
 | nifinet | xscore | 8 | 88% | 2.10× |
 | nikolak47 | bookmarks | 2 | 100% | 1.30× |
 | nikolak47 | likes | 2 | 100% | 1.03× |
@@ -80,4 +80,4 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | vukconfidential | replies | 42 | 79% | 1.77× |
 | vukconfidential | reposts | 42 | 88% | 1.58× |
 | vukconfidential | views | 42 | 79% | 2.16× |
-| vukconfidential | xscore | 42 | 81% | 1.92× |
+| vukconfidential | xscore | 42 | 81% | 1.91× |
