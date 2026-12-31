@@ -33,7 +33,7 @@
 | long-form post | 9 | 2.01× | 67% | 2,459 | 5.4 | — |
 | article | 10 | 1.27× | 80% | 5,628 | 2.3 | — |
 | quote post | 10 | 0.87× | 30% | 3,362 | 2.4 | — |
-| short text ⚠ few posts | 3 | 0.43× | 0% | 99 | 14.3 | — |
+| short text ⚠ few posts | 3 | 0.47× | 0% | 99 | 14.3 | — |
 | thread ⚠ few posts | 1 | — | — | 446 | 21.4 | — |
 
 ## Opening line (hook)
@@ -59,7 +59,7 @@
 | <100 chars | 10 | 1.27× | 80% | 5,628 | 2.3 | — |
 | 281-1,000 | 12 | 0.96× | 44% | 2,656 | 5.1 | — |
 | 1,000+ | 7 | 0.84× | 43% | 3,502 | 2.1 | — |
-| 100-280 ⚠ few posts | 4 | 0.43× | 0% | 102 | 17.8 | — |
+| 100-280 ⚠ few posts | 4 | 0.47× | 0% | 102 | 17.8 | — |
 
 ## Posting time
 
@@ -95,6 +95,6 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 | measure | xplatform (raw posts) | this store | match |
 |---|---:|---:|---|
 | posts (excl. retweets) | 2 | 2 | ✓ |
-| likes | 4 | 4 | ✓ |
+| likes | 5 | 5 | ✓ |
 | views | 130 | 130 | ✓ |
 

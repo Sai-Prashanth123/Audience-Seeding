@@ -58,7 +58,7 @@
 | test / meetings / upgrade | 18 | 1.12× | 53% | 451 | 21.2 | — |
 | customers / month / stack | 27 | 1.06× | 52% | 491 | 22.1 | 11% |
 | churn / day / weeks | 24 | 1.01× | 50% | 576 | 19.8 | — |
-| moat / distribution / ads | 5 | 0.93× | 50% | 75 | 30.8 | — |
+| moat / distribution / ads | 5 | 0.93× | 50% | 80 | 30.8 | — |
 | honest / offers / wanted | 14 | 0.76× | 46% | 663 | 20.8 | — |
 
 ## Length

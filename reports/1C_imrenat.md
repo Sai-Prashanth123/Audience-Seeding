@@ -6,13 +6,13 @@
 
 ## Headline
 
-- Median views per post: **51**
+- Median views per post: **52**
 - Median X-weighted score per 1k views: **0.0**
 - Niche share: not enough captured engagers
 
 ## Best posts (vs own baseline)
 
-- **21.2×** · 40 views · short text, statement · [You're selling an AI sales agent.  The CRO cares about revenue. RevOps cares about Salesforce integrations. The sales rep cares about gettin](https://x.com/imrenat/status/2135495613907374202)
+- **21.2×** · 43 views · short text, statement · [You're selling an AI sales agent.  The CRO cares about revenue. RevOps cares about Salesforce integrations. The sales rep cares about gettin](https://x.com/imrenat/status/2135495613907374202)
 - **16.1×** · 54 views · short text, statement · [As AI-generated video gets better, I think we'll become increasingly interested in seeing the actual people building the products we're bein](https://x.com/imrenat/status/2132974012573880437)
 - **8.5×** · 4,526 views · short + media, how-to / list · [how to pull off a viral saas launch (from someone who's launched 100+ startups): ](https://x.com/imrenat/status/2053846258096472429)
 - **8.1×** · 51 views · short text, statement · [Some AI startups should spend a week explaining what the hell their product does before spending six weeks producing a launch video.](https://x.com/imrenat/status/2135057965434683568)
@@ -31,8 +31,8 @@
 | format | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | thread ⚠ few posts | 2 | 3.53× | 100% | 4,480 | 8.5 | — |
-| short text | 22 | 1.00× | 36% | 46 | 0.0 | — |
-| long-form post | 6 | 0.50× | 25% | 25 | 2.8 | — |
+| short text | 22 | 1.00× | 36% | 47 | 0.0 | — |
+| long-form post | 6 | 0.50× | 25% | 26 | 2.8 | — |
 | short + media | 6 | 0.18× | 40% | 111 | 6.7 | — |
 | quote post | 12 | 0.08× | 14% | 110 | 0.0 | — |
 
@@ -41,26 +41,26 @@
 | hook | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | how-to / list ⚠ few posts | 4 | 3.71× | 50% | 202 | 27.5 | — |
-| story | 5 | 1.68× | 50% | 51 | 13.7 | — |
-| number / result | 8 | 1.00× | 20% | 67 | 2.9 | — |
+| story | 5 | 1.68× | 50% | 54 | 13.7 | — |
+| number / result | 8 | 1.00× | 20% | 68 | 2.9 | — |
 | question ⚠ few posts | 3 | 0.64× | 50% | 114 | 0.0 | — |
-| statement | 27 | 0.00× | 27% | 40 | 0.0 | — |
+| statement | 27 | 0.00× | 27% | 43 | 0.0 | — |
 | contrarian ⚠ few posts | 1 | — | — | 295 | 7.2 | — |
 
 ## Topic cluster
 
 | topic | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| human / video / ai | 11 | 0.54× | 33% | 39 | 0.0 | — |
+| human / video / ai | 11 | 0.54× | 33% | 42 | 0.0 | — |
 | launch / launch video / startups | 19 | 0.18× | 31% | 79 | 3.3 | — |
-| ai / saas / marketing | 18 | 0.00× | 33% | 52 | 0.0 | — |
+| ai / saas / marketing | 18 | 0.00× | 33% | 54 | 0.0 | — |
 
 ## Length
 
 | length | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | 281-1,000 | 9 | 0.50× | 25% | 28 | 0.0 | — |
-| 100-280 | 28 | 0.18× | 35% | 52 | 0.0 | — |
+| 100-280 | 28 | 0.18× | 35% | 54 | 0.0 | — |
 | 1,000+ ⚠ few posts | 1 | 0.08× | 0% | 323 | 2.2 | — |
 | <100 chars | 10 | 0.00× | 33% | 73 | 0.0 | — |
 
@@ -69,28 +69,28 @@
 | hour_block | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | 18-23 UTC | 19 | 1.00× | 36% | 54 | 2.2 | — |
-| 06-11 UTC | 8 | 0.14× | 33% | 49 | 0.0 | — |
-| 00-05 UTC ⚠ few posts | 3 | 0.00× | 0% | 39 | 0.0 | — |
-| 12-17 UTC | 18 | 0.00× | 33% | 53 | 0.0 | — |
+| 06-11 UTC | 8 | 0.14× | 33% | 50 | 0.0 | — |
+| 00-05 UTC ⚠ few posts | 3 | 0.00× | 0% | 42 | 0.0 | — |
+| 12-17 UTC | 18 | 0.00× | 33% | 54 | 0.0 | — |
 
 ## Weekday
 
 | weekday | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
 | Tue | 8 | 1.80× | 50% | 77 | 4.4 | — |
-| Wed | 13 | 1.75× | 50% | 52 | 0.0 | — |
+| Wed | 13 | 1.75× | 50% | 55 | 0.0 | — |
 | Mon | 7 | 1.00× | 43% | 77 | 9.2 | — |
 | Fri | 7 | 0.18× | 0% | 28 | 2.6 | — |
-| Thu | 6 | 0.00× | 0% | 53 | 0.0 | — |
-| Sun ⚠ few posts | 4 | 0.00× | 0% | 40 | 0.0 | — |
-| Sat ⚠ few posts | 3 | — | — | 31 | 0.0 | — |
+| Thu | 6 | 0.00× | 0% | 56 | 0.0 | — |
+| Sun ⚠ few posts | 4 | 0.00× | 0% | 42 | 0.0 | — |
+| Sat ⚠ few posts | 3 | — | — | 34 | 0.0 | — |
 
 ## Same-day position
 
 | day_slot | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 3rd+ | 10 | 1.00× | 0% | 36 | 0.0 | — |
-| 2nd | 14 | 0.08× | 30% | 56 | 1.1 | — |
+| 3rd+ | 10 | 1.00× | 0% | 38 | 0.0 | — |
+| 2nd | 14 | 0.08× | 30% | 59 | 1.1 | — |
 | 1st post of day | 24 | 0.07× | 38% | 71 | 1.3 | — |
 
 X's published ranker shows a 2nd post by the same author to a viewer in the same session at ×0.625 and a 3rd at ×0.4375, so later same-day posts are expected to do worse.

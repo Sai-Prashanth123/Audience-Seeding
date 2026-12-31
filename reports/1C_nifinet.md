@@ -1,13 +1,13 @@
 # 1C · What worked for @nifinet
 
-295 original posts from the last 365 days, each at least 48h old (30 Dec 2025 – 26 Dec 2026). 241 have enough earlier posts to compare against.
+294 original posts from the last 365 days, each at least 48h old (04 Jan 2026 – 26 Dec 2026). 242 have enough earlier posts to compare against.
 
 **How to read this.** *Median vs own baseline* compares each post's X-weighted score (replies ×5, quotes ×5, reposts ×1, likes ×0.708) with the median of the client's previous 20 posts: 1.5× means the post did 50% better than usual *for this account at that time*. *Niche share* is the share of the post's captured repliers/quoters who are in the client's seed map. Groups with ⚠ have too few posts to trust. These are associations in past data, not proof of cause.
 
 ## Headline
 
-- Median views per post: **339**
-- Median X-weighted score per 1k views: **7.9**
+- Median views per post: **350**
+- Median X-weighted score per 1k views: **8.0**
 - Average niche share of engagers (posts with ≥3 captured): **15%**
 
 ## Best posts (vs own baseline)
@@ -20,9 +20,9 @@
 
 ## Weakest posts (vs own baseline)
 
+- **0.0×** · 79 views · quote post, statement · [🎯🎯](https://x.com/nifinet/status/2009164161968971877)
 - **0.0×** · 47 views · short text, story · [Our teams now ships:  - For humans: UX - For agencies: API - For agents: CLI  I’ve been digging the latter since December, and didn’t really](https://x.com/nifinet/status/2036322334580134298)
 - **0.0×** · 36 views · quote post, statement · [AI enabled FTW](https://x.com/nifinet/status/2037406655453811143)
-- **0.0×** · 62 views · quote post, statement · [Warm/cold outbound with Claude or Openclaw:    ](https://x.com/nifinet/status/2039566350935273813)
 - **0.0×** · 45 views · short text, statement · [There are 2 types of GTM engineers:  1. The one that think they use Claude code  2. The one that actually use Claude code   IFYKYK](https://x.com/nifinet/status/2037815189010104716)
 - **0.0×** · 51 views · short text, statement · [Everyday with token leftovers on your Claude subscription = missed opportunities](https://x.com/nifinet/status/2039231277438492839)
 
@@ -35,7 +35,7 @@
 | short + media | 33 | 1.07× | 50% | 95 | 21.1 | 9% |
 | long-form post | 51 | 1.00× | 48% | 769 | 12.6 | 13% |
 | short text | 29 | 0.66× | 33% | 58 | 7.8 | — |
-| quote post | 129 | 0.46× | 25% | 220 | 5.2 | 7% |
+| quote post | 128 | 0.43× | 24% | 227 | 5.3 | 7% |
 
 ## Opening line (hook)
 
@@ -46,7 +46,7 @@
 | how-to / list | 5 | 2.07× | 50% | 146 | 10.2 | — |
 | number / result | 31 | 1.00× | 45% | 185 | 14.7 | 25% |
 | question | 6 | 1.00× | 0% | 88 | 21.3 | — |
-| statement | 218 | 0.96× | 46% | 383 | 7.2 | 16% |
+| statement | 217 | 0.92× | 46% | 385 | 7.2 | 16% |
 | story | 15 | 0.87× | 43% | 559 | 8.0 | 0% |
 | contrarian | 9 | 0.52× | 0% | 199 | 11.8 | — |
 
@@ -54,14 +54,14 @@
 
 | topic | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| signal based / based / based outbound | 18 | 4.60× | 94% | 8,552 | 4.6 | 29% |
-| claude / claude code / code | 32 | 2.15× | 63% | 1,044 | 8.4 | 11% |
-| le / est / les | 7 | 2.00× | 57% | 185 | 17.0 | — |
-| leads / email / website | 37 | 1.37× | 57% | 1,354 | 8.6 | 11% |
-| signals / email / signal | 54 | 0.98× | 44% | 1,222 | 10.5 | 11% |
-| ai / agencies / agency | 54 | 0.75× | 45% | 183 | 7.3 | — |
-| said / laptop / screen | 77 | 0.34× | 19% | 131 | 6.9 | 13% |
-| german / line wrong / starter | 16 | 0.10× | 0% | 132 | 2.6 | — |
+| outbound / signal based / based outbound | 21 | 2.53× | 75% | 7,673 | 4.0 | 29% |
+| claude / claude code / code | 31 | 2.15× | 64% | 974 | 7.7 | 11% |
+| email / signals / linkedin | 56 | 1.17× | 54% | 1,312 | 10.5 | 11% |
+| ai / prompt / building ai | 41 | 1.11× | 50% | 243 | 10.0 | 0% |
+| agency / agencies / agents | 36 | 1.00× | 48% | 214 | 7.6 | — |
+| intent / views / demo | 29 | 0.63× | 41% | 215 | 9.9 | 25% |
+| said / started / screen | 64 | 0.37× | 18% | 132 | 6.8 | 13% |
+| german / line wrong / listed | 16 | 0.10× | 0% | 132 | 2.6 | — |
 
 ## Length
 
@@ -69,7 +69,7 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 281-1,000 | 45 | 1.64× | 64% | 573 | 11.4 | 6% |
 | 1,000+ | 60 | 0.99× | 49% | 1,410 | 10.4 | 19% |
-| <100 chars | 120 | 0.95× | 41% | 237 | 5.3 | 17% |
+| <100 chars | 119 | 0.89× | 41% | 239 | 5.3 | 17% |
 | 100-280 | 70 | 0.47× | 33% | 174 | 8.1 | 17% |
 
 ## Posting time
@@ -78,14 +78,14 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 12-17 UTC | 112 | 1.33× | 53% | 541 | 9.7 | 8% |
 | 18-23 UTC | 96 | 1.08× | 51% | 1,238 | 7.8 | 17% |
-| 06-11 UTC | 70 | 0.48× | 29% | 151 | 9.0 | 25% |
+| 06-11 UTC | 69 | 0.46× | 28% | 152 | 9.0 | 25% |
 | 00-05 UTC | 17 | 0.00× | 8% | 118 | 0.0 | — |
 
 ## Weekday
 
 | weekday | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| Tue | 49 | 1.62× | 55% | 710 | 6.5 | 7% |
+| Tue | 48 | 1.62× | 55% | 816 | 6.8 | 7% |
 | Wed | 46 | 1.30× | 55% | 425 | 11.6 | 13% |
 | Mon | 41 | 1.20× | 54% | 2,141 | 7.2 | 21% |
 | Thu | 47 | 0.83× | 33% | 557 | 7.7 | 25% |
@@ -97,8 +97,8 @@
 
 | day_slot | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 2nd | 64 | 1.05× | 50% | 208 | 8.0 | 16% |
-| 1st post of day | 192 | 0.89× | 45% | 632 | 7.8 | 14% |
+| 2nd | 64 | 1.00× | 49% | 208 | 8.0 | 16% |
+| 1st post of day | 191 | 0.89× | 45% | 642 | 7.8 | 14% |
 | 3rd+ | 39 | 0.50× | 34% | 132 | 9.9 | — |
 
 X's published ranker shows a 2nd post by the same author to a viewer in the same session at ×0.625 and a 3rd at ×0.4375, so later same-day posts are expected to do worse.
@@ -111,5 +111,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 22 | 22 | ✓ |
 | likes | 214 | 214 | ✓ |
-| views | 49,224 | 49,224 | ✓ |
+| views | 49,226 | 49,226 | ✓ |
 

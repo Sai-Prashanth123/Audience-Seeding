@@ -4,13 +4,13 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 
 | client | action | posts | inside the 80% range | typical miss |
 |---|---|---:|---:|---:|
-| ALL | bookmarks | 346 | 78% | 2.55× |
-| ALL | likes | 346 | 81% | 2.10× |
-| ALL | quotes | 346 | 85% | 1.31× |
-| ALL | replies | 346 | 80% | 1.79× |
-| ALL | reposts | 346 | 84% | 1.85× |
-| ALL | views | 346 | 79% | 2.53× |
-| ALL | xscore | 346 | 81% | 2.05× |
+| ALL | bookmarks | 347 | 78% | 2.55× |
+| ALL | likes | 347 | 81% | 2.10× |
+| ALL | quotes | 347 | 85% | 1.31× |
+| ALL | replies | 347 | 80% | 1.79× |
+| ALL | reposts | 347 | 84% | 1.85× |
+| ALL | views | 347 | 80% | 2.53× |
+| ALL | xscore | 347 | 81% | 2.05× |
 | imrenat | bookmarks | 35 | 83% | 1.13× |
 | imrenat | likes | 35 | 77% | 1.60× |
 | imrenat | quotes | 35 | 100% | 1.01× |
@@ -18,20 +18,20 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | imrenat | reposts | 35 | 94% | 1.07× |
 | imrenat | views | 35 | 86% | 2.56× |
 | imrenat | xscore | 35 | 86% | 2.04× |
-| itsalexvacca | bookmarks | 82 | 77% | 3.75× |
-| itsalexvacca | likes | 82 | 79% | 2.82× |
-| itsalexvacca | quotes | 82 | 78% | 1.56× |
-| itsalexvacca | replies | 82 | 80% | 1.96× |
-| itsalexvacca | reposts | 82 | 79% | 2.45× |
-| itsalexvacca | views | 82 | 78% | 3.05× |
-| itsalexvacca | xscore | 82 | 80% | 2.25× |
+| itsalexvacca | bookmarks | 83 | 77% | 3.69× |
+| itsalexvacca | likes | 83 | 80% | 2.78× |
+| itsalexvacca | quotes | 83 | 78% | 1.55× |
+| itsalexvacca | replies | 83 | 81% | 1.95× |
+| itsalexvacca | reposts | 83 | 80% | 2.44× |
+| itsalexvacca | views | 83 | 78% | 3.01× |
+| itsalexvacca | xscore | 83 | 81% | 2.24× |
 | kenny_gtm | bookmarks | 79 | 75% | 2.91× |
 | kenny_gtm | likes | 79 | 82% | 2.07× |
 | kenny_gtm | quotes | 79 | 90% | 1.28× |
-| kenny_gtm | replies | 79 | 78% | 1.92× |
+| kenny_gtm | replies | 79 | 78% | 1.90× |
 | kenny_gtm | reposts | 79 | 84% | 1.95× |
 | kenny_gtm | views | 79 | 82% | 2.53× |
-| kenny_gtm | xscore | 79 | 81% | 2.07× |
+| kenny_gtm | xscore | 79 | 81% | 2.06× |
 | michlieben | bookmarks | 85 | 80% | 2.54× |
 | michlieben | likes | 85 | 85% | 2.05× |
 | michlieben | quotes | 85 | 79% | 1.30× |

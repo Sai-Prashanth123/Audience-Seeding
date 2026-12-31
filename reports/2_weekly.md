@@ -6,10 +6,10 @@ Lists started 07 Nov 2026. Treatment clients get the daily Engage list; control 
 
 | | before | after | change |
 |---|---:|---:|---:|
-| treatment | 27% | 29% | +1.3% |
-| control | 46% | 16% | -30.3% |
+| treatment | 27% | 29% | +1.5% |
+| control | 46% | 16% | -30.5% |
 
-**Effect: +31.7% points.** 3 vs 3 clients: direction, not proof.
+**Effect: +31.9% points.** 3 vs 3 clients: direction, not proof.
 
 ## Accounts that engaged back within 14 days of a reply
 
@@ -36,12 +36,12 @@ Lists started 07 Nov 2026. Treatment clients get the daily Engage list; control 
 | MichLieben | control | 07 Dec | 11 | 45% |
 | MichLieben | control | 14 Dec | 18 | 39% |
 | MichLieben | control | 21 Dec | 14 | 43% |
-| MichLieben | control | 28 Dec | 13 | 23% |
+| MichLieben | control | 28 Dec | 19 | 21% |
 | Vick_Mucunski | control | 05 Oct | 1 | 100% |
 | Vick_Mucunski | control | 12 Oct | 3 | 0% |
 | Vick_Mucunski | control | 19 Oct | 7 | 29% |
 | Vick_Mucunski | control | 26 Oct | 4 | 25% |
-| Vick_Mucunski | control | 28 Dec | 1 | 0% |
+| Vick_Mucunski | control | 28 Dec | 2 | 0% |
 | mailankhong | control | 12 Oct | 4 | 75% |
 | Kenny_GTM | treatment | 26 Oct | 4 | 0% |
 | Kenny_GTM | treatment | 02 Nov | 20 | 40% |
@@ -52,7 +52,7 @@ Lists started 07 Nov 2026. Treatment clients get the daily Engage list; control 
 | Kenny_GTM | treatment | 07 Dec | 3 | 33% |
 | Kenny_GTM | treatment | 14 Dec | 7 | 57% |
 | Kenny_GTM | treatment | 21 Dec | 3 | 33% |
-| Kenny_GTM | treatment | 28 Dec | 5 | 0% |
+| Kenny_GTM | treatment | 28 Dec | 6 | 0% |
 | itsalexvacca | treatment | 05 Oct | 5 | 40% |
 | itsalexvacca | treatment | 12 Oct | 66 | 23% |
 | itsalexvacca | treatment | 19 Oct | 91 | 24% |
@@ -65,7 +65,7 @@ Lists started 07 Nov 2026. Treatment clients get the daily Engage list; control 
 | itsalexvacca | treatment | 07 Dec | 24 | 21% |
 | itsalexvacca | treatment | 14 Dec | 11 | 36% |
 | itsalexvacca | treatment | 21 Dec | 21 | 33% |
-| itsalexvacca | treatment | 28 Dec | 21 | 24% |
+| itsalexvacca | treatment | 28 Dec | 26 | 27% |
 | nikolak47 | treatment | 05 Oct | 4 | 50% |
 | nikolak47 | treatment | 12 Oct | 93 | 26% |
 | nikolak47 | treatment | 19 Oct | 30 | 33% |

@@ -16,7 +16,7 @@
 - **5.2×** · 9,658 views · article, statement · [How to Write Educational Content (for growing pipeline)](https://x.com/PierreHerubel/status/2117292131878584544)
 - **4.5×** · 3,322 views · long-form post, statement · [Hot take: there has never been a better time to do B2B content.  There's so much AI slop everywhere that the bar is on the floor, and most b](https://x.com/PierreHerubel/status/2118077982149628113)
 - **4.1×** · 2,803 views · quote post, statement · [Your expertise is invisible on LinkedIn until you build distribution around it.  I've watched founders with world-class knowledge post for 1](https://x.com/PierreHerubel/status/2119126962161733707)
-- **3.2×** · 10,572 views · thread, how-to / list · [I've reached 175,000 followers on LinkedIn with one content framework.  Here's how it works, in 9 minutes: ](https://x.com/PierreHerubel/status/2122367991895761149)
+- **3.2×** · 10,573 views · thread, how-to / list · [I've reached 175,000 followers on LinkedIn with one content framework.  Here's how it works, in 9 minutes: ](https://x.com/PierreHerubel/status/2122367991895761149)
 
 ## Weakest posts (vs own baseline)
 
@@ -60,14 +60,14 @@
 |---|---:|---:|---:|---:|---:|---:|
 | 281-1,000 ⚠ few posts | 2 | 2.05× | 100% | 6,188 | 11.4 | 0% |
 | <100 chars | 13 | 1.47× | 55% | 4,092 | 7.5 | 17% |
-| 100-280 | 7 | 1.25× | 57% | 3,393 | 16.3 | 29% |
+| 100-280 | 7 | 1.25× | 57% | 3,394 | 16.3 | 29% |
 | 1,000+ | 15 | 0.73× | 42% | 1,611 | 21.7 | 33% |
 
 ## Posting time
 
 | hour_block | posts | median vs own baseline | beat own median | median views | X-score / 1k views | niche share |
 |---|---:|---:|---:|---:|---:|---:|
-| 12-17 UTC | 26 | 1.64× | 67% | 3,742 | 10.8 | 28% |
+| 12-17 UTC | 26 | 1.64× | 67% | 3,743 | 10.8 | 28% |
 | 18-23 UTC | 9 | 0.59× | 33% | 445 | 31.0 | 18% |
 | 06-11 UTC ⚠ few posts | 2 | 0.27× | 0% | 265 | 27.0 | — |
 
@@ -99,5 +99,5 @@ Totals for November 2026 in this store vs xplatform's own client summary:
 |---|---:|---:|---|
 | posts (excl. retweets) | 156 | 156 | ✓ |
 | likes | 766 | 766 | ✓ |
-| views | 80,948 | 80,948 | ✓ |
+| views | 80,950 | 80,950 | ✓ |
 
