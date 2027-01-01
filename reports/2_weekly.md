@@ -6,19 +6,19 @@ Lists started 07 Nov 2026. Treatment clients get the daily Engage list; control 
 
 | | before | after | change |
 |---|---:|---:|---:|
-| treatment | 27% | 29% | +1.5% |
-| control | 46% | 16% | -30.5% |
+| treatment | 27% | 29% | +1.4% |
+| control | 46% | 16% | -30.6% |
 
-**Effect: +31.9% points.** 3 vs 3 clients: direction, not proof.
+**Effect: +32.0% points.** 3 vs 3 clients: direction, not proof.
 
 ## Accounts that engaged back within 14 days of a reply
 
 | | before | after | change |
 |---|---:|---:|---:|
-| treatment | 18% | 16% | -1.9% |
+| treatment | 18% | 15% | -2.7% |
 | control | 14% | 12% | -1.5% |
 
-**Effect: -0.4% points.** 3 vs 3 clients: direction, not proof.
+**Effect: -1.2% points.** 3 vs 3 clients: direction, not proof.
 
 ## Engagers per client and week
 
@@ -36,12 +36,12 @@ Lists started 07 Nov 2026. Treatment clients get the daily Engage list; control 
 | MichLieben | control | 07 Dec | 11 | 45% |
 | MichLieben | control | 14 Dec | 18 | 39% |
 | MichLieben | control | 21 Dec | 14 | 43% |
-| MichLieben | control | 28 Dec | 19 | 21% |
+| MichLieben | control | 28 Dec | 21 | 19% |
 | Vick_Mucunski | control | 05 Oct | 1 | 100% |
 | Vick_Mucunski | control | 12 Oct | 3 | 0% |
 | Vick_Mucunski | control | 19 Oct | 7 | 29% |
 | Vick_Mucunski | control | 26 Oct | 4 | 25% |
-| Vick_Mucunski | control | 28 Dec | 2 | 0% |
+| Vick_Mucunski | control | 28 Dec | 3 | 0% |
 | mailankhong | control | 12 Oct | 4 | 75% |
 | Kenny_GTM | treatment | 26 Oct | 4 | 0% |
 | Kenny_GTM | treatment | 02 Nov | 20 | 40% |
@@ -52,7 +52,7 @@ Lists started 07 Nov 2026. Treatment clients get the daily Engage list; control 
 | Kenny_GTM | treatment | 07 Dec | 3 | 33% |
 | Kenny_GTM | treatment | 14 Dec | 7 | 57% |
 | Kenny_GTM | treatment | 21 Dec | 3 | 33% |
-| Kenny_GTM | treatment | 28 Dec | 6 | 0% |
+| Kenny_GTM | treatment | 28 Dec | 12 | 0% |
 | itsalexvacca | treatment | 05 Oct | 5 | 40% |
 | itsalexvacca | treatment | 12 Oct | 66 | 23% |
 | itsalexvacca | treatment | 19 Oct | 91 | 24% |
@@ -65,7 +65,7 @@ Lists started 07 Nov 2026. Treatment clients get the daily Engage list; control 
 | itsalexvacca | treatment | 07 Dec | 24 | 21% |
 | itsalexvacca | treatment | 14 Dec | 11 | 36% |
 | itsalexvacca | treatment | 21 Dec | 21 | 33% |
-| itsalexvacca | treatment | 28 Dec | 26 | 27% |
+| itsalexvacca | treatment | 28 Dec | 35 | 26% |
 | nikolak47 | treatment | 05 Oct | 4 | 50% |
 | nikolak47 | treatment | 12 Oct | 93 | 26% |
 | nikolak47 | treatment | 19 Oct | 30 | 33% |
