@@ -16,7 +16,7 @@ Every client post gets a forecast frozen in `data/ledger/predictions.csv` before
 | imrenat | quotes | 37 | 100% | 1.01× |
 | imrenat | replies | 37 | 81% | 1.23× |
 | imrenat | reposts | 37 | 95% | 1.06× |
-| imrenat | views | 37 | 86% | 2.50× |
+| imrenat | views | 37 | 86% | 2.52× |
 | imrenat | xscore | 37 | 86% | 1.99× |
 | itsalexvacca | bookmarks | 86 | 78% | 3.62× |
 | itsalexvacca | likes | 86 | 79% | 2.74× |
