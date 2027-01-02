@@ -110,6 +110,6 @@ Totals for December 2026 in this store vs xplatform's own client summary:
 | measure | xplatform (raw posts) | this store | match |
 |---|---:|---:|---|
 | posts (excl. retweets) | 27 | 27 | ✓ |
-| likes | 30 | 30 | ✓ |
-| views | 13,736 | 13,736 | ✓ |
+| likes | 31 | 31 | ✓ |
+| views | 13,756 | 13,756 | ✓ |
 
