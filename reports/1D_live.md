@@ -12,8 +12,8 @@ Each pilot-client post was scored **within its first hours, before its outcome w
 | nikolak47 | 15 | 0.13 | 100% of 9 |
 | pierreherubel | 15 | 0.03 | 54% of 13 |
 | thejcron | 1 | — | 0% of 1 |
-| vick_mucunski | 6 | 0.14 | — |
+| vick_mucunski | 7 | 0.11 | 0% of 1 |
 | vukconfidential | 47 | 0.34 | 63% of 30 |
 
-432 posts evaluated so far (06 Nov – 30 Dec). The plan runs this for two weeks before judging it.
+433 posts evaluated so far (06 Nov – 31 Dec). The plan runs this for two weeks before judging it.
 

@@ -1,15 +1,15 @@
-# Phase 1 proof · 02 Jan 2027 07:20 UTC
+# Phase 1 proof · 02 Jan 2027 09:07 UTC
 
 ## Trust checks
 
 - ✅ **Our data matches xplatform post by post (same posts; likes/views within 5%)**: 2026-12, UTC days: itsalexvacca 86 posts, MichLieben 119 posts, nifinet 27 posts, VukConfidential 170 posts, Vick_Mucunski 18 posts, Kenny_GTM 75 posts, imrenat 90 posts
 - ✅ **No client data leaks into what we measure**: hold-out map has no clients; 1C and tracking read the hold-out map
-- ❌ **Data is fresh (posts < 36h, daily steps < 36h, weekly < 8 days)**: segments 653h ago; seeds 652h ago; backtest 652h ago; memory 652h ago; forecast-train 652h ago; newest post 0h old; engage 0h ago; content 0h ago; live 8h ago; live-check 0h ago
+- ❌ **Data is fresh (posts < 36h, daily steps < 36h, weekly < 8 days)**: segments 654h ago; seeds 654h ago; backtest 654h ago; memory 654h ago; forecast-train 654h ago; newest post 0h old; engage 2h ago; content 2h ago; live 0h ago; live-check 0h ago
 - ⚠️ **Every claim rests on enough data (weak ones are flagged, not hidden)**: 1A  In-niche vs off-topic accuracy, vs the team's labels (n=1); 1A  Right niche (main or 2nd), vs the team's labels (n=1); 1A  AI reviewer agrees with the team (random audits + disagreements) (n=1); 1B Vick_Mucunski Seed map finds real engagers vs random accounts (lift) (n=14); 1B imrenat Seed map finds real engagers vs random accounts (lift) (n=1); 1B mailankhong Seed map finds real engagers vs random accounts (lift) (n=4); 1B nateandorsky Seed map finds real engagers vs random accounts (lift) (n=2)
 - ✅ **1D test uses only posts after the split date**: earliest test post 15 Oct 2026 (split 2026-10-15)
 - ⚠️ **AI reviewer stays in line with the team (>= 80% agreement)**: only 1 accounts reviewed by both so far; need 30 to judge
-- ✅ **Long-term memory is built and stable**: 17 weeks in memory (12 emerging, 3 fading, 31 habit, 7 forgotten, 9 new); no client's situation changed
-- ✅ **Forecasts are honest (80% ranges hold; frozen before results)**: 378 live posts forecast before their results; live 81% inside (95% range 79%-82%, n=2590)
+- ✅ **Long-term memory is built and stable**: 17 weeks in memory (31 habit, 3 fading, 12 emerging, 7 forgotten, 9 new); no client's situation changed
+- ✅ **Forecasts are honest (80% ranges hold; frozen before results)**: 378 live posts forecast before their results; live 81% inside (95% range 80%-83%, n=2597)
 
 ## Claims with 95% ranges
 
@@ -124,13 +124,13 @@
 | memory | nikolak47 | habit: topic = saas / saas arr / arr (better, own evidence) | 1.93x | 0.91x – 4.22x | 23 | habit since 2026-10-18 |
 | 1D |  | Model ranks an account's posts (within-author Spearman) | 0.20 | 0.19 – 0.22 | 1053 | measured |
 | 1D |  | Model beats the best simple baseline (difference in ranking) | 0.16 | 0.14 – 0.17 | 1053 | proven |
-| 3 |  | Live forecasts of bookmarks inside their 80% range | 79% | 74% – 83% | 370 | measured |
-| 3 |  | Live forecasts of likes inside their 80% range | 79% | 75% – 83% | 370 | measured |
-| 3 |  | Live forecasts of quotes inside their 80% range | 84% | 79% – 87% | 370 | measured |
-| 3 |  | Live forecasts of replies inside their 80% range | 81% | 76% – 84% | 370 | measured |
-| 3 |  | Live forecasts of reposts inside their 80% range | 84% | 80% – 87% | 370 | measured |
-| 3 |  | Live forecasts of views inside their 80% range | 79% | 75% – 83% | 370 | measured |
-| 3 |  | Live forecasts of xscore inside their 80% range | 81% | 77% – 85% | 370 | measured |
+| 3 |  | Live forecasts of bookmarks inside their 80% range | 79% | 75% – 83% | 371 | measured |
+| 3 |  | Live forecasts of likes inside their 80% range | 80% | 75% – 83% | 371 | measured |
+| 3 |  | Live forecasts of quotes inside their 80% range | 84% | 79% – 87% | 371 | measured |
+| 3 |  | Live forecasts of replies inside their 80% range | 81% | 76% – 84% | 371 | measured |
+| 3 |  | Live forecasts of reposts inside their 80% range | 84% | 80% – 87% | 371 | measured |
+| 3 |  | Live forecasts of views inside their 80% range | 80% | 75% – 83% | 371 | measured |
+| 3 |  | Live forecasts of xscore inside their 80% range | 81% | 77% – 85% | 371 | measured |
 | data | itsalexvacca | Share of replies + quotes X lets us collect | 42% | 40% – 45% | 1199 | measured |
 | data | MichLieben | Share of replies + quotes X lets us collect | 39% | 36% – 42% | 1188 | measured |
 | data | nifinet | Share of replies + quotes X lets us collect | 26% | 14% – 42% | 35 | measured |
